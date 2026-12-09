@@ -1,0 +1,113 @@
+{
+ "cid10_capitulos": {
+  "fonte": "http://www2.datasus.gov.br/cid10/V2008/downloads/CID10CSV.zip",
+  "linhas": 22,
+  "obtido_em": "2026-11-24"
+ },
+ "cid10_codigos": {
+  "fonte": "http://www2.datasus.gov.br/cid10/V2008/downloads/CID10CSV.zip",
+  "linhas": 14496,
+  "obtido_em": "2026-11-24"
+ },
+ "cid10_grupos": {
+  "fonte": "http://www2.datasus.gov.br/cid10/V2008/downloads/CID10CSV.zip",
+  "linhas": 275,
+  "obtido_em": "2026-11-24"
+ },
+ "concla_natureza_juridica": {
+  "fonte": "IBGE/CONCLA — Tabela de Natureza Jurídica, estrutura detalhada (arquivo importado: CONCLA-TNJ2026-EstruturaDetalhada.pdf)",
+  "linhas": 99,
+  "obtido_em": "2026-12-07"
+ },
+ "ibge_amazonia_legal": {
+  "fonte": "IBGE — Municípios da Amazônia Legal (https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/amazonia_legal/2024/Municipios_da_Amazonia_Legal_2024.xls)",
+  "linhas": 773,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_favelas_2022": {
+  "fonte": "IBGE, Censo Demográfico 2022 — SIDRA 9883 (número de favelas e comunidades urbanas por município)",
+  "linhas": 656,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_fronteira": {
+  "fonte": "IBGE — Municípios da faixa de fronteira e cidades gêmeas (https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/municipios_da_faixa_de_fronteira/2024/Mun_Faixa_de_Fronteira_Cidades_Gemeas_2024.xls)",
+  "linhas": 590,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_indigenas_2022": {
+  "fonte": "IBGE, Censo Demográfico 2022 — SIDRA 9971 (pessoas indígenas por localização e situação do domicílio)",
+  "linhas": 5570,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_pantanal": {
+  "fonte": "IBGE — Municípios com área no bioma Pantanal, escala 1:250.000 (https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/documentos/Lista_Municipio_Bioma_250mil.xls)",
+  "linhas": 22,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_quilombolas_2022": {
+  "fonte": "IBGE, Censo Demográfico 2022 — SIDRA 9578 (população quilombola por município)",
+  "linhas": 1700,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_regioes_metropolitanas": {
+  "fonte": "IBGE — Composição dos recortes metropolitanos (RM, RIDE e afins) (https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/municipios_por_regioes_metropolitanas/Situacao_2020a2029/Composicao_RM_2025.xlsx)",
+  "linhas": 1425,
+  "obtido_em": "2026-11-24"
+ },
+ "ibge_semiarido": {
+  "fonte": "IBGE/SUDENE — Delimitação do Semiárido (https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/semiarido_brasileiro/Situacao_2022/lista_municipios_Semiarido_2022.xlsx)",
+  "linhas": 1477,
+  "obtido_em": "2026-11-24"
+ },
+ "ipea_ivs": {
+  "fonte": "IPEA — Atlas da Vulnerabilidade Social, IVS e IDHM municipais (arquivo basecompletamunicipal.zip; total de cor, sexo e situação)",
+  "linhas": 5565,
+  "obtido_em": "2026-11-24"
+ },
+ "ms_regionalizacao": {
+  "fonte": "Ministério da Saúde — Regionalização no SUS (painel https://infoms.saude.gov.br/extensions/SEIDIGI_DEMAS_MACRORREGIOES/SEIDIGI_DEMAS_MACRORREGIOES.html; DGIP/SE/MS; arquivo e3bf9cda-83c4-4397-a7cb-8d222c01a56e.xlsx); população: IBGE, Censo 2022",
+  "linhas": 5571,
+  "obtido_em": "2026-11-24"
+ },
+ "mte_cbo": {
+  "fonte": "Ministério do Trabalho e Emprego — Classificação Brasileira de Ocupações, estrutura (arquivo importado: ESTRUTURA CBO.ZIP)",
+  "linhas": 3606,
+  "obtido_em": "2026-12-07"
+ },
+ "palmares_quilombos": {
+  "fonte": "Fundação Cultural Palmares — comunidades certificadas (Posição em 14.04.2025; https://www.gov.br/palmares/pt-br/acesso-a-informacao/copy_of___Download_do_XLS_das_Comunidades_certificadas__Certidoes_expedidas_____Posicao_14.04.2025.xlsx)",
+  "linhas": 1025,
+  "obtido_em": "2026-11-24"
+ },
+ "sigtap_financiamentos": {
+  "fonte": "ftp://ftp2.datasus.gov.br/public/sistemas/tup/downloads/ (TabelaUnificada_AAAAMM, todas as competências de 200801 a 202611)",
+  "linhas": 7,
+  "obtido_em": "2026-12-07"
+ },
+ "sigtap_formas": {
+  "fonte": "ftp://ftp2.datasus.gov.br/public/sistemas/tup/downloads/ (TabelaUnificada_AAAAMM, todas as competências de 200801 a 202611)",
+  "linhas": 450,
+  "obtido_em": "2026-12-07"
+ },
+ "sigtap_grupos": {
+  "fonte": "ftp://ftp2.datasus.gov.br/public/sistemas/tup/downloads/ (TabelaUnificada_AAAAMM, todas as competências de 200801 a 202611)",
+  "linhas": 9,
+  "obtido_em": "2026-12-07"
+ },
+ "sigtap_ocupacoes": {
+  "fonte": "ftp://ftp2.datasus.gov.br/public/sistemas/tup/downloads/ (TabelaUnificada_AAAAMM, todas as competências de 200801 a 202611)",
+  "linhas": 2813,
+  "obtido_em": "2026-12-07"
+ },
+ "sigtap_procedimentos": {
+  "fonte": "ftp://ftp2.datasus.gov.br/public/sistemas/tup/downloads/ (TabelaUnificada_AAAAMM, todas as competências de 200801 a 202611)",
+  "linhas": 5785,
+  "obtido_em": "2026-12-07",
+  "ultima_competencia": "202611"
+ },
+ "sigtap_subgrupos": {
+  "fonte": "ftp://ftp2.datasus.gov.br/public/sistemas/tup/downloads/ (TabelaUnificada_AAAAMM, todas as competências de 200801 a 202611)",
+  "linhas": 71,
+  "obtido_em": "2026-12-07"
+ }
+}

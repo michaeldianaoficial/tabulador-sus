@@ -1,0 +1,57 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Flatpak do Tabulador SUS (runtime GNOME: WebKitGTK para a janela própria, Python 3.13).
+# Gerar o pacote (precisa de rede durante o build: dependências do PyPI e do crates.io):
+#   instaladores/flatpak/gerar.sh [pasta de saída]
+app-id: io.github.michaeldianaoficial.TabuladorSUS
+runtime: org.gnome.Platform
+runtime-version: "50"
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: tabsus-app
+finish-args:
+  - --share=network            # FTP do DATASUS, painel na rede local (porta 8050)
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  # mesma pasta de dados e de configuração da instalação comum (pode trocar uma pela outra sem copiar nada)
+  - --filesystem=xdg-data/tabsus:create
+  - --filesystem=xdg-config/tabsus:create
+  - --filesystem=xdg-download  # arquivos exportados (Excel, CSV, imagens)
+  - --talk-name=org.freedesktop.Notifications
+modules:
+  - name: dependencias-python
+    buildsystem: simple
+    build-options:
+      build-args: [--share=network]
+    build-commands:
+      - pip3 install --prefix=/app --no-cache-dir "openpyxl>=3.1" "xlrd>=2.0" "duckdb>=1.4" "fastapi>=0.115"
+        "uvicorn>=0.32" "pywebview>=5" "anthropic>=1.0"
+
+  - name: tabsus
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      build-args: [--share=network]
+      env:
+        CARGO_HOME: /run/build/tabsus/cargo
+        CARGO_TARGET_DIR: /run/build/tabsus/target
+        PYO3_PYTHON: /usr/bin/python3
+    build-commands:
+      # leitor dos DBC (Rust, abi3)
+      - cd rust && cargo build --release
+      # código fora do site-packages (as referências oficiais ficam ao lado do pacote, como na pasta do projeto)
+      - mkdir -p /app/share/tabsus
+      - cp -r tabsus referencias LICENSE README.md TERCEIROS.md /app/share/tabsus/
+      - cp "$CARGO_TARGET_DIR/release/lib_dbc.so" /app/share/tabsus/tabsus/_dbc.abi3.so
+      - find /app/share/tabsus -name __pycache__ -prune -exec rm -rf {} +
+      - install -Dm755 instaladores/flatpak/tabsus.sh /app/bin/tabsus
+      - install -Dm755 instaladores/flatpak/tabsus-app.sh /app/bin/tabsus-app
+      - install -Dm644 tabsus/bi/static/icone.svg /app/share/icons/hicolor/scalable/apps/io.github.michaeldianaoficial.TabuladorSUS.svg
+      - install -Dm644 instaladores/flatpak/io.github.michaeldianaoficial.TabuladorSUS.desktop /app/share/applications/io.github.michaeldianaoficial.TabuladorSUS.desktop
+      - install -Dm644 instaladores/flatpak/io.github.michaeldianaoficial.TabuladorSUS.metainfo.xml /app/share/metainfo/io.github.michaeldianaoficial.TabuladorSUS.metainfo.xml
+    sources:
+      - type: dir
+        path: ../..
+        skip: [.git, build, tabsus.egg-info, docs, tests, .github, "tabsus/_dbc.abi3.so"]

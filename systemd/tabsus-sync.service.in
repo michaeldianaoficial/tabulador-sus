@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[Unit]
+Description=Tabulador SUS: sincroniza o RD e o SP (SIH/SUS) e o PA (SIA/SUS) do DATASUS com o armazém Parquet
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=@RAIZ@
+# sincroniza e notifica o resultado
+ExecStart=/usr/bin/systemd-inhibit --what=sleep --who=tabsus --why="Importando RD, SP e PA do DATASUS" @VENV@/bin/tabsus automatico
+# 75 = já havia outra execução em andamento (não é falha)
+SuccessExitStatus=75
+Nice=10
+TimeoutStartSec=infinity

@@ -1,0 +1,821 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Modelo semântico do Tabulador SUS.
+#
+# O catálogo de variáveis é descoberto do armazém (colunas, tipos e comentários dos fatos na
+# tabela campo do controle; das auxiliares no dicionario.json). Este arquivo só complementa o
+# que a estrutura não diz: rótulos melhores, pastas, ligações entre fatos, equivalências usadas
+# para podar partições e regras de classificação. Coluna nova aparece sozinha na pasta "Outros"
+# após atualizar os metadados; não é preciso mexer aqui para isso.
+
+[geral]
+esquemas_fatos = ["sih", "sia"]   # tabelas de dados (linhas = registros): sih.rd, sih.sp e sia.pa
+esquemas_dominios = ["sih_aux"]   # tabelas auxiliares (códigos → descrições/atributos)
+ocultar = ["sih.vw_sp"]           # objetos que não viram fatos
+# ligações candidatas são lidas do comentário da coluna ("Ver sih_aux.tabela"); cada uma é
+# validada (tipo, unicidade da chave e cobertura numa amostra) antes de ser usada
+padrao_ligacao = 'Ver (sih_aux\.[a-z0-9_]+)'
+amostra_linhas = 200000            # amostra fixa (reservatório) do último ano para medir cobertura
+cobertura_minima = 0.95            # abaixo disso a ligação é rejeitada
+# consultas estimadas abaixo disso rodam sozinhas a cada mudança; acima, pedem "Executar"
+# (a estimativa usa linhas_por_segundo de cada fato, medido nesta máquina com o DuckDB em 6 threads,
+# vezes fator_ligacao quando a consulta junta RD e SP)
+execucao_automatica_ate_s = 8
+fator_ligacao = 8
+limite_grupos = 20000              # máximo de grupos detalhados devolvidos ao navegador
+# mesma sequência de pastas em todos os conjuntos (nomes iguais para o mesmo assunto)
+ordem_pastas = ["Período", "Local", "Estabelecimento", "Paciente", "Internação", "Atendimento", "Diagnósticos",
+                "Procedimentos", "Financiamento", "Item da AIH", "Profissional e equipe", "Visita", "Leito"]
+
+[fatos."sih.rd"]
+rotulo_curto = "Internações (AIH e itens da AIH)"
+sistema = "SIH"
+rotulo = "RD — AIH reduzida (internações hospitalares)"
+registro = "Quantidade de AIHs"
+descricao_registro = "Número de AIHs processadas (registros do RD). Cada AIH de continuidade conta separadamente; não é número de pessoas."
+linhas_por_segundo = 200_000_000
+ocultar = ["arquivo_id"]
+# ano_cmpt é sempre igual a ano_arquivo (chave de partição): filtros nele também podam partições
+equivalencias = { ano_cmpt = "ano_arquivo", competencia = "ano_arquivo" }
+# fora do painel, mas disponíveis para o motor (recorte, métricas, registros)
+esconder = ["uf_arquivo", "competencia", "ano_cmpt", "mes_cmpt", "dt_inter", "dt_saida", "idade", "cod_idade", "n_aih",
+            "diagsec1", "diagsec2", "diagsec3", "diagsec4", "diagsec5", "diagsec6", "diagsec7", "diagsec8", "diagsec9",
+            "val_tot", "val_sh", "val_sp", "val_uti", "val_uci", "val_sh_fed", "val_sp_fed", "val_sh_ges", "val_sp_ges",
+            "dias_perm", "qt_diarias", "uti_mes_to", "uti_int_to", "diar_acom"]
+# cadastro do estabelecimento (CNES) um nível acima: atributos direto na pasta, ao lado do estabelecimento
+elevar = ["cnes"]
+# variável filha de outra no painel (árvore): subtipo FAEC dentro do tipo de financiamento
+filhos = { faec_tp = "financ" }
+# etnia só tem sentido para raça/cor indígena (5); nas demais, um valor fixo
+condicionais = { etnia = { se = "raca_cor", valores = [5], codigo = "NI", rotulo = "Raça/cor não indígena" } }
+
+[fatos."sih.rd".pastas]
+"Período" = ["ano_arquivo", "competencia_mes", "internacao_ano", "internacao_mes"]
+"Local" = ["munic_mov", "munic_res"]
+"Estabelecimento" = ["cnes", "nat_jur", "gestao"]
+"Paciente" = ["sexo", "idade_anos", "idade_unidade", "raca_cor", "etnia", "nacional", "cep"]
+"Internação" = ["ident", "car_int", "espec", "complex", "cobranca", "morte"]
+"Diagnósticos" = ["diag_princ", "diagsec", "cid_asso", "cid_morte", "cid_notif"]
+"Procedimentos" = ["proc_rea", "proc_solic"]
+"Financiamento" = ["financ", "faec_tp", "fonte_orc"]
+
+[fatos."sih.rd".rotulos]
+sexo = "Sexo"
+raca_cor = "Raça/cor"
+ano_arquivo = "Ano da competência/processamento"
+idade_anos = "Idade (anos)"
+munic_res = "Município de residência"
+munic_mov = "Município do estabelecimento"
+etnia = "Etnia indígena"
+nacional = "Nacionalidade"
+cnes = "Estabelecimento de saúde (CNES)"
+nat_jur = "Natureza jurídica"
+gestao = "Tipo de gestão do hospital"
+espec = "Especialidade do leito"
+morte = "Óbito na internação"
+diag_princ = "Diagnóstico principal (CID-10)"
+cid_asso = "Causa associada (CID-10)"
+cid_morte = "Causa da morte (CID-10)"
+cid_notif = "CID de notificação"
+proc_rea = "Procedimento realizado"
+proc_solic = "Procedimento solicitado"
+financ = "Tipo de financiamento"
+faec_tp = "Subtipo de financiamento FAEC"
+
+# Variáveis derivadas (definidas aqui, calculadas pelo motor) -----------------------------------
+[[derivadas]]
+fato = "sih.rd"
+id = "competencia_mes"
+base = "competencia"
+grao = "mes"
+rotulo = "Mês/Ano da competência/processamento"
+descricao = "Mês e ano de processamento (competência) da AIH."
+
+[[derivadas]]
+fato = "sih.rd"
+id = "internacao_ano"
+base = "dt_inter"
+grao = "ano"
+rotulo = "Ano do atendimento"
+descricao = "Ano da data de internação do paciente (pode diferir da competência de processamento)."
+
+[[derivadas]]
+fato = "sih.rd"
+id = "internacao_mes"
+base = "dt_inter"
+grao = "mes"
+rotulo = "Mês/Ano do atendimento"
+descricao = "Mês e ano da data de internação do paciente."
+
+[[derivadas]]
+fato = "sih.rd"
+id = "idade_unidade"
+tipo = "idade_unidade"
+idade = "idade"
+unidade = "cod_idade"
+rotulo = "Idade com unidade de medida"
+descricao = "Idade como registrada na AIH, com a unidade de medida (ex.: 3 horas, 1 dia, 2 meses, 45 anos)."
+
+[[derivadas]]
+fato = "sih.rd"
+id = "diagsec"
+tipo = "qualquer"
+colunas = ["diagsec1", "diagsec2", "diagsec3", "diagsec4", "diagsec5", "diagsec6", "diagsec7", "diagsec8", "diagsec9"]
+dominio = "sih_aux.diag_princ_cid10"
+validos = "capitulo_numero"   # na lista de valores, só códigos válidos da CID-10 (sem 1, 1111, 8N87, A...)
+rotulo = "Diagnóstico secundário (qualquer dos 9, CID-10)"
+descricao = "Busca o código em todos os diagnósticos secundários (1 a 9) da AIH de uma vez. Só filtro: uma AIH pode ter vários."
+
+[fatos."sih.sp"]
+rotulo_curto = "Internações: itens da AIH (SP)"
+no_seletor = false   # dentro de "Internações": as métricas dos itens aparecem no RD (ligação com unificar)
+sistema = "SIH"
+rotulo = "SP — Itens da AIH (procedimentos e atos)"
+registro = "Itens"
+linhas_por_segundo = 300_000_000
+ocultar = ["arquivo_id"]
+# chaves da ligação com o RD e colunas que viraram métricas prontas: fora do painel
+esconder = ["uf_arquivo", "dt_saida", "n_aih", "sp_qtd_ato", "sp_qt_proc", "sp_valato_cent"]
+
+[fatos."sih.sp".pastas]
+"Período" = ["ano_arquivo"]
+"Item da AIH" = ["sp_atoprof", "in_tp_val", "sp_pf_cbo", "sp_financ", "sp_co_faec"]
+
+[fatos."sih.sp".rotulos]
+ano_arquivo = "Ano da competência/processamento"
+sp_atoprof = "Procedimento do item"
+in_tp_val = "Tipo de valor"
+sp_pf_cbo = "Ocupação do profissional (CBO)"
+sp_financ = "Tipo de financiamento do item"
+sp_co_faec = "Subtipo de financiamento FAEC do item"
+sp_qtd_ato = "Quantidade de atos"
+sp_qt_proc = "Quantidade de procedimentos"
+sp_valato_cent = "Valor do item (R$)"
+
+# Valor guardado em centavos: o motor mostra em R$ (resultado × escala; filtros ÷ escala)
+[fatos."sih.sp".escalas]
+sp_valato_cent = 0.01
+
+# Métricas do SP (itens da AIH) -----------------------------------------------------------------
+[[metricas]]
+fato = "sih.sp"
+id = "quantidade_procedimentos"
+rotulo = "Quantidade de procedimentos"
+tipo = "soma"
+var = "sp_qt_proc"
+descricao = "Soma da quantidade de procedimentos realizados nos itens (SP_QT_PROC)."
+
+[[metricas]]
+fato = "sih.sp"
+id = "quantidade_atos"
+rotulo = "Quantidade de atos"
+tipo = "soma"
+var = "sp_qtd_ato"
+descricao = "Soma da quantidade de atos profissionais dos itens (SP_QTD_ATO)."
+
+[[metricas]]
+fato = "sih.sp"
+id = "valor_itens"
+rotulo = "Valor dos itens (R$)"
+tipo = "soma"
+var = "sp_valato_cent"
+descricao = "Soma do valor dos itens da AIH (SP_VALATO), serviços hospitalares e profissionais, com complementos."
+
+[[metricas]]
+fato = "sih.sp"
+id = "valor_medio_procedimento"
+rotulo = "Valor médio por procedimento (R$)"
+tipo = "razao"
+numerador = "valor_itens"
+denominador = "quantidade_procedimentos"
+descricao = "Valor dos itens dividido pela quantidade de procedimentos."
+
+[fatos."sia.pa"]
+rotulo_curto = "Produção ambulatorial (PA)"
+sistema = "SIA"
+rotulo = "PA — Produção ambulatorial (SIA)"
+registro = "Linhas de produção"
+descricao_registro = "Número de linhas do arquivo de produção ambulatorial. Uma linha agrega a produção de um procedimento (no boletim consolidado, de vários atendimentos): não é número de atendimentos nem de pessoas. Use a quantidade aprovada."
+# medida mostrada ao escolher o PA (como o TabWin: quantidade aprovada)
+valor_padrao = "quantidade_aprovada"
+linhas_por_segundo = 600_000_000   # medido: 1 ano do Brasil (0,8 bilhão de linhas) em cerca de 1,5 s
+ocultar = ["arquivo_id"]
+# o arquivo do PA é o mês de processamento: filtros no processamento também podam partições
+equivalencias = { processamento = "ano_arquivo" }
+esconder = ["uf_arquivo", "processamento", "competencia", "pa_mvm", "pa_cmp", "pa_idade", "pa_subfin", "pa_autoriz",
+            "pa_qtdpro", "pa_qtdapr", "pa_valpro_cent", "pa_valapr_cent", "pa_vl_cf_cent", "pa_vl_cl_cent"]
+elevar = ["pa_coduni"]
+filhos = { pa_financ_subtipo = "pa_tpfin" }
+condicionais = { pa_etnia = { se = "pa_racacor", valores = [5], codigo = "NI", rotulo = "Raça/cor não indígena" } }
+
+[fatos."sia.pa".pastas]
+"Período" = ["ano_arquivo", "processamento_mes", "atendimento_ano", "atendimento_mes"]
+"Local" = ["pa_ufmun", "pa_munpcn", "pa_ufdif", "pa_mndif"]
+"Estabelecimento" = ["pa_coduni", "pa_nat_jur"]
+"Paciente" = ["pa_sexo", "idade_anos", "idade_unidade", "pa_racacor", "pa_etnia"]
+"Atendimento" = ["pa_docorig", "pa_catend", "pa_cbocod", "pa_motsai", "pa_obito", "pa_encerr", "pa_perman", "pa_alta", "pa_transf"]
+"Diagnósticos" = ["pa_cidpri", "pa_cidsec", "pa_cidcas"]
+"Procedimentos" = ["pa_proc_id", "pa_nivcpl"]
+"Financiamento" = ["pa_tpfin", "pa_financ_subtipo", "pa_fntorc"]
+
+[fatos."sia.pa".rotulos]
+ano_arquivo = "Ano da competência/processamento"
+idade_anos = "Idade (anos)"
+pa_coduni = "Estabelecimento de saúde (CNES)"
+pa_ufmun = "Município do estabelecimento"
+pa_munpcn = "Município de residência"
+pa_ufdif = "Residência em outra UF"
+pa_mndif = "Residência em outro município"
+pa_nat_jur = "Natureza jurídica"
+pa_proc_id = "Procedimento realizado"
+pa_nivcpl = "Complexidade do procedimento"
+pa_tpfin = "Tipo de financiamento"
+pa_financ_subtipo = "Subtipo de financiamento"
+pa_fntorc = "Fonte orçamentária"
+pa_docorig = "Instrumento de registro"
+pa_catend = "Caráter de atendimento"
+pa_cbocod = "Ocupação do profissional (CBO)"
+pa_motsai = "Motivo de saída (APAC)"
+pa_obito = "Óbito (APAC)"
+pa_encerr = "Encerramento (APAC)"
+pa_perman = "Permanência (APAC)"
+pa_alta = "Alta (APAC)"
+pa_transf = "Transferência (APAC)"
+pa_cidpri = "Diagnóstico principal (CID-10)"
+pa_cidsec = "Diagnóstico secundário (CID-10)"
+pa_cidcas = "Causa associada (CID-10)"
+pa_sexo = "Sexo"
+pa_racacor = "Raça/cor"
+pa_etnia = "Etnia indígena"
+pa_qtdapr = "Quantidade aprovada"
+pa_qtdpro = "Quantidade apresentada"
+pa_valapr_cent = "Valor aprovado (R$)"
+pa_valpro_cent = "Valor apresentado (R$)"
+pa_vl_cf_cent = "Complemento federal (R$)"
+pa_vl_cl_cent = "Complemento local (R$)"
+
+[[derivadas]]
+fato = "sia.pa"
+id = "idade_unidade"
+tipo = "idade_unidade"
+anos = "idade_anos"
+rotulo = "Idade com unidade de medida"
+descricao = "Idade do paciente com a unidade de medida (o PA registra a idade em anos)."
+
+# Valores guardados em centavos: o motor mostra em R$
+[fatos."sia.pa".escalas]
+pa_valapr_cent = 0.01
+pa_valpro_cent = 0.01
+pa_vl_cf_cent = 0.01
+pa_vl_cl_cent = 0.01
+
+[[derivadas]]
+fato = "sia.pa"
+id = "processamento_mes"
+base = "processamento"
+grao = "mes"
+rotulo = "Mês/Ano da competência/processamento"
+descricao = "Mês e ano em que a produção foi processada (o arquivo do DATASUS)."
+
+[[derivadas]]
+fato = "sia.pa"
+id = "atendimento_ano"
+base = "competencia"
+grao = "ano"
+rotulo = "Ano do atendimento"
+descricao = "Ano em que o procedimento foi realizado (pode ser anterior ao do processamento)."
+
+[[derivadas]]
+fato = "sia.pa"
+id = "atendimento_mes"
+base = "competencia"
+grao = "mes"
+rotulo = "Mês/Ano do atendimento"
+descricao = "Mês e ano em que o procedimento foi realizado (a produção pode ser apresentada até alguns meses depois)."
+
+# Métricas do PA (a primeira, quantidade aprovada, é a padrão) --------------------------------
+[[metricas]]
+fato = "sia.pa"
+id = "quantidade_aprovada"
+rotulo = "Quantidade aprovada"
+tipo = "soma"
+var = "pa_qtdapr"
+descricao = "Soma da quantidade aprovada dos procedimentos (PA_QTDAPR), como a \"Qtd.aprovada\" do TabWin."
+
+[[metricas]]
+fato = "sia.pa"
+id = "quantidade_apresentada"
+rotulo = "Quantidade apresentada"
+tipo = "soma"
+var = "pa_qtdpro"
+descricao = "Soma da quantidade produzida e apresentada pelos estabelecimentos (PA_QTDPRO), antes da aprovação."
+
+[[metricas]]
+fato = "sia.pa"
+id = "valor_aprovado"
+rotulo = "Valor aprovado (R$)"
+tipo = "soma"
+var = "pa_valapr_cent"
+descricao = "Soma do valor aprovado (PA_VALAPR)."
+
+[[metricas]]
+fato = "sia.pa"
+id = "valor_apresentado"
+rotulo = "Valor apresentado (R$)"
+tipo = "soma"
+var = "pa_valpro_cent"
+descricao = "Soma do valor produzido e apresentado (PA_VALPRO), antes da aprovação."
+
+[[metricas]]
+fato = "sia.pa"
+id = "complemento_federal"
+rotulo = "Complemento federal (R$)"
+tipo = "soma"
+var = "pa_vl_cf_cent"
+descricao = "Soma do valor do complemento federal (PA_VL_CF)."
+
+[[metricas]]
+fato = "sia.pa"
+id = "complemento_local"
+rotulo = "Complemento local (R$)"
+tipo = "soma"
+var = "pa_vl_cl_cent"
+descricao = "Soma do valor do complemento local (PA_VL_CL)."
+
+[[metricas]]
+fato = "sia.pa"
+id = "valor_medio_aprovado"
+rotulo = "Valor médio por procedimento (R$)"
+tipo = "razao"
+numerador = "valor_aprovado"
+denominador = "quantidade_aprovada"
+descricao = "Valor aprovado dividido pela quantidade aprovada."
+
+[[metricas]]
+fato = "sia.pa"
+id = "taxa_aprovacao"
+rotulo = "Quantidade aprovada sobre apresentada (%)"
+tipo = "razao"
+numerador = "quantidade_aprovada"
+denominador = "quantidade_apresentada"
+fator = 100
+descricao = "Quantidade aprovada dividida pela apresentada, vezes 100."
+
+# Ligações que o banco não declara ------------------------------------------------------------
+# muitos-para-um: cada item (SP) pertence a exatamente uma AIH (RD); chave única verificada no RD
+[[ligacoes]]
+id = "rd"
+de = "sih.sp"
+para = "sih.rd"
+colunas = ["ano_arquivo", "uf_arquivo", "n_aih", "dt_saida"]
+rotulo = "Internação (RD)"
+inversa = "Item da AIH"   # no RD, as colunas do SP ficam disponíveis só como filtro (EXISTS)
+# fora dos filtros do RD: tipo de valor, financiamento do item (o RD já tem o da AIH) e as colunas que viraram métricas do SP
+inversa_sem = ["in_tp_val", "sp_financ", "sp_co_faec", "sp_qtd_ato", "sp_qt_proc", "sp_valato_cent"]
+unificar = true            # métricas do SP no RD; o motor consulta o SP quando só elas são pedidas
+mesclar_pastas = true      # no SP, as variáveis do RD ficam nas mesmas pastas do RD (Período, Local, Paciente...)
+
+# Métricas do RD (nesta ordem no painel; "registros" = Quantidade de AIHs) ---------------------
+[[metricas]]
+fato = "sih.rd"
+id = "valor_total"
+rotulo = "Valor total (R$)"
+tipo = "soma"
+var = "val_tot"
+descricao = "Soma do valor total das AIHs (val_tot), incluindo complementos federal e local."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_medio_aih"
+rotulo = "Valor médio por AIH (R$)"
+tipo = "media"
+var = "val_tot"
+descricao = "Valor total dividido pela quantidade de AIHs."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_sh"
+rotulo = "Valor do serviço hospitalar (R$)"
+tipo = "soma"
+var = "val_sh"
+descricao = "Valor dos serviços hospitalares (val_sh)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_sh_federal"
+rotulo = "Complemento federal do serviço hospitalar (R$)"
+tipo = "soma"
+var = "val_sh_fed"
+descricao = "Complemento federal dos serviços hospitalares (val_sh_fed)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_sh_local"
+rotulo = "Complemento local do serviço hospitalar (R$)"
+tipo = "soma"
+var = "val_sh_ges"
+descricao = "Complemento do gestor local dos serviços hospitalares (val_sh_ges)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_sp"
+rotulo = "Valor do serviço profissional (R$)"
+tipo = "soma"
+var = "val_sp"
+descricao = "Valor dos serviços profissionais (val_sp)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_sp_federal"
+rotulo = "Complemento federal do serviço profissional (R$)"
+tipo = "soma"
+var = "val_sp_fed"
+descricao = "Complemento federal dos serviços profissionais (val_sp_fed)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_sp_local"
+rotulo = "Complemento local do serviço profissional (R$)"
+tipo = "soma"
+var = "val_sp_ges"
+descricao = "Complemento do gestor local dos serviços profissionais (val_sp_ges)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_uti"
+rotulo = "Valor da UTI (R$)"
+tipo = "soma"
+var = "val_uti"
+descricao = "Valor de UTI (val_uti)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "valor_uci"
+rotulo = "Valor da UCI (R$)"
+tipo = "soma"
+var = "val_uci"
+descricao = "Valor de unidade de cuidados intermediários (val_uci)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "dias_permanencia"
+rotulo = "Dias de permanência"
+tipo = "soma"
+var = "dias_perm"
+descricao = "Soma dos dias de permanência (dias_perm)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "media_permanencia"
+rotulo = "Média de permanência (dias)"
+tipo = "media"
+var = "dias_perm"
+descricao = "Dias de permanência divididos pela quantidade de AIHs."
+
+[[metricas]]
+fato = "sih.rd"
+id = "diarias"
+rotulo = "Diárias"
+tipo = "soma"
+var = "qt_diarias"
+descricao = "Quantidade de diárias (qt_diarias)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "diarias_uti"
+rotulo = "Diárias de UTI"
+tipo = "soma"
+var = "uti_mes_to"
+descricao = "Diárias de UTI no mês (uti_mes_to)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "diarias_uci"
+rotulo = "Diárias de UCI"
+tipo = "soma"
+var = "uti_int_to"
+descricao = "Diárias em unidade de cuidados intermediários (uti_int_to)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "diarias_acompanhante"
+rotulo = "Diárias de acompanhantes"
+tipo = "soma"
+var = "diar_acom"
+descricao = "Diárias de acompanhante (diar_acom)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "obitos"
+rotulo = "Óbitos"
+tipo = "contagem"
+condicao = { var = "morte", op = "igual", valor = true }
+descricao = "AIHs com óbito na internação (morte = sim)."
+
+[[metricas]]
+fato = "sih.rd"
+id = "taxa_mortalidade"
+rotulo = "Taxa de mortalidade (%)"
+tipo = "razao"
+numerador = "obitos"
+denominador = "registros"
+fator = 100
+descricao = "Óbitos divididos pela quantidade de AIHs, vezes 100."
+
+# faixas etárias: intervalos de idade_anos convertidos em CASE (sem junção por intervalo)
+[[faixas]]
+fato = "sih.rd"
+coluna = "idade_anos"
+tabela = "sih_aux.idade_anos_faixas"
+esquema_col = "esquema"
+ordem_col = "ordem"
+rotulo_col = "faixa"
+min_col = "idade_min"
+max_col = "idade_max"
+rotulo = "Faixa etária"   # esquema único: pirâmide etária do IBGE
+
+[[faixas]]
+fato = "sia.pa"
+coluna = "idade_anos"
+tabela = "sih_aux.idade_anos_faixas"
+esquema_col = "esquema"
+ordem_col = "ordem"
+rotulo_col = "faixa"
+min_col = "idade_min"
+max_col = "idade_max"
+rotulo = "Faixa etária"
+
+# Classificação automática (a primeira regra que casar vence; você pode corrigir na interface) ----
+[[classes]]
+padrao = '^(n_aih|cep|pa_autoriz)$'
+classe = "identificador"
+[[classes]]
+padrao = '^(ano_|mes_)'
+classe = "temporal"
+[[classes]]
+padrao = '^(val_|sp_valato|dias_perm|qt_|uti_|diar_|sp_qtd|sp_qt_|idade_anos$|idade$|pa_qtd|pa_val|pa_vl_|pa_idade$)'
+classe = "metrica"
+
+[geograficas]
+# domínios cujas chaves são lugares (mapa e drill-down geográfico)
+tabelas = ["sih_aux.munic_res_municipios", "sih_aux.munic_mov_municipios", "sih_aux.uf_arquivo_unidades_federacao",
+           "sih_aux.pa_ufmun_municipios", "sih_aux.pa_munpcn_municipios"]
+
+# Rótulos dos atributos das auxiliares (prefixo da coluna; o resto vem do nome da coluna) -------
+[pares_atributos]
+# cadastro do CNES (cnes_estabelecimentos): coluna de código → coluna com a descrição (uma variável só no painel)
+tp_pfpj = "ds_pfpj"
+nivel_dep = "ds_nivel_dep"
+co_natureza_jur = "ds_natureza_jur"
+tp_unidade = "ds_tipo_unidade"
+co_sub_tipo = "ds_sub_tipo"
+co_tipo_estabelecimento = "ds_tipo_estabelecimento"
+co_atividade_principal = "ds_atividade_principal"
+co_tipo_abrangencia = "ds_abrangencia"
+co_atividade_ensino = "ds_atividade_ensino"
+tp_gestao = "ds_gestao"
+co_motivo_desab = "ds_motivo_desab"
+
+[rotulos_atributos]
+no_razao_social = "Razão social"
+co_municipio = "Código do município (cadastro do CNES)"
+tp_pfpj = "Pessoa física ou jurídica"
+nivel_dep = "Nível de dependência"
+nu_proprietario = "CNPJ ou CPF do proprietário"
+no_mantenedora = "Mantenedora"
+co_natureza_jur = "Natureza jurídica (cadastro do CNES)"
+tp_unidade = "Tipo de unidade"
+co_sub_tipo = "Subtipo de unidade"
+co_tipo_estabelecimento = "Tipo de estabelecimento"
+co_atividade_principal = "Atividade principal"
+co_tipo_abrangencia = "Abrangência"
+co_atividade_ensino = "Atividade de ensino"
+tp_gestao = "Tipo de gestão (cadastro do CNES)"
+co_motivo_desab = "Motivo da desativação"
+competencia_cnes = "Competência do cadastro do CNES"
+leitos_obstetricia_existentes = "Leitos de obstetrícia existentes"
+leitos_obstetricia_sus = "Leitos de obstetrícia SUS"
+leitos_pediatria_existentes = "Leitos de pediatria existentes"
+leitos_pediatria_sus = "Leitos de pediatria SUS"
+leitos_longa_permanencia_existentes = "Leitos de longa permanência existentes"
+leitos_longa_permanencia_sus = "Leitos de longa permanência SUS"
+leitos_psiquiatria_existentes = "Leitos de psiquiatria existentes"
+leitos_psiquiatria_sus = "Leitos de psiquiatria SUS"
+uti_adulto_existentes = "Leitos de UTI adulto existentes"
+uti_adulto_sus = "Leitos de UTI adulto SUS"
+uti_pediatrica_existentes = "Leitos de UTI pediátrica existentes"
+uti_pediatrica_sus = "Leitos de UTI pediátrica SUS"
+uti_neonatal_existentes = "Leitos de UTI neonatal existentes"
+uti_neonatal_sus = "Leitos de UTI neonatal SUS"
+unidade_intermediaria_adulto_existentes = "Leitos de cuidados intermediários adulto existentes"
+unidade_intermediaria_adulto_sus = "Leitos de cuidados intermediários adulto SUS"
+unidade_intermediaria_pediatrica_existentes = "Leitos de cuidados intermediários pediátrico existentes"
+unidade_intermediaria_pediatrica_sus = "Leitos de cuidados intermediários pediátrico SUS"
+unidade_intermediaria_neonatal_existentes = "Leitos de cuidados intermediários neonatal existentes"
+unidade_intermediaria_neonatal_sus = "Leitos de cuidados intermediários neonatal SUS"
+unidade_coronariana_existentes = "Leitos de unidade coronariana existentes"
+unidade_coronariana_sus = "Leitos de unidade coronariana SUS"
+leitos_hospital_dia_existentes = "Leitos de hospital-dia existentes"
+leitos_hospital_dia_sus = "Leitos de hospital-dia SUS"
+regiao = "Região"
+regiao_saude = "Região de saúde"
+macrorregiao_saude = "Macrorregião de saúde"
+regiao_metropolitana = "Região metropolitana (IBGE)"
+mesorregiao_pndr = "Mesorregião (PNDR)"
+macrorregiao_interestadual = "Macrorregião interestadual de saúde"
+amazonia_legal = "Amazônia Legal (IBGE)"
+semiarido = "Semiárido (IBGE)"
+pantanal = "Pantanal (IBGE)"
+capital = "Capital"
+uf = "UF"
+uf_sigla = "UF"
+uf_nome = "UF (nome)"
+tipo_hospital = "Hospital universitário ou federal"
+categoria = "Categoria"
+"aps_diagnosticos.original" = "Código original"
+"aps_diagnosticos.categoria" = "Categoria"
+"aps_diagnosticos.capitulo" = "Capítulo"
+grupo = "Grupo"
+"proc_rea_procedimentos.grupo" = "Grupo de procedimento"
+"complexidade" = "Complexidade na Tabela SUS"
+"financiamento" = "Financiamento na Tabela SUS"
+"valor_sh" = "Valor do serviço hospitalar na Tabela SUS (R$)"
+"valor_sa" = "Valor do serviço ambulatorial na Tabela SUS (R$)"
+"valor_sp" = "Valor do serviço profissional na Tabela SUS (R$)"
+"situacao" = "Situação na Tabela SUS"
+"competencia_inicial" = "Na Tabela SUS desde"
+"excluido_em" = "Excluído da Tabela SUS em"
+"nat_jur_naturezas.grupo" = "Grupo da natureza jurídica"
+"nat_jur_naturezas.esfera" = "Esfera administrativa"
+"sp_pf_cbo_ocupacoes.grande_grupo" = "Grande grupo"
+"sp_pf_cbo_ocupacoes.subgrupo_principal" = "Subgrupo principal"
+"sp_pf_cbo_ocupacoes.subgrupo" = "Subgrupo"
+"sp_pf_cbo_ocupacoes.familia" = "Família"
+"sp_pf_cbo_ocupacoes.saude" = "Profissional de saúde (CNES)"
+responsavel = "Responsável pelo estabelecimento"
+capitulo = "Capítulo"
+agravo_notificacao = "Agravo de notificação"
+agravo_bloqueio = "Agravo de bloqueio"
+icsap_condicao = "ICSAP — condição"
+icsap_grupo = "ICSAP — grupo"
+subgrupo = "Subgrupo"
+forma = "Forma de organização"
+componente = "Componente (SH/SP)"
+origem = "Origem do valor"
+esfera = "Esfera"
+sigla = "Sigla"
+quilombo_situacao = "Quilombos (Fundação Palmares e Censo 2022)"
+indigena_situacao = "População indígena (Censo 2022)"
+favela = "Favelas e comunidades urbanas (Censo 2022)"
+fronteira_situacao = "Fronteira internacional (IBGE)"
+ivs_faixa = "Faixa de vulnerabilidade social (IVS)"
+idhm_faixa = "Faixa do IDHM"
+populacao_2022 = "População (Censo 2022)"
+
+# Código na frente do texto ("XXXX - TEXTO"): vale para todo domínio com código e descrição,
+# exceto os códigos sintéticos criados aqui (situações, faixas, categorias de hospital)
+[codigo_na_frente]
+exceto = ["gestao", "uf_arquivo", "quilombo_situacao", "indigena_situacao", "fronteira_situacao", "tipo_hospital",
+          "ivs_faixa", "idhm_faixa", "regiao",
+          # código sem uso para quem lê a tabela (pedido do usuário em 2026-12-06)
+          "sexo", "pa_sexo", "raca_cor", "pa_racacor", "car_int", "pa_catend", "faixa_etaria", "nacional",
+          "tp_pfpj", "nivel_dep",
+          # só o nome (pedido do usuário em 2026-12-07)
+          "etnia", "pa_etnia", "ident", "espec", "complex", "cobranca", "icsap_grupo"]
+
+# Formato de exibição dos códigos (tabela.coluna; views herdam da tabela base)
+[formato_codigo]
+"sih_aux.diag_princ_cid10.codigo" = "cid"
+"sih_aux.proc_rea_procedimentos.codigo" = "zeros10"
+"sih_aux.proc_rea_procedimentos.grupo_codigo" = "zeros2"
+"sih_aux.proc_rea_procedimentos.subgrupo_codigo" = "zeros4"
+"sih_aux.proc_rea_procedimentos.forma_codigo" = "zeros6"
+"sih_aux.cnes_estabelecimentos.codigo" = "zeros7"
+"sih_aux.sp_pf_cbo_ocupacoes.codigo" = "zeros6"
+# capítulo da CID-10 em algarismos romanos, como na classificação (guardado como número, para ordenar de I a XXII)
+"sih_aux.diag_princ_cid10.capitulo_numero" = "romano"
+"sih_aux.aps_diagnosticos.capitulo_codigo" = "romano"
+
+[ocultar_atributos]
+# colunas das auxiliares que não viram variáveis (metadados de origem, formatação)
+colunas = ["fonte_nome", "fonte_descricao", "codigo_formatado", "ignorado", "uf_codigo", "uf_nome"]
+[ocultar_atributos.por_tabela]
+# cadastro do CNES: município e UF são sempre os do município do estabelecimento (conferido nos dados);
+# a natureza jurídica do painel é a do registro (AIH, BPA), com grupo e esfera
+cnes_estabelecimentos = ["co_municipio", "uf_sigla", "co_natureza_jur", "ds_natureza_jur"]
+# Tabela SUS: valores e datas de inclusão/exclusão fora do painel (pedido do usuário em 2026-12-07)
+proc_rea_procedimentos = ["valor_sh", "valor_sa", "valor_sp", "competencia_inicial", "competencia_final", "excluido_em"]
+# diagnóstico da APS: código original e classificação já estão no próprio código
+aps_diagnosticos = ["original_codigo", "original_descricao"]
+
+# ordem dos atributos (hierarquia da CID-10: capítulo, grupo, categoria; depois as listas)
+[ordem_atributos]
+diag_princ_cid10 = ["capitulo_numero", "grupo_codigo", "categoria_codigo", "agravo_notificacao", "agravo_bloqueio",
+                    "icsap_grupo_numero", "icsap_condicao"]
+aps_diagnosticos = ["classificacao", "capitulo_codigo", "grupo_codigo", "categoria_codigo", "agravo_notificacao",
+                    "agravo_bloqueio", "icsap_grupo_numero", "icsap_condicao"]
+sp_pf_cbo_ocupacoes = ["grande_grupo_codigo", "subgrupo_principal_codigo", "subgrupo_codigo", "familia_codigo", "saude"]
+
+# Hierarquias para detalhar (drill-down): do nível mais agregado ao mais fino. Os caminhos são
+# relativos ao fato; no SP valem também pelas colunas do RD (prefixo @rd/), resolvido sozinho.
+# Datas detalham pelo agrupamento (ano → mês → dia), sem precisar estar aqui.
+[[hierarquias]]
+nome = "Residência do paciente"
+niveis = ["munic_res/regiao_codigo", "munic_res/uf_sigla", "munic_res/macrorregiao_saude_codigo", "munic_res/regiao_saude_codigo", "munic_res"]
+
+[[hierarquias]]
+nome = "Local de internação"
+niveis = ["munic_mov/regiao_codigo", "munic_mov/uf_sigla", "munic_mov/macrorregiao_saude_codigo", "munic_mov/regiao_saude_codigo", "munic_mov", "cnes"]
+
+[[hierarquias]]
+nome = "Financiamento"
+niveis = ["financ", "faec_tp"]
+
+[[hierarquias]]
+nome = "Ocupação do profissional (PA)"
+niveis = ["pa_cbocod/grande_grupo_codigo", "pa_cbocod/subgrupo_principal_codigo", "pa_cbocod/subgrupo_codigo",
+          "pa_cbocod/familia_codigo", "pa_cbocod"]
+
+[[hierarquias]]
+nome = "Natureza jurídica"
+niveis = ["nat_jur/grupo_codigo", "nat_jur"]
+
+[[hierarquias]]
+nome = "Natureza jurídica (PA)"
+niveis = ["pa_nat_jur/grupo_codigo", "pa_nat_jur"]
+
+[[hierarquias]]
+nome = "Diagnóstico principal"
+niveis = ["diag_princ/capitulo_numero", "diag_princ/grupo_codigo", "diag_princ/categoria_codigo", "diag_princ"]
+
+[[hierarquias]]
+nome = "Procedimento realizado"
+niveis = ["proc_rea/grupo_codigo", "proc_rea/subgrupo_codigo", "proc_rea/forma_codigo", "proc_rea"]
+
+[[hierarquias]]
+nome = "Procedimento do item"
+niveis = ["sp_atoprof/grupo_codigo", "sp_atoprof/subgrupo_codigo", "sp_atoprof/forma_codigo", "sp_atoprof"]
+
+[[hierarquias]]
+nome = "Ocupação do profissional"
+niveis = ["sp_pf_cbo/grande_grupo_codigo", "sp_pf_cbo/subgrupo_principal_codigo", "sp_pf_cbo/subgrupo_codigo",
+          "sp_pf_cbo/familia_codigo", "sp_pf_cbo"]
+
+# Mapas (malhas do IBGE, baixadas uma vez para dados/geo): domínios cujas chaves são códigos de lugar
+[mapa]
+municipio = ["sih_aux.munic_res_municipios", "sih_aux.munic_mov_municipios"]   # chave: IBGE 6 dígitos
+uf_ibge_atributos = ["uf_codigo"]                                               # atributo com o código IBGE da UF
+uf_sigla_atributos = ["uf_sigla"]                                               # atributo com a sigla da UF
+uf_sigla = ["sih_aux.uf_arquivo_unidades_federacao"]                            # chave: sigla da UF
+# atributos territoriais dos municípios (mapa: cada município com a cor do seu grupo; fluxos: centro do grupo)
+agrupamentos = ["regiao_saude_codigo", "macrorregiao_saude_codigo", "regiao_metropolitana_codigo",
+                "mesorregiao_pndr_codigo", "macrorregiao_interestadual_codigo", "regiao_codigo"]
+
+# Fichas técnicas (menu ⋯ › Ficha técnica; tabsus web fichas → docs/fichas): texto que não sai do catálogo -----------
+[fichas."sih.rd"]
+notas = [
+  "Cada arquivo do FTP traz as AIHs processadas num mês por uma UF: o ano e o mês do arquivo são os da competência de processamento, não os da internação (para estes, use Ano do atendimento e Mês/Ano do atendimento).",
+  "Uma internação longa pode gerar mais de uma AIH (AIH de continuidade, tipo 5): a quantidade de AIHs não é número de pessoas nem de internações distintas.",
+  "Valores em reais, como pagos no processamento (incluem os complementos federal e local quando houver).",
+  "As variáveis do cadastro do estabelecimento vêm da base completa do CNES da competência mais recente, e não do mês da AIH; estabelecimentos que já não estão na base são buscados na competência do último registro.",
+  "Layout de 2008 em diante (RD2008.DEF).",
+]
+
+[fichas."sih.sp"]
+notas = [
+  "Cada registro é um item (procedimento ou ato profissional) de uma AIH do RD; a ligação usa ano e UF do arquivo, número da AIH e data de saída.",
+  "No painel, este conjunto fica dentro de Internações: as métricas dos itens aparecem lá, e as variáveis da AIH vêm do RD.",
+  "Só 10 dos campos do SP são importados: os demais repetem o RD ou vêm sempre vazios na disseminação.",
+  "Valor do item em reais (guardado em centavos).",
+]
+
+[fichas."sia.pa"]
+notas = [
+  "Produção ambulatorial processada (BPA consolidado, BPA individualizado, APAC e RAAS): o ano e o mês do arquivo são os do processamento; Ano e Mês/Ano do atendimento vêm da competência informada.",
+  "O BPA consolidado não identifica o paciente: sexo, idade, raça/cor e residência vêm como “não exigido” nesses registros.",
+  "Quantidade e valor aprovados são o que foi aceito no processamento; apresentados são o que o estabelecimento informou.",
+  "Arquivos grandes vêm em partes no FTP (PASP2501a.dbc, PASP2501b.dbc...); cada parte é carregada separadamente.",
+  "36 dos 62 campos do layout são importados (escolha de 2026-11-27; tipo de gestão do estado ou município retirado em 2026-12-07).",
+]
+
+[fichas."aps.ai_diagnostico"]
+origem = "API pública do SIAPS (Ministério da Saúde), práticas assistenciais: https://apisiaps.saude.gov.br/api/public/praticas-assistenciais"
+notas = [
+  "Tabela já agregada pelo Ministério da Saúde por município, mês e pelas dimensões disponíveis: não há registros individuais, e a medida é a quantidade de atendimentos.",
+  "As combinações de dimensões são consultadas aos poucos na API (carga contínua), para não sobrecarregar o serviço.",
+  "O diagnóstico pode estar em CID-10 ou em CIAP2; os subitens da CID-10 (capítulo, grupo, categoria, agravos, ICSAP) não se aplicam à CIAP2.",
+]
+
+[fichas."aps.ai_profissional"]
+origem = "API pública do SIAPS (Ministério da Saúde), práticas assistenciais: https://apisiaps.saude.gov.br/api/public/praticas-assistenciais"
+notas = [
+  "Tabela já agregada pelo Ministério da Saúde por município, mês, categoria profissional e tipo de equipe: a medida é a quantidade de atendimentos.",
+]
+
+[fichas."sih.ocupacao"]
+origem = "Calculada neste computador a partir do RD, do SP e dos arquivos mensais de leitos do CNES (FTP do DATASUS, /dissemin/publicos/CNES/200508_/Dados/LT, LTUFAAMM.dbc)."
+notas = [
+  "Taxa de ocupação = pacientes-dia ÷ leitos-dia × 100, calculada depois de somar (soma ÷ soma) no recorte escolhido.",
+  "Leitos-dia = leitos do CNES no mês × dias do mês. O mês do CNES é o mesmo da competência de processamento da AIH.",
+  "Pacientes-dia das unidades intensivas e intermediárias: diárias cobradas no SP (grupo 08.02.01); dos demais leitos: dias de permanência da AIH menos os dias nessas unidades, na modalidade dada pela especialidade do leito.",
+  "A AIH é registrada no mês de processamento: uma permanência longa conta inteira no mês em que foi apresentada. A taxa anual é mais estável que a mensal.",
+]

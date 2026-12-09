@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.venv/
+var/
+config.toml
+.stignore
+.claude/settings.local.json
+target/
+tabsus/_dbc*.so
+tabsus/_dbc*.pyd
+build/
+!rust/.cargo/config.toml

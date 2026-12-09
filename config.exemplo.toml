@@ -1,0 +1,42 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copie para ~/.config/tabsus/config.toml (Linux) e ajuste. Todos os valores abaixo são opcionais (há padrões no código).
+
+[origem]
+# "ftp":       baixa direto de ftp.datasus.gov.br (cada arquivo é baixado, carregado e apagado)
+# "diretorio": lê de uma pasta local (ex.: carga inicial: tabsus sync --origem diretorio)
+tipo = "ftp"
+dados = "~/Datasus/SIH/Dados"        # onde estão os RDUFAAMM.dbc
+auxiliares = "~/Datasus/SIH"         # onde estão RD2008.DEF, CNV/ e DBF/ (TAB_SIH.zip extraído)
+
+[ftp]
+host = "ftp.datasus.gov.br"
+dados = "/dissemin/publicos/SIHSUS/200801_/Dados"
+auxiliar_dir = "/dissemin/publicos/SIHSUS/200801_/Auxiliar"
+auxiliar_zip = "TAB_SIH.zip"
+manter_cache = false                 # true mantém os .dbc baixados em dados/cache
+
+[carga]
+prefixo = "RD"
+arquivo_def = "RD2008.DEF"
+anos_anteriores = 10                 # sem escolha no painel (Gerenciar dados): ano atual - 10 .. ano atual
+workers = 0                          # 0 = o do perfil de uso da máquina (painel: Uso da máquina)
+remover_ausentes = true              # arquivo sumiu da origem (dentro da janela) => remove o Parquet
+min_arquivos_listagem = 500          # trava: não remove nada se a listagem vier menor que isso
+codificacao_padrao = "cp850"
+diretorio_trabalho = "var"           # temporários, cache e logs (relativo ao projeto)
+consultar_apis = true                # completa nomes de CNES ausentes via API pública (CNES/MS)
+
+[tabela]
+schema_dados = "sih"
+nome = "rd"
+schema_auxiliar = "sih_aux"
+campos_data = ["dt_inter", "dt_saida"]
+# códigos C só com dígitos convertidos para inteiro (padrão: lista em tabsus/config.py)
+# campos_numericos = ["uf_zi", "proc_rea", "munic_res", ...]
+
+
+# Tabelas de dados sincronizadas (ordem). Os conjuntos (rd, sp) e seus campos estão em tabsus/config.py;
+# aqui é possível sobrepor, por exemplo (para escolher as tabelas, use `sincronizar = ["rd"]` no topo do arquivo):
+# [conjuntos.sp.tabela]
+# campos_incluidos = ["sp_naih", "sp_dtsaida", ...]
+

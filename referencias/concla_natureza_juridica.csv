@@ -1,0 +1,100 @@
+nivel;codigo;nome
+grupo;1;Administração Pública
+grupo;2;Entidades Empresariais
+grupo;3;Entidades sem Fins Lucrativos
+grupo;4;Pessoas Físicas
+grupo;5;Organizações Internacionais e Outras Instituições Extraterritoriais
+natureza;1015;Órgão Público do Poder Executivo Federal
+natureza;1023;Órgão Público do Poder Executivo Estadual ou do Distrito Federal
+natureza;1031;Órgão Público do Poder Executivo Municipal
+natureza;1040;Órgão Público do Poder Legislativo Federal
+natureza;1058;Órgão Público do Poder Legislativo Estadual ou do Distrito Federal
+natureza;1066;Órgão Público do Poder Legislativo Municipal
+natureza;1074;Órgão Público do Poder Judiciário Federal
+natureza;1082;Órgão Público do Poder Judiciário Estadual
+natureza;1104;Autarquia Federal
+natureza;1112;Autarquia Estadual ou do Distrito Federal
+natureza;1120;Autarquia Municipal
+natureza;1139;Fundação Pública de Direito Público Federal
+natureza;1147;Fundação Pública de Direito Público Estadual ou do Distrito Federal
+natureza;1155;Fundação Pública de Direito Público Municipal
+natureza;1163;Órgão Público Autônomo Federal
+natureza;1171;Órgão Público Autônomo Estadual ou do Distrito Federal
+natureza;1180;Órgão Público Autônomo Municipal
+natureza;1198;Comissão Polinacional
+natureza;1210;Consórcio Público de Direito Público (Associação Pública)
+natureza;1228;Consórcio Público de Direito Privado
+natureza;1236;Estado ou Distrito Federal
+natureza;1244;Município
+natureza;1252;Fundação Pública de Direito Privado Federal
+natureza;1260;Fundação Pública de Direito Privado Estadual ou do Distrito Federal
+natureza;1279;Fundação Pública de Direito Privado Municipal
+natureza;1287;Fundo Público da Administração Indireta Federal
+natureza;1295;Fundo Público da Administração Indireta Estadual ou do Distrito Federal
+natureza;1309;Fundo Público da Administração Indireta Municipal
+natureza;1317;Fundo Público da Administração Direta Federal
+natureza;1325;Fundo Público da Administração Direta Estadual ou do Distrito Federal
+natureza;1333;Fundo Público da Administração Direta Municipal
+natureza;1341;União
+natureza;1350;Entidade Pública sob Regime Especial
+natureza;2011;Empresa Pública
+natureza;2038;Sociedade de Economia Mista
+natureza;2046;Sociedade Anônima Aberta
+natureza;2054;Sociedade Anônima Fechada
+natureza;2062;Sociedade Empresária Limitada
+natureza;2070;Sociedade Empresária em Nome Coletivo
+natureza;2089;Sociedade Empresária em Comandita Simples
+natureza;2097;Sociedade Empresária em Comandita por Ações
+natureza;2127;Sociedade em Conta de Participação
+natureza;2135;Empresário (Individual)
+natureza;2143;Cooperativa
+natureza;2151;Consórcio de Sociedades
+natureza;2160;Grupo de Sociedades
+natureza;2178;Estabelecimento, no Brasil, de Sociedade Estrangeira
+natureza;2194;Estabelecimento, no Brasil, de Empresa Binacional Argentino-Brasileira
+natureza;2216;Empresa Domiciliada no Exterior
+natureza;2224;Clube/Fundo de Investimento
+natureza;2232;Sociedade Simples Pura
+natureza;2240;Sociedade Simples Limitada
+natureza;2259;Sociedade Simples em Nome Coletivo
+natureza;2267;Sociedade Simples em Comandita Simples
+natureza;2275;Empresa Binacional
+natureza;2283;Consórcio de Empregadores
+natureza;2291;Consórcio Simples
+natureza;2305;Empresa Individual de Responsabilidade Limitada (de Natureza Empresária)
+natureza;2313;Empresa Individual de Responsabilidade Limitada (de Natureza Simples)
+natureza;2321;Sociedade Unipessoal de Advogados
+natureza;2330;Cooperativas de Consumo
+natureza;2348;Empresa Simples de Inovação - Inova Simples
+natureza;2356;Investidor Não Residente
+natureza;3034;Serviço Notarial e Registral (Cartório)
+natureza;3069;Fundação Privada
+natureza;3077;Serviço Social Autônomo
+natureza;3085;Condomínio Edilício
+natureza;3107;Comissão de Conciliação Prévia
+natureza;3115;Entidade de Mediação e Arbitragem
+natureza;3131;Entidade Sindical
+natureza;3204;Estabelecimento, no Brasil, de Fundação ou Associação Estrangeiras
+natureza;3212;Fundação ou Associação Domiciliada no Exterior
+natureza;3220;Organização Religiosa
+natureza;3239;Comunidade Indígena
+natureza;3247;Fundo Privado
+natureza;3255;Órgão de Direção Nacional de Partido Político
+natureza;3263;Órgão de Direção Regional de Partido Político
+natureza;3271;Órgão de Direção Local de Partido Político
+natureza;3280;Comitê Financeiro de Partido Político
+natureza;3298;Frente Plebiscitária ou Referendaria
+natureza;3301;Organização Social (OS)
+natureza;3310;Demais Condomínios
+natureza;3328;Plano de Benefícios de Previdência Complementar Fechada
+natureza;3999;Associação Privada
+natureza;4014;Empresa Individual Imobiliária
+natureza;4022;Segurado Especial
+natureza;4081;Contribuinte individual
+natureza;4090;Candidato a Cargo Político Eletivo
+natureza;4111;Leiloeiro
+natureza;4120;Produtor Rural (Pessoa Física)
+natureza;4138;Pessoas Físicas Contribuintes da CBS e do IBS
+natureza;5010;Organização Internacional
+natureza;5029;Representação Diplomática Estrangeira
+natureza;5037;Outras Instituições Extraterritoriais

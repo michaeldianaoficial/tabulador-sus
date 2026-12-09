@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[Unit]
+Description=Tabulador SUS: tabulador de dados do SIH/SUS e do SIA/SUS no navegador (porta @PORTA@)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@RAIZ@
+ExecStart=@VENV@/bin/tabsus web servir --host @HOST@ --porta @PORTA@
+Restart=on-failure
+RestartSec=5
+Nice=5
+
+[Install]
+WantedBy=default.target

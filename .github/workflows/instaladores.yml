@@ -1,0 +1,155 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Instaladores do Tabulador SUS: Linux (pacote .tar.gz com o módulo Rust já compilado e o instalador do Fedora),
+# Windows (instalador .exe com Python embutido, sem precisar de administrador), macOS (.dmg, chip Apple e Intel)
+# e Flatpak (qualquer Linux).
+# Roda em cada etiqueta de versão (v0.2.0...) e pode ser disparado à mão (aba Actions › Run workflow).
+# Numa etiqueta, os instaladores vão para a página de versões (Releases) do repositório.
+name: instaladores
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PYTHON_VERSAO: "3.12"
+  PYTHON_EMBUTIDO: "3.12.10"   # pacote "embeddable" do python.org usado no instalador do Windows
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSAO }}
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Compilar o módulo de leitura dos DBC (Rust)
+        run: |
+          python -m venv .venv-build
+          .venv-build/bin/pip install -q -e .
+          CARGO_TARGET_DIR="$RUNNER_TEMP/rust" tools/compilar_rust.sh "$PWD/.venv-build/bin/python"
+      - name: Testes sem dados (textos e importação)
+        run: |
+          .venv-build/bin/python -c "import tabsus.cli, tabsus.bi.motor, tabsus.bi.fichas, tabsus.avisos; print('ok')"
+      - name: Empacotar
+        run: |
+          V="${GITHUB_REF_NAME#v}"; [ "$GITHUB_REF_TYPE" = tag ] || V="dev-${GITHUB_SHA::7}"
+          N="tabulador-sus-$V-linux-x86_64"
+          mkdir -p "dist/$N"
+          git archive HEAD | tar -x -C "dist/$N"
+          cp tabsus/_dbc.abi3.so "dist/$N/tabsus/"
+          tar -C dist -czf "dist/$N.tar.gz" "$N"
+          echo "PACOTE=dist/$N.tar.gz" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linux
+          path: ${{ env.PACOTE }}
+
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_EMBUTIDO }}
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Compilar o módulo de leitura dos DBC (Rust)
+        run: |
+          $env:CARGO_TARGET_DIR = "$env:RUNNER_TEMP\rust"
+          $env:PYO3_PYTHON = (Get-Command python).Source
+          Push-Location rust; cargo build --release; Pop-Location
+          Copy-Item "$env:CARGO_TARGET_DIR\release\_dbc.dll" tabsus\_dbc.pyd
+      - name: Montar o Python embutido com as dependências
+        run: |
+          $app = "dist\app"
+          New-Item -ItemType Directory -Force "$app\python" | Out-Null
+          $zip = "python-$env:PYTHON_EMBUTIDO-embed-amd64.zip"
+          Invoke-WebRequest "https://www.python.org/ftp/python/$env:PYTHON_EMBUTIDO/$zip" -OutFile $zip
+          Expand-Archive $zip "$app\python"
+          # o Python embutido ignora site-packages e a pasta do programa: libera os dois no arquivo ._pth
+          $pth = Get-ChildItem "$app\python\python*._pth" | Select-Object -First 1
+          Set-Content $pth.FullName "python312.zip`r`n.`r`nLib\site-packages`r`n..\programa`r`nimport site"
+          python -m pip install -q --upgrade pip
+          python -m pip install -q --target "$app\python\Lib\site-packages" ".[web,app,ia]"
+          # o código do programa fica fora do site-packages (a pasta "programa"), com o módulo Rust
+          git archive --format=zip -o programa.zip HEAD
+          Expand-Archive programa.zip "$app\programa"
+          Copy-Item tabsus\_dbc.pyd "$app\programa\tabsus\"
+          Remove-Item -Recurse -Force "$app\python\Lib\site-packages\tabsus*" -ErrorAction SilentlyContinue
+      - name: Teste do Python embutido
+        run: |
+          dist\app\python\python.exe -c "import tabsus.cli, tabsus._dbc, tabsus.bi.app, webview; print('ok')"
+      - name: Gerar o instalador (Inno Setup)
+        run: |
+          $v = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { "dev-$($env:GITHUB_SHA.Substring(0,7))" }
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DVersao=$v" "/DOrigem=$PWD\dist\app" "/O$PWD\dist" instaladores\windows\tabsus.iss
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows
+          path: dist\*.exe
+
+  macos:
+    strategy:
+      fail-fast: false   # um erro numa arquitetura não cancela a outra
+      matrix:
+        maquina: [macos-latest, macos-15-intel]   # chip Apple (arm64) e Intel (x86_64)
+    runs-on: ${{ matrix.maquina }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Ferramenta do ícone
+        run: brew install librsvg
+      - name: Montar o aplicativo e o .dmg
+        run: |
+          V="${GITHUB_REF_NAME#v}"; [ "$GITHUB_REF_TYPE" = tag ] || V="dev-${GITHUB_SHA::7}"
+          bash instaladores/macos/montar.sh "$V" "$PWD/dist"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: macos-${{ matrix.maquina }}
+          path: dist/*.dmg
+
+  flatpak:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-50
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v7
+      - name: Nome do pacote
+        run: |
+          V="${GITHUB_REF_NAME#v}"; [ "$GITHUB_REF_TYPE" = tag ] || V="dev-${GITHUB_SHA::7}"
+          echo "PACOTE=tabulador-sus-$V.flatpak" >> "$GITHUB_ENV"
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: ${{ env.PACOTE }}
+          manifest-path: instaladores/flatpak/io.github.michaeldianaoficial.TabuladorSUS.yml
+          cache-key: flatpak-${{ hashFiles('instaladores/flatpak/*.yml', 'rust/Cargo.lock') }}
+          upload-artifact: false
+      - uses: actions/upload-artifact@v7
+        with:
+          name: flatpak
+          path: ${{ env.PACOTE }}
+
+  versao:
+    if: github.ref_type == 'tag'
+    needs: [linux, windows, macos, flatpak]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: |
+            dist/linux/*
+            dist/windows/*
+            dist/macos-*/*
+            dist/flatpak/*
+          generate_release_notes: true

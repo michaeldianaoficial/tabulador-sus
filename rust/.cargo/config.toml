@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# macOS: um módulo de extensão do Python não se liga à biblioteca do Python; os símbolos dela são resolvidos quando
+# o Python carrega o módulo. Sem isto, o linker da Apple acusa "symbol(s) not found" (o maturin faz o mesmo).
+[target.x86_64-apple-darwin]
+rustflags = ["-C", "link-arg=-undefined", "-C", "link-arg=dynamic_lookup"]
+
+[target.aarch64-apple-darwin]
+rustflags = ["-C", "link-arg=-undefined", "-C", "link-arg=dynamic_lookup"]

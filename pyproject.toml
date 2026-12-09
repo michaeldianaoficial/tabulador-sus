@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabsus"
+version = "0.2.0"
+description = "Tabulador SUS: dados públicos do SUS (SIH, SIA, CNES, Atenção Primária) num armazém Parquet consultado pelo DuckDB, com tabulador no navegador"
+license = "AGPL-3.0-or-later"
+readme = "README.md"
+classifiers = ["Natural Language :: Portuguese (Brazilian)"]
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1", "xlrd>=2.0", "duckdb>=1.4"]
+
+[project.optional-dependencies]
+web = ["fastapi>=0.115", "uvicorn>=0.32", "openpyxl>=3.1"]
+# janela própria (tabsus app): Qt WebEngine no Linux; Edge WebView2 no Windows e WebKit no macOS
+app = ["pywebview[qt]>=5; sys_platform == 'linux'", "pywebview>=5; sys_platform != 'linux'"]
+# assistente com o Claude (os demais provedores não precisam de pacote extra)
+ia = ["anthropic>=1.0"]
+
+[project.scripts]
+tabsus = "tabsus.cli:main"
+
+[project.gui-scripts]
+tabsus-app = "tabsus.janela:principal"
+
+[tool.setuptools.packages.find]
+include = ["tabsus*"]   # inclui tabsus.bi.static e .vendor (pastas de arquivos do painel)
+
+[tool.setuptools.package-data]
+"tabsus.bi" = ["modelo.toml"]
+"tabsus.bi.static" = ["*"]
+"tabsus.bi.static.vendor" = ["*"]
+
+[project.urls]
+Homepage = "https://github.com/michaeldianaoficial/tabulador-sus"

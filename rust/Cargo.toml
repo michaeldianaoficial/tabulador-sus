@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[package]
+name = "tabsus-dbc"
+version = "0.2.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Leitura dos arquivos DBC/DBF do DATASUS para o Tabulador SUS (módulo Python tabsus._dbc)"
+publish = false
+
+[lib]
+name = "_dbc"
+crate-type = ["cdylib"]
+
+[dependencies]
+# abi3: um só binário serve para qualquer Python a partir do 3.11
+pyo3 = { version = "0.25", features = ["extension-module", "abi3-py311"] }
+
+[profile.release]
+lto = true
+codegen-units = 1

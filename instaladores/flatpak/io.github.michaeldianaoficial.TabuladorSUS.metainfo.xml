@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<component type="desktop-application">
+  <id>io.github.michaeldianaoficial.TabuladorSUS</id>
+  <name>Tabulador SUS</name>
+  <summary>Tabulação dos dados públicos do SUS</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <description>
+    <p>Baixa os dados públicos do SUS (internações do SIH, produção ambulatorial do SIA e cadastro do CNES)
+    para o seu computador e permite tabular arrastando variáveis para linhas, colunas, valores e filtros, com
+    gráficos, mapas, fluxos de atendimento e exportação.</p>
+  </description>
+  <url type="homepage">https://github.com/michaeldianaoficial/tabulador-sus</url>
+  <url type="bugtracker">https://github.com/michaeldianaoficial/tabulador-sus/issues</url>
+  <launchable type="desktop-id">io.github.michaeldianaoficial.TabuladorSUS.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+</component>

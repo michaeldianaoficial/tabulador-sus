@@ -1,0 +1,3607 @@
+nivel;codigo;titulo
+grande_grupo;0;Membros das forças armadas, policiais e bombeiros militares
+grande_grupo;1;Membros superiores do poder público, dirigentes de organizações de interesse público e de empresas, gerentes
+grande_grupo;2;Profissionais das ciências e das artes
+grande_grupo;3;Técnicos de nivel médio
+grande_grupo;4;Trabalhadores de serviços administrativos
+grande_grupo;5;Trabalhadores dos serviços, vendedores do comércio em lojas e mercados
+grande_grupo;6;Trabalhadores agropecuários, florestais e da pesca
+grande_grupo;7;Trabalhadores da produção de bens e serviços industriais
+grande_grupo;8;Trabalhadores da produção de bens e serviços industriais
+grande_grupo;9;Trabalhadores em serviços de reparação e manutenção
+subgrupo_principal;01;Membros das forças armadas
+subgrupo_principal;02;Policiais militares
+subgrupo_principal;03;Bombeiros militares
+subgrupo_principal;11;Membros superiores e dirigentes do poder público
+subgrupo_principal;12;Dirigentes de empresas e organizações (exceto de interesse público)
+subgrupo_principal;13;Diretores e gerentes em empresa de serviços de saúde, da educação, ou de serviços culturais, sociais ou pessoais
+subgrupo_principal;14;Gerentes
+subgrupo_principal;20;Pesquisadores e profissionais policientíficos
+subgrupo_principal;21;Profissionais das ciências exatas, físicas e da engenharia
+subgrupo_principal;22;Profissionais das ciências biológicas, da saúde e afins
+subgrupo_principal;23;Profissionais do ensino
+subgrupo_principal;24;Profissionais das ciências jurídicas
+subgrupo_principal;25;Profissionais das ciências sociais e humanas
+subgrupo_principal;26;Comunicadores, artistas e religiosos
+subgrupo_principal;27;Profissionais em gastronomia
+subgrupo_principal;30;Técnicos polivalentes
+subgrupo_principal;31;Técnicos de nível médio das ciências físicas, químicas, engenharia e afins
+subgrupo_principal;32;Técnicos de nível médio das ciências biológicas, bioquímicas, da saúde e afins
+subgrupo_principal;33;Professores leigos e de nível médio
+subgrupo_principal;34;Técnicos de nível médio em serviços de transportes
+subgrupo_principal;35;Técnicos de nivel médio nas ciências administrativas
+subgrupo_principal;37;Técnicos em nivel médio dos serviços culturais, das comunicações e dos desportos
+subgrupo_principal;39;Outros técnicos de nível médio
+subgrupo_principal;41;Escriturários
+subgrupo_principal;42;Trabalhadores de atendimento ao público
+subgrupo_principal;51;Trabalhadores dos serviços
+subgrupo_principal;52;Vendedores e prestadores de serviços do comércio
+subgrupo_principal;61;Produtores na exploração agropecuária
+subgrupo_principal;62;Trabalhadores na exploração agropecuária
+subgrupo_principal;63;Pescadores e extrativistas florestais
+subgrupo_principal;64;Trabalhadores da mecanização agropecuária e florestal
+subgrupo_principal;71;Trabalhadores da indústria extrativa e da construção civil
+subgrupo_principal;72;Trabalhadores da transformação de metais e de compósitos
+subgrupo_principal;73;Trabalhadores da fabricação e instalação eletroeletrônica
+subgrupo_principal;74;Montadores de aparelhos e instrumentos de precisão e musicais
+subgrupo_principal;75;Joalheiros, vidreiros, ceramistas e afins
+subgrupo_principal;76;Trabalhadores nas indústrias têxtil, do curtimento, do vestúario e das artes gráficas
+subgrupo_principal;77;Trabalhadores das indústrias de madeira e do mobiliário
+subgrupo_principal;78;Trabalhadores de funções transversais
+subgrupo_principal;79;Trabalhadores do artesanato
+subgrupo_principal;81;Trabalhadores em indústrias de processos contínuos e outras indústrias
+subgrupo_principal;82;Trabalhadores de instalações siderúrgicas e de materiais de construção
+subgrupo_principal;83;Trabalhadores de instalações e máquinas de fabricação de celulose e papel
+subgrupo_principal;84;Trabalhadores da fabricação de alimentos, bebidas e fumo
+subgrupo_principal;86;Operadores de produção, captação, tratamento e distribuição (energia, água e utilidades)
+subgrupo_principal;87;Operadores de outras instalações industriais
+subgrupo_principal;91;Trabalhadores em serviços de reparação e manutenção mecânica
+subgrupo_principal;95;Polimantenedores
+subgrupo_principal;99;Outros trabalhadores da conservação, manutenção e reparação
+subgrupo;010;Membros das forças armadas
+subgrupo;020;Oficiais de polícia militar
+subgrupo;021;Praças de polícia militar
+subgrupo;030;Oficiais de bombeiro militar
+subgrupo;031;Praças de bombeiro militar
+subgrupo;111;Membros superiores do poder legislativo, executivo e judiciário
+subgrupo;113;Chefes de pequenas populações
+subgrupo;114;Dirigentes e administradores de organização de interesse público
+subgrupo;121;Diretores gerais
+subgrupo;122;Diretores de produção e operações
+subgrupo;123;Diretores de áreas de apoio
+subgrupo;131;Diretores e gerentes em empresa de serviços de saúde, de educação, ou de serviços culturais, sociais ou pessoais
+subgrupo;141;Gerentes de produção e operações
+subgrupo;142;Gerentes de áreas de apoio
+subgrupo;201;Profissionais da biotecnologia e metrologia
+subgrupo;202;Profissionais da eletromecânica
+subgrupo;203;Pesquisadores
+subgrupo;204;Profissionais de investigação criminal
+subgrupo;211;Matemáticos, estatísticos e afins
+subgrupo;212;Profissionais da informática
+subgrupo;213;Físicos, químicos e afins
+subgrupo;214;Engenheiros, arquitetos e afins
+subgrupo;215;Profissionais em navegação aérea, marítima e fluvial
+subgrupo;221;Biólogos e afins
+subgrupo;222;Agrônomos e afins
+subgrupo;223;Profissionais da medicina, saúde e afins
+subgrupo;224;Profissionais da educação física
+subgrupo;225;Profissionais da medicina
+subgrupo;226;Profissionais de saúde em praticas integrativas e complementares
+subgrupo;231;Professores de nível superior na educação infantil e no ensino fundamental
+subgrupo;232;Professores do ensino médio
+subgrupo;233;Professores e instrutores do ensino profissional
+subgrupo;234;Professores do ensino superior
+subgrupo;239;Outros profissionais do ensino não classificados anteriormente
+subgrupo;241;Advogados, procuradores, tabeliães e afins
+subgrupo;242;Advogados do poder judiciário e da segurança pública
+subgrupo;251;Cientistas sociais, psicólogos e afins
+subgrupo;252;Profissionais de organização e administração de empresas e afins
+subgrupo;253;Profissionais de relações públicas, publicidade, marketing e comercialização
+subgrupo;254;Auditores fiscais públicos
+subgrupo;261;Profissionais da comunicação e da informação
+subgrupo;262;Profissionais de espetáculos e das artes
+subgrupo;263;Membros de cultos religiosos e afins
+subgrupo;271;Profissionais em gastronomia e serviços de alimentação
+subgrupo;300;Técnicos mecatrônicos e eletromecânicos
+subgrupo;301;Técnicos em laboratório
+subgrupo;311;Técnico em ciências físicas e químicas
+subgrupo;312;Técnicos em construção civil, de edificações e obras de infraestrutura
+subgrupo;313;Técnicos em eletroeletrônica e fotônica
+subgrupo;314;Técnicos em metalmecânica
+subgrupo;316;Técnicos em mineralogia e geologia
+subgrupo;317;Técnicos em informática
+subgrupo;318;Desenhistas técnicos e modelistas
+subgrupo;319;Outros técnicos de nível médio das ciências físicas, químicas, engenharia e afins
+subgrupo;320;Técnicos em biologia
+subgrupo;321;Técnicos da produção agropecuária
+subgrupo;322;Técnicos da ciência da saúde humana
+subgrupo;323;Técnicos da ciência da saúde animal
+subgrupo;324;Técnicos em operação de equipamentos e instrumentos de diagnóstico
+subgrupo;325;Técnicos de bioquímica e da biotecnologia
+subgrupo;328;Técnicos em necrópsia e taxidermistas
+subgrupo;331;Professores de nível médio na educação infantil, no ensino fundamental e no profissionalizante
+subgrupo;332;Professores leigos no ensino fundamental e no profissionalizante
+subgrupo;333;Instrutores e professores de escolas livres
+subgrupo;334;Inspetores de alunos e afins
+subgrupo;341;Técnicos em navegação aérea, marítima e fluvial
+subgrupo;342;Técnicos em transportes (logística)
+subgrupo;351;Técnicos das ciências administrativas
+subgrupo;352;Técnicos de inspeção, fiscalização e coordenação administrativa
+subgrupo;353;Técnicos de nível médio em operações financeiras
+subgrupo;354;Técnicos de nivel médio em operações comerciais
+subgrupo;371;Técnicos de serviços culturais
+subgrupo;372;Técnicos em operação de câmara fotográfica , cinema e de televisão
+subgrupo;373;Técnicos em operação de emissoras de rádio, sistemas de televisão e de produtoras de vídeo
+subgrupo;374;Técnicos em operação de aparelhos de sonorização, cenografia e projeção
+subgrupo;375;Decoradores e vitrinistas
+subgrupo;376;Artistas de artes populares e modelos
+subgrupo;377;Atletas, desportistas e afins
+subgrupo;391;Técnicos de nivel médio em operações industriais
+subgrupo;395;Técnicos de apoio em pesquisa e desenvolvimento
+subgrupo;410;SUPERVISORES DE SERVIÇOS ADMINISTRATIVOS (Exceto de atendimento ao público)
+subgrupo;411;Escriturários em geral, agentes, assistentes e auxiliares administrativos
+subgrupo;412;Secretários de expediente e operadores de máquinas de escritórios
+subgrupo;413;Escriturários contábeis e de finanças
+subgrupo;414;Escriturários de controle de materiais e de apoio à produção
+subgrupo;415;Auxiliares de serviços de biblioteca, documentação e correios
+subgrupo;420;Supervisores de atendimento ao público
+subgrupo;421;Caixas, bilheteiros e afins
+subgrupo;422;Trabalhadores de informações ao público
+subgrupo;423;Despachantes
+subgrupo;424;Entrevistadores, recenseadores e afins
+subgrupo;510;Supervisores dos serviços
+subgrupo;511;Trabalhadores dos serviços de transporte e turismo
+subgrupo;512;Trabalhadores dos serviços domésticos em geral
+subgrupo;513;Trabalhadores dos serviços de hotelaria e alimentação
+subgrupo;514;Trabalhadores nos serviços de administração, conservação e manutenção de edifícios e logradouros
+subgrupo;515;Trabalhadores dos serviços de saúde
+subgrupo;516;Trabalhadores nos serviços de embelezamento e cuidados pessoais
+subgrupo;517;Trabalhadores nos serviços de proteção e segurança
+subgrupo;519;Outros trabalhadores de serviços diversos
+subgrupo;520;Supervisores de vendas e de prestação de serviços
+subgrupo;521;Vendedores e demonstradores
+subgrupo;522;Repositores e remarcadores do comércio
+subgrupo;523;Instaladores de produtos e acessórios
+subgrupo;524;Vendedores a domicílio, ambulantes e em bancas
+subgrupo;611;Produtores agropecuários em geral
+subgrupo;612;Produtores agrícolas
+subgrupo;613;Produtores em pecuária
+subgrupo;620;Supervisores na exploração agropecuária
+subgrupo;621;Trabalhadores na exploração agropecuária em geral
+subgrupo;622;Trabalhadores agrícolas
+subgrupo;623;Trabalhadores na pecuária
+subgrupo;630;Supervisores na exploração florestal e pesca
+subgrupo;631;Pescadores e caçadores
+subgrupo;632;Extrativistas florestais
+subgrupo;641;Trabalhadores da mecanização agropecuária
+subgrupo;642;Trabalhadores da mecanização florestal
+subgrupo;643;Trabalhadores da irrigação e drenagem
+subgrupo;710;Supervisores da extração mineral e da construção civil
+subgrupo;711;Trabalhadores da extração mineral
+subgrupo;712;Trabalhadores de beneficiamento de minérios e pedras ornamentais
+subgrupo;715;Trabalhadores da construção civil e obras públicas
+subgrupo;716;Trabalhadores de acabamento de obras
+subgrupo;717;Ajudantes de obras
+subgrupo;720;Supervisores da transformação de metais e de compósitos
+subgrupo;721;Trabalhadores de usinagem de metais e de compósitos
+subgrupo;722;Trabalhadores de conformação de metais e de compósitos
+subgrupo;723;Trabalhadores de tratamento térmico e de superfícies de metais e de compósitos
+subgrupo;724;Trabalhadores de montagem de tubulações, estruturas metálicas e de compósitos
+subgrupo;725;Montadores de máquinas e aparelhos mecânicos
+subgrupo;730;Supervisores de montagens e instalações eletroeletrônicas
+subgrupo;731;Montadores e instaladores de equipamentos eletroeletrônicos em geral
+subgrupo;732;Instaladores e reparadores de linhas e cabos elétricos e de comunicações
+subgrupo;740;Supervisores da mecânica de precisão e instrumentos musicais
+subgrupo;741;Montadores e ajustadores de instrumentos de precisão
+subgrupo;742;Montadores e ajustadores de instrumentos musicais
+subgrupo;750;Supervisores de joalheria, vidraria, cerâmica e afins
+subgrupo;751;Joalheiros e ourives
+subgrupo;752;Vidreiros, ceramistas e afins
+subgrupo;760;Supervisores nas indústrias têxtil, do curtimento, do vestuário e das artes gráficas
+subgrupo;761;Trabalhadores das industrias têxteis
+subgrupo;762;Trabalhadores do tratamento de couros e peles
+subgrupo;763;Trabalhadores da confecção de roupas
+subgrupo;764;Trabalhadores da confecção de calçados
+subgrupo;765;Trabalhadores da confecção de artefatos de tecidos e couros
+subgrupo;766;Trabalhadores da produção gráfica
+subgrupo;768;Trabalhadores artesanais das atividades têxteis, do vestuário e das artes gráficas
+subgrupo;770;Supervisores em indústria de madeira, mobiliário e da carpintaria veicular
+subgrupo;771;Marceneiros e afins
+subgrupo;772;Trabalhadores da preparação da madeira
+subgrupo;773;Trabalhadores da transformação da madeira e da fabricação do mobiliário
+subgrupo;774;Trabalhadores de montagem de móveis e artefatos de madeira
+subgrupo;775;Trabalhadores em acabamento de madeira e de mobiliário
+subgrupo;776;Trabalhadores artesanais da madeira e do mobiliário
+subgrupo;777;Trabalhadores da carpintaria veicular
+subgrupo;780;Supervisores de trabalhadores de embalagem e etiquetagem
+subgrupo;781;Operadores de robôs e equipamentos especiais
+subgrupo;782;Condutores de veículos e operadores de equipamentos de elevação e de movimentação de cargas
+subgrupo;783;Trabalhadores de manobras sobre trilhos e movimentação e cargas
+subgrupo;784;Embaladores e alimentadores de produção
+subgrupo;791;Trabalhadores do artesanato urbano e rural
+subgrupo;810;Supervisores de produção, em indústrias químicas, petroquímicas e afins
+subgrupo;811;Operadores de instalações em indústrias químicas, petroquímicas e afins
+subgrupo;812;Trabalhadores da fabricação de munição e explosivos químicos
+subgrupo;813;Operadores de outras instalações químicas, petroquímicas e afins
+subgrupo;818;Operadores de operação unitária de laboratório (transversal para toda indústria de processos)
+subgrupo;820;Supervisores de produção em indústrias siderúrgicas
+subgrupo;821;Operadores de instalações e equipamentos de produção de metais e ligas- primeira fusão
+subgrupo;822;Operadores de instalações e equipamentos de produção de metais e ligas- segunda fusão
+subgrupo;823;Trabalhadores de instalações e equipamentos de material de construção, cerâmica e vidro
+subgrupo;828;Trabalhadores artesanais da siderurgia e de materiais de construção
+subgrupo;830;Supervisores da fabricação de celulose e papel
+subgrupo;831;Trabalhadores da preparação de pasta de papel
+subgrupo;832;Trabalhadores da fabricação de papel
+subgrupo;833;Confeccionadores de produtos de papel e papelão
+subgrupo;840;Supervisores da fabricação de alimentos, bebidas e fumo
+subgrupo;841;Operadores de equipamentos na preparação de alimentos e bebidas
+subgrupo;842;Operadores na preparação de fumo e na fabricação de charutos e cigarros
+subgrupo;848;Trabalhadores artesanais na agroindústria, na indústria de alimentos e do fumo
+subgrupo;860;Supervisores da produção de utilidades
+subgrupo;861;Operadores na geração e distribuição de energia (centrais hidrelétricas, termelétricas e nucleares)
+subgrupo;862;Operadores de utilidades
+subgrupo;871;Operadores de outras instalações industriais
+subgrupo;910;Supervisores em serviços de reparação e manutenção mecânica
+subgrupo;911;Mecânicos de manutenção de máquinas e equipamentos industriais, comerciais e residenciais
+subgrupo;913;Mecânicos de manutenção de máquinas pesadas e equipamentos agrícolas
+subgrupo;914;Mecânicos de manutenção veicular
+subgrupo;915;Reparadores de instrumentos e equipamentos de precisão
+subgrupo;919;Outros trabalhadores na reparação e manutenção de equipamentos
+subgrupo;950;Supervisores de manutenção eletroeletrônica e eletromecânica
+subgrupo;951;Eletricistas eletrônicos de manutenção industrial, comercial e residencial
+subgrupo;953;Eletricistas eletrônicos de manutenção veicular
+subgrupo;954;Mantenedores eletromecânicos
+subgrupo;991;Outros trabalhadores da conservação e manutenção (exceto trabalhadores elementares)
+subgrupo;992;Trabalhadores elementares da manutenção
+familia;0101;Oficiais generais das forças armadas
+familia;0102;Oficiais das forças armadas
+familia;0103;Praças das forças armadas
+familia;0201;Oficiais superiores da polícia militar
+familia;0202;Capitães da polícia militar
+familia;0203;Tenentes da polícia militar
+familia;0211;Subtenentes e sargentos da policia militar
+familia;0212;Cabos e soldados da polícia militar
+familia;0301;Oficiais superiores do corpo de bombeiros militar
+familia;0302;Oficiais intermediários do corpo de bombeiros militar
+familia;0303;Tenentes do corpo de bombeiros militar
+familia;0311;Subtenentes e sargentos do corpo de bombeiros militar
+familia;0312;Cabos e soldados do corpo de bombeiros militar
+familia;1111;Legisladores
+familia;1112;Dirigentes gerais da administração pública
+familia;1113;Magistrados
+familia;1114;Dirigentes do serviço público
+familia;1115;Gestores públicos
+familia;1130;Dirigentes de povos indígenas, de quilombolas e caiçaras
+familia;1141;Dirigentes de partidos políticos
+familia;1142;Dirigentes e administradores de entidades patronais e dos trabalhadores e de outros interesses sócioeconômicos
+familia;1143;Dirigentes e administradores de entidades religiosas
+familia;1144;Dirigentes e administradores de organizações da sociedade civil sem fins lucrativos
+familia;1210;Diretores gerais
+familia;1221;Diretores de produção e operações em empresa agropecuária, pesqueira , aqüícola e florestal
+familia;1222;Diretores de produção e operações em empresa da indústria extrativa, transformação e de serviços de utilidade pública
+familia;1223;Diretores de operações de obras em empresa de construção
+familia;1224;Diretores de operações em empresa do comércio
+familia;1225;Diretores de serviços de turismo, de alojamento e de alimentação
+familia;1226;Diretores de operações de serviços em empresa de armazenamento, de transporte e de telecomunicação
+familia;1227;Diretores de operações de serviços em instituição de intermediação financeira
+familia;1231;Diretores administrativos e financeiros
+familia;1232;Diretores de recursos humanos e relações de trabalho
+familia;1233;Diretores de comercialização e marketing
+familia;1234;Diretores de suprimentos e afins
+familia;1236;Diretores de tecnologia da informação
+familia;1237;Diretores de pesquisa, desenvolvimento e inovação - pdi
+familia;1238;Diretores de manutenção
+familia;1311;Diretores e gerentes de operações em empresa de serviços pessoais, sociais e culturais
+familia;1312;Gestores e especialistas de operações em empresas, secretarias e unidades de serviços de saúde
+familia;1313;Diretores e gerentes de instituição de serviços educacionais
+familia;1411;Gerentes de produção e operações em empresa agropecuária, pesqueira, aquícola e florestal
+familia;1412;Gerentes de produção e operações em empresa da indústria extrativa, de transformação e de serviços de utilidade pública
+familia;1413;Gerentes de obras em empresa de construção
+familia;1414;Gerentes de operações comerciais e de assistência técnica
+familia;1415;Gerentes de operações de serviços em empresa de turismo, de alojamento e alimentação
+familia;1416;Gerentes de operações de serviços em empresa de transporte, de comunicação e de logística (armazenagem e distribuição)
+familia;1417;Gerentes de operações de serviços em instituição de intermediação financeira
+familia;1418;Gerentes operacionais da aviação civil
+familia;1421;Gerentes administrativos, financeiros, de riscos e afins
+familia;1422;Gerentes de recursos humanos e de relações do trabalho
+familia;1423;Gerentes de comercialização, marketing e comunicação
+familia;1424;Gerentes de suprimentos e afins
+familia;1425;Gerentes de tecnologia da informação
+familia;1426;Gerentes de pesquisa e desenvolvimento e afins
+familia;1427;Gerentes de manutenção e afins
+familia;2011;Profissionais da biotecnologia
+familia;2012;Profissionais da metrologia
+familia;2021;Engenheiros de controle e automação, engenheiros mecatrônicos e afins
+familia;2030;Pesquisadores das ciências biológicas
+familia;2031;Pesquisadores das ciências naturais e exatas
+familia;2032;Pesquisadores de engenharia e tecnologia
+familia;2033;Pesquisadores das ciências da saúde
+familia;2034;Pesquisadores das ciências da agricultura
+familia;2035;Pesquisadores das ciências sociais e humanas
+familia;2041;Peritos criminais e judiciais
+familia;2111;Profissionais da matemática
+familia;2112;Profissionais de estatística e afins
+familia;2122;Engenheiros em computação
+familia;2123;Administradores de tecnologia da informação
+familia;2124;Analistas de tecnologia da informação
+familia;2131;Físicos
+familia;2132;Químicos
+familia;2133;Profissionais das ciências atmosféricas e espaciais e de astronomia
+familia;2134;Geólogos, oceanógrafos, geofísicos e afins
+familia;2140;Engenheiros ambientais e afins
+familia;2141;Arquitetos e urbanistas
+familia;2142;Engenheiros civis e afins
+familia;2143;Engenheiros eletricistas, eletrônicos e afins
+familia;2144;Engenheiros mecânicos e afins
+familia;2145;Engenheiros químicos e afins
+familia;2146;Engenheiros metalurgistas, de materiais e afins
+familia;2147;Engenheiros de minas e afins
+familia;2148;Engenheiros agrimensores e engenheiros cartógrafos
+familia;2149;Profissionais de produção, qualidade, saúde, segurança e afins
+familia;2151;Oficiais de convés e afins
+familia;2152;Oficiais de máquinas da marinha mercante
+familia;2153;Profissionais da pilotagem aeronáutica
+familia;2211;Biólogos e afins
+familia;2212;Biomédicos
+familia;2221;Engenheiros agrossilvipecuários
+familia;2222;Engenheiros de alimentos e afins
+familia;2232;Cirurgiões-dentistas
+familia;2233;Veterinários e zootecnistas
+familia;2234;Farmacêuticos
+familia;2235;Enfermeiros e afins
+familia;2236;Fisioterapeutas
+familia;2237;Nutricionistas
+familia;2238;Fonoaudiólogos
+familia;2239;Terapeutas ocupacionais, ortoptistas e psicomotricistas
+familia;2241;Profissionais da educação física
+familia;2251;Médicos clínicos
+familia;2252;Médicos em especialidades cirúrgicas
+familia;2253;Médicos em medicina diagnóstica e terapêutica
+familia;2261;Osteopatas e quiropraxistas
+familia;2263;Profissionais das terapias criativas,equoterápicas e naturológicas
+familia;2311;Professores de nível superior na educação infantil
+familia;2312;Professores de nível superior do ensino fundamental (primeira a quarta séries)
+familia;2313;Professores de nível superior no ensino fundamental de quinta a oitava série
+familia;2321;Professores do ensino médio
+familia;2331;Professores do ensino profissional
+familia;2332;Instrutores de ensino profissional
+familia;2341;Professores de matemática, estatística e informática do ensino superior
+familia;2342;Professores de ciências físicas, químicas e afins do ensino superior
+familia;2343;Professores de arquitetura e urbanismo, engenharia, geofísica e geologia do ensino superior
+familia;2344;Professores de ciências biológicas e da saúde do ensino superior
+familia;2345;Professores na área de formação pedagógica do ensino superior
+familia;2346;Professores nas áreas de língua e literatura do ensino superior
+familia;2347;Professores de ciências humanas do ensino superior
+familia;2348;Professores de ciências econômicas, administrativas e contábeis do ensino superior
+familia;2349;Professores de artes do ensino superior
+familia;2392;Professores de educação especial
+familia;2394;Programadores, avaliadores e orientadores de ensino
+familia;2410;Advogados
+familia;2412;Procuradores e advogados públicos
+familia;2413;Tabeliães e registradores
+familia;2414;Conselheiros julgadores
+familia;2422;Membros do ministério público
+familia;2423;Delegados de polícia
+familia;2424;Defensores públicos e procuradores da assistência judiciária
+familia;2429;Profissionais da inteligência
+familia;2511;Profissionais em pesquisa e análise antropológica sociológica
+familia;2512;Economistas
+familia;2513;Profissionais em pesquisa e análise geográfica
+familia;2514;Filósofos
+familia;2515;Psicólogos e psicanalistas
+familia;2516;Assistentes sociais e economistas domésticos
+familia;2521;Administradores
+familia;2522;Contadores e afins
+familia;2523;Secretárias(os) executivas(os) e afins
+familia;2524;Profissionais de recursos humanos
+familia;2525;Profissionais de administração ecônomico-financeira
+familia;2526;Profissionais da administração dos serviços de segurança
+familia;2527;Profissionais de planejamento, programação e controles logisticos
+familia;2531;Profissionais de publicidade
+familia;2532;Profissionais de comercializacão e consultoria de serviços bancários
+familia;2533;Corretores de valores, ativos financeiros, mercadorias e derivativos
+familia;2534;Profissionais de mídias digitais e afins
+familia;2541;Auditores fiscais e técnicos da receita federal
+familia;2542;Auditores fiscais da previdência social
+familia;2543;Auditores fiscais do trabalho
+familia;2544;Fiscais de tributos estaduais e municipais
+familia;2545;Profissionais da fiscalização de atividades urbanas
+familia;2611;Profissionais do jornalismo
+familia;2612;Profissionais da informação
+familia;2613;Arquivistas e museólogos
+familia;2614;Filólogos,tradutores ,intérpretes e afins
+familia;2615;Profissionais da escrita
+familia;2616;Editores
+familia;2617;Locutores, comentaristas e repórteres de mídias audiovisuais
+familia;2618;Fotógrafos profissionais
+familia;2619;Assistentes de direção (tv) e continuístas
+familia;2621;Produtores artísticos e culturais
+familia;2622;Diretores artísticos, de espetáculos e afins
+familia;2623;Cenógrafos
+familia;2624;Artistas visuais, desenhistas industriais e conservadores-restauradores de bens culturais
+familia;2625;Atores
+familia;2626;Músicos compositores, arranjadores, regentes e musicólogos
+familia;2627;Músicos intérpretes
+familia;2628;Artistas da dança (exceto dança tradicional e popular)
+familia;2629;Designer de interiores de nível superior
+familia;2631;Ministros de culto, missionários, teólogos e profissionais assemelhados
+familia;2711;Chefes de cozinha e afins
+familia;3001;Técnicos em mecatrônica
+familia;3003;Técnicos em eletromecânica
+familia;3011;Técnicos de laboratório industrial
+familia;3012;Técnicos de apoio à bioengenharia
+familia;3111;Técnicos químicos
+familia;3112;Técnicos de produção de indústrias químicas, petroquímicas, refino de petróleo, gás e afins
+familia;3113;Técnicos em materiais, produtos cerâmicos e vidros
+familia;3114;Técnicos em fabricação de produtos plásticos e de borracha
+familia;3115;Técnicos em controle ambiental, utilidades e tratamento de efluentes
+familia;3116;Técnicos têxteis
+familia;3117;Coloristas
+familia;3121;Técnicos em construção civil (edificações)
+familia;3122;Técnicos em construção civil (obras de infraestrutura)
+familia;3123;Técnicos em geomática
+familia;3131;Técnicos em eletricidade e eletrotécnica
+familia;3132;Técnicos em eletrônica
+familia;3133;Técnicos em telecomunicações
+familia;3134;Técnicos em calibração e instrumentação
+familia;3135;Técnicos em fotônica
+familia;3141;Técnicos mecânicos na fabricação e montagem de máquinas, sistemas e instrumentos
+familia;3142;Técnicos mecânicos (ferramentas)
+familia;3143;Técnicos em mecânica veicular
+familia;3144;Técnicos mecânicos na manutenção de máquinas, sistemas e instrumentos
+familia;3146;Técnicos em metalurgia (estruturas metálicas)
+familia;3147;Técnicos em siderurgia
+familia;3148;Especialistas em inspeções industriais
+familia;3161;Técnicos em geologia
+familia;3163;Técnicos em mineração
+familia;3171;Técnicos de desenvolvimento de sistemas e aplicações
+familia;3172;Técnicos de suporte e monitoração ao usuário de tecnologia da informação.
+familia;3180;Desenhistas técnicos, em geral
+familia;3181;Desenhistas técnicos da construção civil e arquitetura
+familia;3182;Desenhistas técnicos da mecânica
+familia;3183;Desenhistas técnicos em eletricidade, eletrônica, eletromecânica, calefação, ventilação e refrigeração
+familia;3184;Desenhistas técnicos de produtos e serviços diversos
+familia;3185;Desenhistas projetistas de construção civil e arquitetura
+familia;3186;Desenhistas projetistas da mecânica
+familia;3187;Desenhistas projetistas de eletricidade e eletrônica
+familia;3188;Desenhistas projetistas e modelistas de produtos e serviços diversos
+familia;3191;Técnicos do vestuário
+familia;3192;Técnicos do mobiliário e afins
+familia;3201;Técnicos em biologia
+familia;3211;Técnicos agrícolas
+familia;3212;Técnicos florestais
+familia;3213;Técnicos em aqüicultura
+familia;3221;Tecnólogos e técnicos em terapias complementares e estéticas
+familia;3222;Técnicos e auxiliares de enfermagem
+familia;3223;Técnicos em óptica e optometria
+familia;3224;Técnicos de odontologia
+familia;3225;Técnicos em próteses ortopédicas
+familia;3226;Técnicos de imobilizações ortopédicas
+familia;3227;Técnicos e profissionais em práticas integrativas e complementares (pics)
+familia;3231;Técnicos em pecuária
+familia;3241;Tecnólogos e técnicos em métodos de diagnósticos e terapêutica
+familia;3242;Técnicos de laboratórios de saúde e bancos de sangue
+familia;3250;Enólogos, perfumistas e aromistas
+familia;3251;Técnico em farmácia e em manipulação farmacêutica
+familia;3252;Técnicos em produção, conservação e de qualidade de alimentos
+familia;3253;Técnicos de apoio à biotecnologia
+familia;3281;Técnicos em necrópsia e taxidermistas
+familia;3311;Professores de nível médio na educação infantil
+familia;3312;Professores de nível médio no ensino fundamental
+familia;3313;Professores de nível médio no ensino profissionalizante
+familia;3321;Professores leigos no ensino fundamental
+familia;3322;Professores práticos no ensino profissionalizante
+familia;3331;Educadores, instrutores e mestres de cursos livres e de culturas tradicionais e populares
+familia;3341;Inspetores de alunos e afins
+familia;3411;Pilotos de aviação comercial, mecânicos de voo e afins
+familia;3412;Técnicos marítimos, fluviários e pescadores de convés
+familia;3413;Técnicos marítimos e fluviários de máquinas
+familia;3421;Especialistas em logística de transportes
+familia;3422;Despachantes aduaneiros
+familia;3423;Técnicos em transportes rodoviários
+familia;3424;Técnicos em transportes metroferroviários
+familia;3425;Técnicos em transportes aéreos
+familia;3426;Técnicos em transportes por vias navegáveis e operações portuárias
+familia;3511;Técnicos em contabilidade
+familia;3513;Técnicos em administração
+familia;3514;Serventuários da justiça e afins
+familia;3515;Técnicos em secretariado, taquígrafos e estenotipistas
+familia;3516;Técnicos de segurança do trabalho
+familia;3517;Técnicos de seguros e afins
+familia;3518;Agentes de investigação e identificação
+familia;3519;Técnicos da inteligência
+familia;3522;Agentes da saúde e do meio ambiente
+familia;3523;Agentes fiscais metrológicos e de qualidade
+familia;3524;Profissionais de direitos autorais e de avaliacão de produtos dos meios de comunicação
+familia;3532;Técnicos em operações e serviços bancários
+familia;3541;Especialistas em promoção de produtos e vendas
+familia;3542;Compradores
+familia;3543;Analistas de comércio exterior
+familia;3544;Leiloeiros e avaliadores
+familia;3545;Corretores de seguros
+familia;3546;Corretores de imóveis e de grãos
+familia;3547;Representantes comerciais autônomos
+familia;3548;Técnicos em serviços de turismo e organização de eventos
+familia;3711;Técnicos em biblioteconomia
+familia;3712;Técnicos em museologia e afins
+familia;3713;Técnicos em artes gráficas
+familia;3714;Recreadores, brinquedistas e afins
+familia;3721;Captadores de imagens em movimento
+familia;3722;Operadores de rede de teleprocessamento e afins
+familia;3731;Técnicos de operação de registros sonoro/audiovisuais
+familia;3732;Supervisores operacionais e técnicos em mídias audiovisuais
+familia;3741;Técnicos em áudio
+familia;3742;Técnicos em cenografia
+familia;3743;Técnicos em operação de aparelhos de projeção
+familia;3744;Técnicos em montagem, edição e finalização de mídia audiovisual
+familia;3751;Designers de interiores, de vitrines e visual merchandiser e afins (nível médio)
+familia;3761;Dançarinos tradicionais e populares
+familia;3762;Artistas de circo (circenses)
+familia;3763;Apresentadores de eventos, programas e espetáculos
+familia;3764;Modelos
+familia;3771;Atletas profissionais
+familia;3772;Árbitros desportivos
+familia;3911;Planejadores, programadores e controladores de produção e manutenção
+familia;3912;Técnicos de controle da produção
+familia;3951;Técnicos de apoio em pesquisa e desenvolvimento
+familia;4101;Supervisores administrativos
+familia;4102;Supervisores de serviços financeiros, de câmbio e de controle
+familia;4110;Agentes, assistentes e auxiliares administrativos
+familia;4121;Operadores de equipamentos de entrada e transmissão de dados
+familia;4122;Contínuos
+familia;4131;Auxiliares de contabilidade
+familia;4132;Escriturários de serviços bancários
+familia;4141;Almoxarifes e armazenistas
+familia;4142;Apontadores e conferentes
+familia;4151;Auxiliares de serviços de documentação, informação e pesquisa
+familia;4152;Trabalhadores nos serviços de classificação e entregas de correspondências, encomendas e publicações
+familia;4153;Trabalhadores em registros e informações em saúde
+familia;4201;Supervisores de atendimento ao público e de pesquisa
+familia;4211;Caixas e bilheteiros (exceto caixa de banco)
+familia;4212;Coletadores de apostas e de jogos
+familia;4213;Cobradores e afins
+familia;4221;Recepcionistas
+familia;4222;Operadores de telefonia
+familia;4223;Operadores de telemarketing e afins
+familia;4231;Despachantes documentalistas e afins
+familia;4241;Entrevistadores e recenseadores
+familia;4242;Aplicadores de provas e afins
+familia;5101;Supervisores dos serviços de transporte, turismo, hotelaria e administração de edifícios
+familia;5102;Supervisores de lavanderia
+familia;5103;Supervisores dos serviços de proteção, segurança e outros
+familia;5111;Trabalhadores de segurança e atendimento aos usuários nos transportes
+familia;5112;Fiscais e cobradores dos transportes coletivos
+familia;5114;Guias de turismo
+familia;5115;Condutores de turismo
+familia;5121;Trabalhadores dos serviços domésticos em geral
+familia;5131;Mordomos e governantas
+familia;5132;Cozinheiros
+familia;5133;Camareiros, roupeiros e afins
+familia;5134;Trabalhadores no atendimento em estabelecimentos de serviços de alimentação, bebidas e hotelaria
+familia;5135;Trabalhadores auxiliares nos serviços de alimentação
+familia;5136;Churrasqueiros, pizzaiolos e sushimen
+familia;5141;Trabalhadores nos serviços de administração de edifícios
+familia;5142;Trabalhadores nos serviços de coleta de resíduos, de limpeza e conservação de áreas públicas
+familia;5143;Trabalhadores nos serviços de manutenção de edificações, estruturas e equipamentos industriais
+familia;5151;Trabalhadores em serviços de promoção e apoio à saúde
+familia;5152;Auxiliares de laboratório da saúde
+familia;5153;Trabalhadores de atenção, defesa e proteção as pessoas em situação de vulnerabilidade
+familia;5161;Trabalhadores nos serviços de embelezamento
+familia;5162;Cuidadores de crianças, jovens, adultos e idosos
+familia;5163;Tintureiros, lavadeiros e afins, a máquina
+familia;5164;Lavadores e passadores de roupa, a mão
+familia;5165;Trabalhadores dos serviços funerários
+familia;5166;Trabalhadores auxiliares dos serviços funerários
+familia;5167;Astrólogos e numerólogos
+familia;5168;Esotéricos e afins
+familia;5169;Trabalhadores nos serviços de arte corporal
+familia;5171;Bombeiros, salva-vidas e afins
+familia;5172;Policiais, guardas civis municipais e agentes de trânsito
+familia;5173;Vigilantes e guardas de segurança
+familia;5174;Porteiros, vigias e afins
+familia;5191;Motociclistas e ciclistas de entregas rápidas
+familia;5192;Trabalhadores da coleta e seleção de material reciclável
+familia;5193;Trabalhadores cuidadores de animais domésticos
+familia;5198;Profissionais do sexo
+familia;5199;Outros trabalhadores dos serviços
+familia;5201;Supervisores de vendas e de prestação de serviços
+familia;5211;Operadores do comércio em lojas e mercados
+familia;5231;Instaladores de produtos e acessórios
+familia;5241;Vendedores em domicílio
+familia;5242;Vendedores em bancas, quiosques e barracas
+familia;5243;Vendedores ambulantes
+familia;6110;Produtores agropecuários em geral
+familia;6120;Produtores agrícolas polivalentes
+familia;6121;Produtores agrícolas na cultura de gramíneas
+familia;6122;Produtores agrícolas na cultura de plantas fibrosas
+familia;6123;Produtores agrícolas na olericultura
+familia;6124;Produtores agrícolas no cultivo de flores e plantas ornamentais
+familia;6125;Produtores agrícolas na fruticultura
+familia;6126;Produtores agrícolas na cultura de plantas estimulantes
+familia;6127;Produtores agrícolas na cultura de plantas oleaginosas
+familia;6128;Produtores de especiarias e de plantas aromáticas e medicinais
+familia;6130;Produtores em pecuária polivalente
+familia;6131;Produtores em pecuária de animais de grande porte
+familia;6132;Produtores em pecuária de animais de médio porte
+familia;6133;Produtores da avicultura e cunicultura
+familia;6134;Produtores de animais e insetos úteis
+familia;6201;Supervisores na exploração agropecuária
+familia;6210;Trabalhadores agropecuários em geral
+familia;6220;Trabalhadores de apoio à agricultura
+familia;6221;Trabalhadores agrícolas na cultura de gramíneas
+familia;6222;Trabalhadores agrícolas na cultura de plantas fibrosas
+familia;6223;Trabalhadores agrícolas na olericultura
+familia;6224;Trabalhadores agrícolas no cultivo de flores e plantas ornamentais
+familia;6225;Trabalhadores agrícolas na fruticultura
+familia;6226;Trabalhadores agrícolas nas culturas de plantas estimulantes
+familia;6227;Trabalhadores agrícolas na cultura de plantas oleaginosas
+familia;6228;Trabalhadores agrícolas da cultura de especiarias e de plantas aromáticas e medicinais
+familia;6230;Tratadores polivalentes de animais
+familia;6231;Trabalhadores na pecuária de animais de grande porte
+familia;6232;Trabalhadores na pecuária de animais de médio porte
+familia;6233;Trabalhadores na avicultura e cunicultura
+familia;6234;Trabalhadores na criação de insetos e animais úteis
+familia;6301;Supervisores na área florestal e aquicultura
+familia;6310;Pescadores polivalentes
+familia;6311;Pescadores profissionais artesanais de água doce
+familia;6312;Pescadores de água costeira e alto mar
+familia;6313;Criadores de animais aquáticos
+familia;6314;Trabalhadores de apoio à pesca
+familia;6320;Trabalhadores florestais polivalentes
+familia;6321;Extrativistas e reflorestadores de espécies produtoras de madeira
+familia;6322;Extrativistas florestais de espécies produtoras de gomas e resinas
+familia;6323;Extrativistas florestais de espécies produtoras de fibras, ceras e óleos
+familia;6324;Extrativistas florestais de espécies produtoras de alimentos silvestres
+familia;6325;Extrativistas florestais de espécies produtoras de substâncias aromáticas, medicinais e tóxicas
+familia;6326;Carvoejadores
+familia;6410;Trabalhadores da mecanização agrícola
+familia;6420;Trabalhadores da mecanização florestal
+familia;6430;Trabalhadores da irrigação e drenagem
+familia;7101;Supervisores da extração mineral
+familia;7102;Supervisores da construção civil
+familia;7111;Trabalhadores da extração de minerais sólidos
+familia;7112;Trabalhadores de extração de minerais sólidos (operadores de máquinas)
+familia;7113;Trabalhadores da extração de minerais líquidos e gasosos
+familia;7114;Garimpeiros e operadores de salinas
+familia;7121;Trabalhadores de beneficiamento de minérios
+familia;7122;Trabalhadores de beneficiamento de pedras ornamentais
+familia;7151;Trabalhadores na operação de máquinas de terraplenagem e fundações
+familia;7152;Trabalhadores de estruturas de alvenaria
+familia;7153;Montadores de estruturas de concreto armado
+familia;7154;Trabalhadores na operação de máquinas de concreto usinado e afins
+familia;7155;Trabalhadores de montagem de estruturas de madeira, metal e compósitos em obras civis
+familia;7156;Trabalhadores de instalações elétricas
+familia;7157;Aplicadores de materiais isolantes
+familia;7161;Revestidores de concreto
+familia;7162;Telhadores (revestimentos rígidos)
+familia;7163;Vidraceiros (revestimentos rígidos)
+familia;7164;Gesseiros
+familia;7165;Aplicadores de revestimentos cerâmicos, pastilhas, pedras e madeiras
+familia;7166;Pintores de obras e revestidores de interiores (revestimentos flexíveis)
+familia;7170;Operadores de equipamentos da construção civil
+familia;7201;Supervisores de usinagem, conformação e tratamento de metais
+familia;7202;Supervisores da fabricação e montagem metalmecânica
+familia;7211;Ferramenteiros e afins
+familia;7212;Preparadores e operadores de máquinas-ferramenta convencionais
+familia;7213;Afiadores e polidores de metais
+familia;7214;Operadores de máquinas de usinagem cnc
+familia;7221;Trabalhadores de forjamento de metais
+familia;7222;Trabalhadores de fundição de metais puros e de ligas metálicas
+familia;7223;Trabalhadores de moldagem de metais e de ligas metálicas
+familia;7224;Trabalhadores de trefilação e estiramento de metais puros e ligas metálicas
+familia;7231;Trabalhadores de tratamento térmico de metais
+familia;7232;Trabalhadores de tratamento de superfícies de metais e de compósitos (termoquímicos)
+familia;7233;Trabalhadores da pintura de equipamentos, veículos, estruturas metálicas e de compósitos
+familia;7241;Encanadores e instaladores de tubulações
+familia;7242;Trabalhadores de traçagem e montagem de estruturas metálicas e de compósitos
+familia;7243;Trabalhadores de soldagem e corte de ligas metálicas
+familia;7244;Trabalhadores de caldeiraria e serralheria
+familia;7245;Operadores de máquinas de conformação de metais
+familia;7246;Trançadores e laceiros de cabos de aço
+familia;7250;Ajustadores mecânicos polivalentes e afins
+familia;7251;Montadores de máquinas, aparelhos e acessórios em linhas de montagem
+familia;7252;Montadores de máquinas industriais
+familia;7253;Montadores de máquinas pesadas e equipamentos agrícolas
+familia;7254;Mecânicos montadores de motores e turboalimentadores
+familia;7255;Montadores de veículos automotores (linha de montagem)
+familia;7256;Montadores de sistemas e estruturas de aeronaves
+familia;7257;Instaladores de equipamentos de refrigeração e ventilação
+familia;7301;Supervisores de montagens e instalações eletroeletrônicas
+familia;7311;Montadores de equipamentos eletroeletrônicos
+familia;7312;Montadores de aparelhos de telecomunicações
+familia;7313;Instaladores-reparadores de linhas e equipamentos de telecomunicações
+familia;7321;Instaladores e reparadores de linhas e cabos elétricos, telefônicos e de comunicação de dados
+familia;7401;Supervisores da mecânica de precisão e instrumentos musicais
+familia;7411;Mecânicos de instrumentos de precisão
+familia;7421;Confeccionadores de instrumentos musicais
+familia;7501;Supervisores de joalheria e afins
+familia;7502;Supervisores de vidraria, cerâmica e afins
+familia;7510;Joalheiros e lapidadores de gemas
+familia;7511;Artesãos de metais preciosos e semipreciosos
+familia;7521;Sopradores, moldadores e modeladores de vidros e afins
+familia;7522;Trabalhadores da transformação de vidros planos
+familia;7523;Ceramistas (preparação e fabricação)
+familia;7524;Vidreiros e ceramistas (arte e decoração)
+familia;7601;Supervisores da indústria têxtil
+familia;7602;Supervisores na indústria do curtimento
+familia;7603;Supervisores na confecção do vestuário
+familia;7604;Supervisores na confecção de calçados
+familia;7605;Supervisores da confecção de artefatos de tecidos, couros e afins
+familia;7606;Supervisores das artes gráficas
+familia;7610;Trabalhadores polivalentes das indústrias têxteis
+familia;7611;Trabalhadores da classificação de fibras têxteis e lavagem de lã
+familia;7612;Operadores da fiação
+familia;7613;Operadores de tear e máquinas similares
+familia;7614;Trabalhadores de acabamento, tingimento e estamparia das indústrias têxteis
+familia;7618;Inspetores e revisores de produção têxtil
+familia;7620;Trabalhadores polivalentes do curtimento de couros e peles
+familia;7621;Trabalhadores da preparação do curtimento de couros e peles
+familia;7622;Trabalhadores do curtimento de couros e peles
+familia;7623;Trabalhadores do acabamento de couros e peles
+familia;7630;Profissionais polivalentes da confecção de roupas
+familia;7631;Trabalhadores da preparação da confecção de roupas
+familia;7632;Operadores de máquinas para costura de peças do vestuário
+familia;7633;Operadores de máquinas para bordado e acabamento de roupas
+familia;7640;Trabalhadores polivalentes da confecção de calçados
+familia;7641;Trabalhadores da preparação da confecção de calçados
+familia;7642;Operadores de máquinas de costurar e montar calçados
+familia;7643;Trabalhadores de acabamento de calçados
+familia;7650;Trabalhadores polivalentes da confecção de artefatos de tecidos e couros
+familia;7651;Trabalhadores da preparação de artefatos de tecidos, couros e tapeçaria
+familia;7652;Trabalhadores da confecção de artefatos de tecidos, couros e sintéticos
+familia;7653;Operadores de máquinas na confecção de artefatos de couro
+familia;7654;Trabalhadores do acabamento de artefatos de tecidos e couros
+familia;7661;Trabalhadores da pré-impressão gráfica
+familia;7662;Trabalhadores da impressão gráfica
+familia;7663;Trabalhadores do acabamento gráfico
+familia;7664;Trabalhadores de laboratório fotográfico e radiológico
+familia;7681;Trabalhadores de tecelagem manual, tricô, crochê, rendas e afins
+familia;7682;Trabalhadores artesanais da confecção de peças e tecidos
+familia;7683;Trabalhadores artesanais da confecção de calçados e artefatos de couros e peles
+familia;7686;Trabalhadores tipográficos linotipistas e afins
+familia;7687;Encadernadores e recuperadores de livros (pequenos lotes ou a unidade)
+familia;7701;Supervisores em indústria de madeira, mobiliário e da carpintaria veicular
+familia;7711;Marceneiros e afins
+familia;7721;Trabalhadores de tratamento e preparação da madeira
+familia;7731;Operadores de máquinas de desdobramento da madeira
+familia;7732;Operadores de máquinas de aglomeração e prensagem de chapas
+familia;7733;Operadores de usinagem convencional de madeira
+familia;7734;Operadores de máquina de usinar madeira (produção em série)
+familia;7735;Operadores de máquinas de usinagem de madeira cnc
+familia;7741;Montadores de móveis e artefatos de madeira
+familia;7751;Trabalhadores de arte e do acabamento em madeira do mobiliário
+familia;7764;Confeccionadores de artefatos de madeira, móveis de vime e afins
+familia;7771;Carpinteiros navais
+familia;7772;Carpinteiros de carrocerias e carretas
+familia;7801;Supervisores de trabalhadores de embalagem e etiquetagem
+familia;7811;Condutores de processos robotizados
+familia;7813;Operadores de equipamentos pilotados remotamente
+familia;7817;Trabalhadores subaquáticos
+familia;7821;Operadores de máquinas e equipamentos de elevação
+familia;7822;Operadores de equipamentos de movimentação de cargas
+familia;7823;Motoristas de veículos de pequeno e médio porte
+familia;7824;Condutores de ônibus urbanos, metropolitanos e rodoviários
+familia;7825;Motoristas de veículos de cargas em geral
+familia;7826;Operadores de veículos sobre trilhos e cabos aéreos
+familia;7827;Trabalhadores aquaviários
+familia;7828;Condutores de animais e de veículos de tração animal
+familia;7831;Trabalhadores de manobras de transportes sobre trilhos
+familia;7832;Trabalhadores de cargas e descargas de mercadorias
+familia;7841;Trabalhadores de embalagem e de etiquetagem
+familia;7842;Alimentadores de linhas de produção
+familia;7911;Artesãos
+familia;8101;Supervisores de produção em indústrias químicas, petroquímicas e afins
+familia;8102;Supervisores de produção em indústrias de transformação de plásticos e borrachas
+familia;8103;Supervisores de produção em indústrias de produtos farmacêuticos, cosméticos e afins
+familia;8110;Operadores polivalentes de equipamentos em indústrias químicas, petroquímicas e afins
+familia;8111;Operadores de equipamentos de moagem e mistura de materiais (tratamentos químicos e afins)
+familia;8112;Operadores de calcinação e de tratamentos químicos de materiais radioativos
+familia;8113;Operadores de equipamentos de filtragem e separação
+familia;8114;Operadores de equipamentos de destilação, evaporação e reação
+familia;8115;Operadores de equipamentos de produção e refino de petróleo e gás
+familia;8116;Operadores de equipamentos de coqueificação
+familia;8117;Operadores de instalações e máquinas de produtos plásticos, de borracha e moldadores de parafinas
+familia;8118;Operadores de máquinas e instalações de produtos farmacêuticos, cosméticos e afins
+familia;8121;Trabalhadores da fabricação de munição e explosivos químicos
+familia;8131;Operadores de processos das indústrias de transformação de produtos químicos, petroquímicos e afins
+familia;8181;Laboratoristas industriais auxiliares
+familia;8201;Supervisores de produção em indústrias siderúrgicas
+familia;8202;Supervisores na fabricação de materiais para construção (vidros e cerâmicas)
+familia;8211;Operadores de instalações de sinterização
+familia;8212;Operadores de fornos de primeira fusão e aciaria
+familia;8213;Operadores de equipamentos de laminação
+familia;8214;Operadores de equipamentos de acabamento de chapas e metais
+familia;8221;Forneiros metalúrgicos (segunda fusão e reaquecimento)
+familia;8231;Operadores na preparação de massas para abrasivo, vidro, cerâmica, porcelana e materiais de construção
+familia;8232;Operadores de equipamentos de fabricação e beneficiamento de cristais, vidros, cerâmicas, porcelanas, fibras de vidro, abrasivos e afins
+familia;8233;Operadores de instalações e equipamentos de fabricação de materiais de construção
+familia;8281;Trabalhadores da fabricação de cerâmica estrutural para construção
+familia;8301;Supervisores da fabricação de celulose e papel
+familia;8311;Preparadores de pasta para fabricação de papel
+familia;8321;Operadores de máquinas de fabricar papel e papelão
+familia;8331;Operadores de máquinas na fabricação de produtos de papel e papelão
+familia;8332;Trabalhadores artesanais de produtos de papel e papelão
+familia;8401;Supervisores da fabricação de alimentos, bebidas e fumo
+familia;8411;Trabalhadores da indústria de beneficiamento de grãos, cereais e afins
+familia;8412;Trabalhadores no beneficiamento do sal
+familia;8413;Trabalhadores na fabricação e refino de açúcar
+familia;8414;Trabalhadores na fabricação e conservação de alimentos
+familia;8415;Trabalhadores na pasteurização do leite e na fabricação de laticínios e afins
+familia;8416;Trabalhadores na industrialização de café, cacau, mate e de produtos afins
+familia;8417;Trabalhadores na fabricação de cachaça, cerveja, vinhos e outras bebidas
+familia;8418;Operadores de equipamentos na fabricação de pães, massas alimentícias, doces, chocolates e achocolatados
+familia;8421;Cigarreiros e beneficiadores de fumo
+familia;8422;Charuteiros
+familia;8423;Cigarreiros
+familia;8481;Trabalhadores artesanais na conservação de alimentos
+familia;8482;Trabalhadores artesanais na pasteurização do leite e na fabricação de laticínios e afins
+familia;8483;Padeiros, confeiteiros e afins
+familia;8484;Trabalhadores na degustação e classificação de grãos e afins
+familia;8485;Magarefes e afins
+familia;8486;Trabalhadores artesanais na indústria do fumo
+familia;8601;Supervisores da produção de utilidades
+familia;8611;Operadores de instalações de geração e distribuição de energia elétrica, hidráulica, térmica ou nuclear
+familia;8612;Operadores de instalações de distribuição de energia elétrica
+familia;8621;Operadores de máquinas a vapor e utilidades
+familia;8622;Operadores de instalações de captação, tratamento e distribuição de água
+familia;8623;Operadores de instalações de captação e esgotos
+familia;8624;Operadores de instalações de extração, processamento, envasamento e distribuição de gases
+familia;8625;Operadores de instalações de refrigeração e ar-condicionado
+familia;9101;Supervisores em serviços de reparação e manutenção de máquinas e equipamentos industriais, comerciais e residenciais
+familia;9102;Supervisores em serviços de reparação e manutenção veicular
+familia;9109;Supervisores de outros trabalhadores de serviços de reparação, conservação e manutenção
+familia;9111;Mecânicos de manutenção de bombas, motores, compressores e equipamentos de transmissão
+familia;9112;Mecânicos de manutenção e instalação de aparelhos de climatização e refrigeração
+familia;9113;Mecânicos de manutenção de máquinas industriais
+familia;9131;Mecânicos de manutenção de máquinas pesadas e equipamentos agrícolas
+familia;9141;Mecânicos de manutenção aeronáutica
+familia;9142;Mecânicos de manutenção de motores e equipamentos navais
+familia;9143;Mecânicos de manutenção metroferroviária
+familia;9144;Mecânicos de manutenção de veículos automotores
+familia;9151;Técnicos em manutenção e reparação de instrumentos de medição e precisão
+familia;9152;Restauradores de instrumentos musicais
+familia;9153;Técnicos em manutenção e reparação de equipamentos biomédicos
+familia;9154;Reparadores de equipamentos fotográficos
+familia;9191;Lubrificadores
+familia;9192;Trabalhadores de manutenção de roçadeiras, motoserras e similares
+familia;9193;Mecânicos de manutenção de bicicletas e equipamentos esportivos e de ginástica
+familia;9501;Supervisores de manutenção eletroeletrônica industrial, comercial e predial
+familia;9502;Supervisores de manutenção eletroeletrônica veicular
+familia;9503;Supervisores de manutenção eletromecânica
+familia;9511;Eletricistas de manutenção eletroeletrônica
+familia;9513;Instaladores e mantenedores de sistemas eletroeletrônicos de segurança
+familia;9531;Eletricistas eletrônicos de manutenção veicular (aérea, terrestre e naval)
+familia;9541;Instaladores e mantenedores eletromecânicos de elevadores, escadas e portas automáticas
+familia;9542;Reparadores de aparelhos eletrodomésticos
+familia;9543;Reparadores de equipamentos de escritório
+familia;9911;Conservadores de vias permanentes (trilhos)
+familia;9912;Mantenedores de equipamentos de parques de diversões e similares
+familia;9913;Reparadores de carrocerias de veículos
+familia;9914;Mantenedores de edificações
+familia;9921;Trabalhadores elementares de serviços de manutenção veicular
+familia;9922;Trabalhadores operacionais de conservação de vias permanentes (exceto trilhos)
+ocupacao;010105;Oficial general da aeronáutica
+ocupacao;010110;Oficial general do exército
+ocupacao;010115;Oficial general da marinha
+ocupacao;010205;Oficial da aeronáutica
+ocupacao;010210;Oficial do exército
+ocupacao;010215;Oficial da marinha
+ocupacao;010305;Praça da aeronáutica
+ocupacao;010310;Praça do exército
+ocupacao;010315;Praça da marinha
+ocupacao;020105;Coronel da polícia militar
+ocupacao;020110;Tenente-coronel da polícia militar
+ocupacao;020115;Major da polícia militar
+ocupacao;020205;Capitão da polícia militar
+ocupacao;020305;Primeiro tenente de polícia militar
+ocupacao;020310;Segundo tenente de polícia militar
+ocupacao;021105;Subtenente da policia militar
+ocupacao;021110;Sargento da policia militar
+ocupacao;021205;Cabo da polícia militar
+ocupacao;021210;Soldado da polícia militar
+ocupacao;030105;Coronel bombeiro militar
+ocupacao;030110;Major bombeiro militar
+ocupacao;030115;Tenente-coronel bombeiro militar
+ocupacao;030205;Capitão bombeiro militar
+ocupacao;030305;Tenente do corpo de bombeiros militar
+ocupacao;031105;Subtenente bombeiro militar
+ocupacao;031110;Sargento bombeiro militar
+ocupacao;031205;Cabo bombeiro militar
+ocupacao;031210;Soldado bombeiro militar
+ocupacao;111105;Senador
+ocupacao;111110;Deputado federal
+ocupacao;111115;Deputado estadual e distrital
+ocupacao;111120;Vereador
+ocupacao;111205;Presidente da república
+ocupacao;111210;Vice-presidente da república
+ocupacao;111215;Ministro de estado
+ocupacao;111220;Secretário - executivo
+ocupacao;111225;Membro superior do poder executivo
+ocupacao;111230;Governador de estado
+ocupacao;111235;Governador do distrito federal
+ocupacao;111240;Vice-governador de estado
+ocupacao;111245;Vice-governador do distrito federal
+ocupacao;111250;Prefeito
+ocupacao;111255;Vice-prefeito
+ocupacao;111305;Ministro do supremo tribunal federal
+ocupacao;111310;Ministro do superior tribunal de justiça
+ocupacao;111315;Ministro do superior tribunal militar
+ocupacao;111320;Ministro do superior tribunal do trabalho
+ocupacao;111325;Juiz de direito
+ocupacao;111330;Juiz federal
+ocupacao;111335;Juiz auditor federal - justiça militar
+ocupacao;111340;Juiz auditor estadual - justiça militar
+ocupacao;111345;Juiz do trabalho
+ocupacao;111405;Dirigente do serviço público federal
+ocupacao;111410;Dirigente do serviço público estadual e distrital
+ocupacao;111415;Dirigente do serviço público municipal
+ocupacao;111505;Especialista de políticas públicas e gestão governamental - eppgg
+ocupacao;111510;Analista de planejamento e orçamento - apo
+ocupacao;113005;Cacique
+ocupacao;113010;Líder de comunidade caiçara
+ocupacao;113015;Membro de liderança quilombola
+ocupacao;114105;Dirigente de partido político
+ocupacao;114205;Dirigente de entidade de trabalhadores
+ocupacao;114210;Dirigente de entidade patronal
+ocupacao;114305;Dirigente e administrador de organização religiosa
+ocupacao;114405;Dirigente e administrador de organização da sociedade civil sem fins lucrativos
+ocupacao;121005;Diretor de planejamento estratégico
+ocupacao;121010;Diretor geral de empresa e organizações (exceto do terceiro setor)
+ocupacao;122105;Diretor de produção e operações em empresa agropecuária
+ocupacao;122110;Diretor de produção e operações em empresa aquícola
+ocupacao;122115;Diretor de produção e operações em empresa florestal
+ocupacao;122120;Diretor de produção e operações em empresa pesqueira
+ocupacao;122205;Diretor de produção e operações da indústria de transformação, extração mineral e utilidades
+ocupacao;122305;Diretor de operações de obras pública e civil
+ocupacao;122405;Diretor de operações comerciais (comércio atacadista e varejista)
+ocupacao;122505;Diretor de produção e operações de alimentação
+ocupacao;122510;Diretor de produção e operações de hotel
+ocupacao;122515;Diretor de produção e operações de turismo
+ocupacao;122520;Turismólogo
+ocupacao;122605;Diretor de operações de correios
+ocupacao;122610;Diretor de operações de serviços de armazenamento
+ocupacao;122615;Diretor de operações de serviços de telecomunicações
+ocupacao;122620;Diretor de operações de serviços de transporte
+ocupacao;122705;Diretor comercial em operações de intermediação financeira
+ocupacao;122710;Diretor de produtos bancários
+ocupacao;122715;Diretor de crédito rural
+ocupacao;122720;Diretor de câmbio e comércio exterior
+ocupacao;122725;Diretor de compliance
+ocupacao;122730;Diretor de crédito (exceto crédito imobiliário)
+ocupacao;122735;Diretor de crédito imobiliário
+ocupacao;122740;Diretor de leasing
+ocupacao;122745;Diretor de mercado de capitais
+ocupacao;122750;Diretor de recuperação de créditos em operações de intermediação financeira
+ocupacao;122755;Diretor de riscos de mercado
+ocupacao;123105;Diretor administrativo
+ocupacao;123110;Diretor administrativo e financeiro
+ocupacao;123115;Diretor financeiro
+ocupacao;123205;Diretor de recursos humanos
+ocupacao;123210;Diretor de relações de trabalho
+ocupacao;123305;Diretor comercial
+ocupacao;123310;Diretor de marketing
+ocupacao;123405;Diretor de suprimentos
+ocupacao;123410;Diretor de suprimentos no serviço público
+ocupacao;123605;Diretor de tecnologia da informação
+ocupacao;123705;Diretor de pesquisa, desenvolvimento e inovação - pdi
+ocupacao;123805;Diretor de manutenção
+ocupacao;131105;Diretor de serviços culturais
+ocupacao;131110;Diretor de serviços sociais
+ocupacao;131115;Gerente de serviços culturais
+ocupacao;131120;Gerente de serviços sociais
+ocupacao;131205;Diretor de serviços de saúde
+ocupacao;131210;Gerente de serviços de saúde
+ocupacao;131215;Tecnólogo em gestão hospitalar
+ocupacao;131220;Gerontólogo
+ocupacao;131225;Sanitarista
+ocupacao;131305;Diretor de instituição educacional da área privada
+ocupacao;131310;Diretor de instituição educacional pública
+ocupacao;131315;Gerente de instituição educacional da área privada
+ocupacao;131320;Gerente de serviços educacionais da área pública
+ocupacao;141105;Gerente de produção e operações aquícolas
+ocupacao;141110;Gerente de produção e operações florestais
+ocupacao;141115;Gerente de produção e operações agropecuárias
+ocupacao;141120;Gerente de produção e operações pesqueiras
+ocupacao;141205;Gerente de produção e operações
+ocupacao;141305;Gerente de produção e operações da construção civil e obras públicas
+ocupacao;141405;Comerciante atacadista
+ocupacao;141410;Comerciante varejista
+ocupacao;141415;Gerente de loja e supermercado
+ocupacao;141420;Gerente de operações de serviços de assistência técnica
+ocupacao;141505;Gerente de hotel
+ocupacao;141510;Gerente de restaurante
+ocupacao;141515;Gerente de bar
+ocupacao;141520;Gerente de pensão
+ocupacao;141525;Gerente de turismo
+ocupacao;141605;Gerente de operações de transportes
+ocupacao;141610;Gerente de operações de correios e telecomunicações
+ocupacao;141615;Gerente de logística (armazenagem e distribuição)
+ocupacao;141705;Gerente de produtos bancários
+ocupacao;141710;Gerente de agência bancária
+ocupacao;141715;Gerente de câmbio e comércio exterior
+ocupacao;141720;Gerente de crédito e cobrança
+ocupacao;141725;Gerente de crédito imobiliário
+ocupacao;141730;Gerente de crédito rural
+ocupacao;141735;Gerente de recuperação de crédito
+ocupacao;141805;Gerente de administração em aeroportos
+ocupacao;141810;Gerente de empresa aérea e empresa de serviços auxiliares ao transporte aéreo (esata) em aeroportos
+ocupacao;141815;Gerente de operações em aeroportos
+ocupacao;141820;Gerente de operações de cargas
+ocupacao;141825;Gerente de segurança da aviação civil
+ocupacao;141830;Gerente de segurança operacional (aviação civil)
+ocupacao;142105;Gerente administrativo
+ocupacao;142110;Gerente de riscos
+ocupacao;142115;Gerente financeiro
+ocupacao;142120;Tecnólogo em gestão administrativo- financeira
+ocupacao;142125;Analista de compliance
+ocupacao;142130;Analista de riscos
+ocupacao;142135;Oficial de proteção de dados pessoais (dpo)
+ocupacao;142140;Profissional de facility management
+ocupacao;142205;Gerente de recursos humanos
+ocupacao;142210;Gerente de departamento pessoal
+ocupacao;142305;Gerente comercial
+ocupacao;142310;Gerente de comunicação
+ocupacao;142315;Gerente de marketing
+ocupacao;142320;Gerente de vendas
+ocupacao;142325;Relações públicas
+ocupacao;142330;Analista de negócios
+ocupacao;142335;Analista de pesquisa de mercado
+ocupacao;142340;Ouvidor
+ocupacao;142345;Profissional de relações institucionais e governamentais
+ocupacao;142350;Profissonal de relações internacionais
+ocupacao;142355;Analista de e-commerce
+ocupacao;142360;Analista de sucesso do cliente - customer success
+ocupacao;142365;Analista de experiência do cliente - customer experience
+ocupacao;142405;Gerente de compras
+ocupacao;142410;Gerente de cadeia de suprimentos
+ocupacao;142415;Gerente de almoxarifado
+ocupacao;142505;Gerente de infraestrutura de tecnologia da informação
+ocupacao;142510;Gerente de desenvolvimento de sistemas
+ocupacao;142515;Gerente de operação de tecnologia da informação
+ocupacao;142520;Gerente de projetos de tecnologia da informação
+ocupacao;142525;Gerente de segurança da informação
+ocupacao;142530;Gerente de suporte técnico de tecnologia da informação
+ocupacao;142535;Tecnólogo em gestão da tecnologia da informação
+ocupacao;142605;Gerente de pesquisa, desenvolvimento e inovação (pdi)
+ocupacao;142610;Especialista em desenvolvimento de cigarros
+ocupacao;142705;Gerente de projetos e serviços de manutenção
+ocupacao;142710;Tecnólogo em sistemas biomédicos
+ocupacao;201105;Bioengenheiro
+ocupacao;201110;Biotecnologista
+ocupacao;201115;Geneticista
+ocupacao;201205;Pesquisador em metrologia
+ocupacao;201210;Especialista em calibrações metrológicas
+ocupacao;201215;Especialista em ensaios metrológicos
+ocupacao;201220;Especialista em instrumentação metrológica
+ocupacao;201225;Especialista em materiais de referência metrológica
+ocupacao;202105;Engenheiro mecatrônico
+ocupacao;202110;Engenheiro de controle e automação
+ocupacao;202115;Tecnólogo em mecatrônica
+ocupacao;202120;Tecnólogo em automação industrial
+ocupacao;203005;Pesquisador em biologia ambiental
+ocupacao;203010;Pesquisador em biologia animal
+ocupacao;203015;Pesquisador em biologia de microorganismos e parasitas
+ocupacao;203020;Pesquisador em biologia humana
+ocupacao;203025;Pesquisador em biologia vegetal
+ocupacao;203105;Pesquisador em ciências da computação e informática
+ocupacao;203110;Pesquisador em ciências da terra e meio ambiente
+ocupacao;203115;Pesquisador em física
+ocupacao;203120;Pesquisador em matemática
+ocupacao;203125;Pesquisador em química
+ocupacao;203205;Pesquisador de engenharia civil
+ocupacao;203210;Pesquisador de engenharia e tecnologia (outras áreas da engenharia)
+ocupacao;203215;Pesquisador de engenharia elétrica e eletrônica
+ocupacao;203220;Pesquisador de engenharia mecânica
+ocupacao;203225;Pesquisador de engenharia metalúrgica, de minas e de materiais
+ocupacao;203230;Pesquisador de engenharia química
+ocupacao;203305;Pesquisador de clínica médica
+ocupacao;203310;Pesquisador de medicina básica
+ocupacao;203315;Pesquisador em medicina veterinária
+ocupacao;203320;Pesquisador em saúde coletiva
+ocupacao;203405;Pesquisador em ciências agronômicas
+ocupacao;203410;Pesquisador em ciências da pesca e aquicultura
+ocupacao;203415;Pesquisador em ciências da zootecnia
+ocupacao;203420;Pesquisador em ciências florestais
+ocupacao;203505;Pesquisador em ciências sociais
+ocupacao;203510;Pesquisador em economia
+ocupacao;203515;Pesquisador em ciências da educação
+ocupacao;203520;Pesquisador em história
+ocupacao;203525;Pesquisador em psicologia
+ocupacao;204105;Perito criminal
+ocupacao;204110;Perito judicial
+ocupacao;211105;Atuário
+ocupacao;211110;Especialista em pesquisa operacional
+ocupacao;211115;Matemático
+ocupacao;211120;Matemático aplicado
+ocupacao;211205;Estatístico
+ocupacao;211210;Estatístico (estatística aplicada)
+ocupacao;211215;Estatístico teórico
+ocupacao;211220;Cientista de dados
+ocupacao;212205;Engenheiro de aplicativos em computação
+ocupacao;212210;Engenheiro de equipamentos em computação
+ocupacao;212215;Engenheiros de sistemas operacionais em computação
+ocupacao;212305;Administrador de banco de dados
+ocupacao;212310;Administrador de redes
+ocupacao;212315;Administrador de sistemas operacionais
+ocupacao;212320;Administrador em segurança da informação
+ocupacao;212405;Analista de desenvolvimento de sistemas
+ocupacao;212410;Analista de redes e de comunicação de dados
+ocupacao;212415;Analista de sistemas de automação
+ocupacao;212420;Analista de suporte computacional
+ocupacao;212425;Arquiteto de soluções de tecnologia da informação
+ocupacao;212430;Analista de testes de tecnologia da informação
+ocupacao;213105;Físico
+ocupacao;213110;Físico (acústica)
+ocupacao;213115;Físico (atômica e molecular)
+ocupacao;213120;Físico (cosmologia)
+ocupacao;213125;Físico (estatística e matemática)
+ocupacao;213130;Físico (fluidos)
+ocupacao;213135;Físico (instrumentação)
+ocupacao;213140;Físico (matéria condensada)
+ocupacao;213145;Físico (materiais)
+ocupacao;213150;Físico (medicina)
+ocupacao;213155;Físico (nuclear e reatores)
+ocupacao;213160;Físico (óptica)
+ocupacao;213165;Físico (partículas e campos)
+ocupacao;213170;Físico (plasma)
+ocupacao;213175;Físico (térmica)
+ocupacao;213205;Químico
+ocupacao;213210;Químico industrial
+ocupacao;213215;Tecnólogo em processos químicos
+ocupacao;213305;Astrônomo
+ocupacao;213310;Geofísico espacial
+ocupacao;213315;Meteorologista
+ocupacao;213405;Geólogo
+ocupacao;213410;Geólogo de engenharia
+ocupacao;213415;Geofísico
+ocupacao;213420;Geoquímico
+ocupacao;213425;Hidrogeólogo
+ocupacao;213430;Paleontólogo
+ocupacao;213435;Petrógrafo
+ocupacao;213440;Oceanógrafo
+ocupacao;214005;Engenheiro ambiental
+ocupacao;214010;Tecnólogo em meio ambiente
+ocupacao;214105;Arquiteto de edificações
+ocupacao;214110;Arquiteto de interiores
+ocupacao;214115;Arquiteto de patrimônio
+ocupacao;214120;Arquiteto paisagista
+ocupacao;214125;Arquiteto urbanista
+ocupacao;214130;Urbanista
+ocupacao;214205;Engenheiro civil
+ocupacao;214210;Engenheiro civil (aeroportos)
+ocupacao;214215;Engenheiro civil (edificações)
+ocupacao;214220;Engenheiro civil (estruturas metálicas)
+ocupacao;214225;Engenheiro civil (ferrovias e metrovias)
+ocupacao;214230;Engenheiro civil (geotécnia)
+ocupacao;214235;Engenheiro civil (hidrologia)
+ocupacao;214240;Engenheiro civil (hidráulica)
+ocupacao;214245;Engenheiro civil (pontes e viadutos)
+ocupacao;214250;Engenheiro civil (portos e vias navegáveis)
+ocupacao;214255;Engenheiro civil (rodovias)
+ocupacao;214260;Engenheiro civil (saneamento)
+ocupacao;214265;Engenheiro civil (túneis)
+ocupacao;214270;Engenheiro civil (transportes e trânsito)
+ocupacao;214280;Tecnólogo em construção civil
+ocupacao;214305;Engenheiro eletricista
+ocupacao;214310;Engenheiro eletrônico
+ocupacao;214315;Engenheiro eletricista de manutenção
+ocupacao;214320;Engenheiro eletricista de projetos
+ocupacao;214325;Engenheiro eletrônico de manutenção
+ocupacao;214330;Engenheiro eletrônico de projetos
+ocupacao;214335;Engenheiro de manutenção de telecomunicações
+ocupacao;214340;Engenheiro de telecomunicações
+ocupacao;214345;Engenheiro projetista de telecomunicações
+ocupacao;214350;Engenheiro de redes de comunicação
+ocupacao;214360;Tecnólogo em eletricidade
+ocupacao;214365;Tecnólogo em eletrônica
+ocupacao;214370;Tecnólogo em telecomunicações
+ocupacao;214375;Engenheiro de energia
+ocupacao;214380;Engenheiro biomédico
+ocupacao;214405;Engenheiro mecânico
+ocupacao;214410;Engenheiro mecânico automotivo
+ocupacao;214415;Engenheiro mecânico (energia nuclear)
+ocupacao;214420;Engenheiro mecânico industrial
+ocupacao;214425;Engenheiro aeronáutico
+ocupacao;214430;Engenheiro naval
+ocupacao;214435;Tecnólogo em fabricação mecânica
+ocupacao;214505;Engenheiro químico
+ocupacao;214510;Engenheiro químico (indústria química)
+ocupacao;214515;Engenheiro químico (mineração, metalurgia, siderurgia, cimenteira e cerâmica)
+ocupacao;214520;Engenheiro químico (papel e celulose)
+ocupacao;214525;Engenheiro químico (petróleo e borracha)
+ocupacao;214530;Engenheiro químico (utilidades e meio ambiente)
+ocupacao;214535;Tecnólogo em produção sucroalcooleira
+ocupacao;214540;Engenheiro têxtil
+ocupacao;214605;Engenheiro de materiais
+ocupacao;214610;Engenheiro metalurgista
+ocupacao;214615;Tecnólogo em metalurgia
+ocupacao;214705;Engenheiro de minas
+ocupacao;214710;Engenheiro de minas (beneficiamento)
+ocupacao;214715;Engenheiro de minas (lavra a céu aberto)
+ocupacao;214720;Engenheiro de minas (lavra subterrânea)
+ocupacao;214725;Engenheiro de minas (pesquisa mineral)
+ocupacao;214730;Engenheiro de minas (planejamento)
+ocupacao;214735;Engenheiro de minas (processo)
+ocupacao;214740;Engenheiro de minas (projeto)
+ocupacao;214745;Tecnólogo em petróleo e gás
+ocupacao;214750;Tecnólogo em rochas ornamentais
+ocupacao;214805;Engenheiro agrimensor
+ocupacao;214810;Engenheiro cartógrafo
+ocupacao;214905;Engenheiro de produção
+ocupacao;214910;Engenheiro de controle de qualidade
+ocupacao;214915;Engenheiro de segurança do trabalho
+ocupacao;214920;Engenheiro de riscos
+ocupacao;214925;Engenheiro de tempos e movimentos
+ocupacao;214930;Tecnólogo em produção industrial
+ocupacao;214935;Tecnólogo em segurança do trabalho
+ocupacao;214940;Higienista ocupacional
+ocupacao;214945;Engenheiro de logistica
+ocupacao;214950;Ergonomista
+ocupacao;215105;Agente de manobra e docagem
+ocupacao;215110;Capitão de manobra da marinha mercante
+ocupacao;215115;Comandante da marinha mercante
+ocupacao;215120;Coordenador de operações de combate à poluição no meio aquaviário
+ocupacao;215125;Imediato da marinha mercante
+ocupacao;215130;Inspetor de terminal
+ocupacao;215135;Inspetor naval
+ocupacao;215140;Oficial de quarto de navegação da marinha mercante
+ocupacao;215145;Prático de portos da marinha mercante
+ocupacao;215150;Vistoriador naval
+ocupacao;215205;Oficial superior de máquinas da marinha mercante
+ocupacao;215210;Primeiro oficial de máquinas da marinha mercante
+ocupacao;215215;Segundo oficial de máquinas da marinha mercante
+ocupacao;215220;Superintendente técnico no transporte aquaviário
+ocupacao;215305;Piloto de aeronaves
+ocupacao;215310;Piloto de ensaios em vôo
+ocupacao;215315;Instrutor de vôo
+ocupacao;221105;Biólogo
+ocupacao;221110;Biólogo em meio ambiente e biodiversidade
+ocupacao;221115;Biólogo em saúde
+ocupacao;221205;Biomédico
+ocupacao;222105;Engenheiro agrícola
+ocupacao;222110;Engenheiro agrônomo
+ocupacao;222115;Engenheiro de pesca
+ocupacao;222120;Engenheiro florestal
+ocupacao;222125;Tecnólogo em agronegócio
+ocupacao;222130;Agroecólogo
+ocupacao;222135;Tecnólogo em agroecologia
+ocupacao;222140;Engenheiro de biossistemas
+ocupacao;222205;Engenheiro de alimentos
+ocupacao;222215;Tecnólogo em alimentos
+ocupacao;223204;Cirurgião dentista - auditor
+ocupacao;223208;Cirurgião dentista - clínico geral
+ocupacao;223212;Cirurgião dentista - endodontista
+ocupacao;223216;Cirurgião dentista - epidemiologista
+ocupacao;223220;Cirurgião dentista - estomatologista
+ocupacao;223224;Cirurgião dentista - implantodontista
+ocupacao;223228;Cirurgião dentista - odontogeriatra
+ocupacao;223232;Cirurgião dentista - odontologista legal
+ocupacao;223236;Cirurgião dentista - odontopediatra
+ocupacao;223240;Cirurgião dentista - ortopedista e ortodontista
+ocupacao;223244;Cirurgião dentista - patologista bucal
+ocupacao;223248;Cirurgião dentista - periodontista
+ocupacao;223252;Cirurgião dentista - protesiólogo bucomaxilofacial
+ocupacao;223256;Cirurgião dentista - protesista
+ocupacao;223260;Cirurgião dentista - radiologista
+ocupacao;223264;Cirurgião dentista - reabilitador oral
+ocupacao;223268;Cirurgião dentista - traumatologista bucomaxilofacial
+ocupacao;223272;Cirurgião dentista de saúde coletiva
+ocupacao;223276;Cirurgião dentista - odontologia do trabalho
+ocupacao;223280;Cirurgião dentista - dentística
+ocupacao;223284;Cirurgião dentista - disfunção temporomandibular e dor orofacial
+ocupacao;223288;Cirurgião dentista - odontologia para pacientes com necessidades especiais
+ocupacao;223293;Cirurgião-dentista da estratégia de saúde da família
+ocupacao;223305;Médico veterinário
+ocupacao;223310;Zootecnista
+ocupacao;223405;Farmacêutico
+ocupacao;223415;Farmacêutico analista clínico
+ocupacao;223420;Farmacêutico de alimentos
+ocupacao;223425;Farmacêutico práticas integrativas e complementares
+ocupacao;223430;Farmacêutico em saúde pública
+ocupacao;223435;Farmacêutico industrial
+ocupacao;223440;Farmacêutico toxicologista
+ocupacao;223445;Farmacêutico hospitalar e clínico
+ocupacao;223505;Enfermeiro
+ocupacao;223510;Enfermeiro auditor
+ocupacao;223515;Enfermeiro de bordo
+ocupacao;223520;Enfermeiro de centro cirúrgico
+ocupacao;223525;Enfermeiro de terapia intensiva
+ocupacao;223530;Enfermeiro do trabalho
+ocupacao;223535;Enfermeiro nefrologista
+ocupacao;223540;Enfermeiro neonatologista
+ocupacao;223545;Enfermeiro obstétrico
+ocupacao;223550;Enfermeiro psiquiátrico
+ocupacao;223555;Enfermeiro puericultor e pediátrico
+ocupacao;223560;Enfermeiro sanitarista
+ocupacao;223565;Enfermeiro da estratégia de saúde da família
+ocupacao;223570;Perfusionista
+ocupacao;223575;Obstetriz
+ocupacao;223580;Enfermeiro estomaterapeuta
+ocupacao;223585;Enfermeiro forense
+ocupacao;223605;Fisioterapeuta geral
+ocupacao;223625;Fisioterapeuta respiratória
+ocupacao;223630;Fisioterapeuta neurofuncional
+ocupacao;223635;Fisioterapeuta traumato-ortopédica funcional
+ocupacao;223640;Fisioterapeuta osteopata
+ocupacao;223645;Fisioterapeuta quiropraxista
+ocupacao;223650;Fisioterapeuta acupunturista
+ocupacao;223655;Fisioterapeuta esportivo
+ocupacao;223660;Fisioterapeuta do trabalho
+ocupacao;223705;Dietista
+ocupacao;223710;Nutricionista
+ocupacao;223810;Fonoaudiólogo geral
+ocupacao;223815;Fonoaudiólogo educacional
+ocupacao;223820;Fonoaudiólogo em audiologia
+ocupacao;223825;Fonoaudiólogo em disfagia
+ocupacao;223830;Fonoaudiólogo em linguagem
+ocupacao;223835;Fonoaudiólogo em motricidade orofacial
+ocupacao;223840;Fonoaudiólogo em saúde coletiva
+ocupacao;223845;Fonoaudiólogo em voz
+ocupacao;223905;Terapeuta ocupacional
+ocupacao;223910;Ortoptista
+ocupacao;223915;Psicomotricista
+ocupacao;224105;Avaliador físico
+ocupacao;224110;Ludomotricista
+ocupacao;224115;Preparador de atleta
+ocupacao;224120;Preparador físico
+ocupacao;224125;Técnico de desporto individual e coletivo (exceto futebol)
+ocupacao;224130;Técnico de laboratório e fiscalização desportiva
+ocupacao;224135;Treinador profissional de futebol
+ocupacao;224140;Profissional de educação física na saúde
+ocupacao;225103;Médico infectologista
+ocupacao;225105;Médico acupunturista
+ocupacao;225106;Médico legista e perito médico
+ocupacao;225109;Médico nefrologista
+ocupacao;225110;Médico alergista e imunologista
+ocupacao;225112;Médico neurologista
+ocupacao;225115;Médico angiologista
+ocupacao;225118;Médico nutrologista
+ocupacao;225120;Médico cardiologista
+ocupacao;225121;Médico oncologista clínico
+ocupacao;225122;Médico oncologista pediátrico
+ocupacao;225124;Médico pediatra
+ocupacao;225125;Médico clínico
+ocupacao;225127;Médico pneumologista
+ocupacao;225130;Médico de família e comunidade
+ocupacao;225133;Médico psiquiatra
+ocupacao;225135;Médico dermatologista
+ocupacao;225136;Médico reumatologista
+ocupacao;225139;Médico em medicina preventiva e social
+ocupacao;225140;Médico do trabalho
+ocupacao;225145;Médico em medicina do tráfego
+ocupacao;225148;Médico anatomopatologista
+ocupacao;225150;Médico em medicina intensiva
+ocupacao;225151;Médico anestesiologista
+ocupacao;225154;Médico antroposófico
+ocupacao;225155;Médico endocrinologista e metabologista
+ocupacao;225157;Médico emergencista
+ocupacao;225160;Médico fisiatra
+ocupacao;225165;Médico gastroenterologista
+ocupacao;225170;Médico generalista
+ocupacao;225175;Médico geneticista
+ocupacao;225180;Médico geriatra
+ocupacao;225185;Médico hematologista
+ocupacao;225195;Médico homeopata
+ocupacao;225203;Médico em cirurgia vascular
+ocupacao;225210;Médico cirurgião cardiovascular
+ocupacao;225215;Médico cirurgião de cabeça e pescoço
+ocupacao;225220;Médico cirurgião do aparelho digestivo
+ocupacao;225225;Médico cirurgião geral
+ocupacao;225230;Médico cirurgião pediátrico
+ocupacao;225235;Médico cirurgião plástico
+ocupacao;225240;Médico cirurgião torácico
+ocupacao;225250;Médico ginecologista e obstetra
+ocupacao;225255;Médico mastologista
+ocupacao;225260;Médico neurocirurgião
+ocupacao;225265;Médico oftalmologista
+ocupacao;225270;Médico ortopedista e traumatologista
+ocupacao;225275;Médico otorrinolaringologista
+ocupacao;225280;Médico coloproctologista
+ocupacao;225285;Médico urologista
+ocupacao;225290;Médico cancerologista cirurgíco
+ocupacao;225295;Médico cirurgião da mão
+ocupacao;225305;Médico citopatologista
+ocupacao;225310;Médico em endoscopia
+ocupacao;225315;Médico em medicina nuclear
+ocupacao;225320;Médico em radiologia e diagnóstico por imagem
+ocupacao;225325;Médico patologista
+ocupacao;225330;Médico radioterapeuta
+ocupacao;225335;Médico patologista clínico / medicina laboratorial
+ocupacao;225340;Médico hemoterapeuta
+ocupacao;225345;Médico hiperbarista
+ocupacao;225350;Médico neurofisiologista clínico
+ocupacao;225355;Médico radiologista intervencionista
+ocupacao;226105;Quiropraxista
+ocupacao;226110;Osteopata
+ocupacao;226305;Musicoterapeuta
+ocupacao;226310;Arteterapeuta
+ocupacao;226315;Equoterapeuta
+ocupacao;226320;Naturólogo
+ocupacao;231105;Professor de nível superior na educação infantil (quatro a seis anos)
+ocupacao;231110;Professor de nível superior na educação infantil (zero a três anos)
+ocupacao;231205;Professor da educação de jovens e adultos do ensino fundamental (primeira a quarta série)
+ocupacao;231210;Professor de nível superior do ensino fundamental (primeira a quarta série)
+ocupacao;231305;Professor de ciências exatas e naturais do ensino fundamental
+ocupacao;231310;Professor de educação artística do ensino fundamental
+ocupacao;231315;Professor de educação física do ensino fundamental
+ocupacao;231320;Professor de geografia do ensino fundamental
+ocupacao;231325;Professor de história do ensino fundamental
+ocupacao;231330;Professor de língua estrangeira moderna do ensino fundamental
+ocupacao;231335;Professor de língua portuguesa do ensino fundamental
+ocupacao;231340;Professor de matemática do ensino fundamental
+ocupacao;232105;Professor de artes no ensino médio
+ocupacao;232110;Professor de biologia no ensino médio
+ocupacao;232115;Professor de disciplinas pedagógicas no ensino médio
+ocupacao;232120;Professor de educação física no ensino médio
+ocupacao;232125;Professor de filosofia no ensino médio
+ocupacao;232130;Professor de física no ensino médio
+ocupacao;232135;Professor de geografia no ensino médio
+ocupacao;232140;Professor de história no ensino médio
+ocupacao;232145;Professor de língua e literatura brasileira no ensino médio
+ocupacao;232150;Professor de língua estrangeira moderna no ensino médio
+ocupacao;232155;Professor de matemática no ensino médio
+ocupacao;232160;Professor de psicologia no ensino médio
+ocupacao;232165;Professor de química no ensino médio
+ocupacao;232170;Professor de sociologia no ensino médio
+ocupacao;233105;Professor de educação ambiental no ensino profissional
+ocupacao;233110;Professor de desenho técnico do ensino profissional
+ocupacao;233115;Professor de técnicas agrícolas
+ocupacao;233120;Professor de técnicas comerciais e secretariais
+ocupacao;233125;Professor de técnicas de enfermagem
+ocupacao;233130;Professor de técnicas industriais
+ocupacao;233135;Professor de tecnologia e cálculo técnico
+ocupacao;233205;Instrutor de aprendizagem e treinamento agropecuário
+ocupacao;233210;Instrutor de aprendizagem e treinamento industrial
+ocupacao;233215;Instrutor de aprendizagem e treinamento comercial
+ocupacao;233220;Professor instrutor de ensino e aprendizagem agroflorestal
+ocupacao;233225;Professor instrutor de aprendizagem em serviços
+ocupacao;234105;Professor de matemática aplicada (no ensino superior)
+ocupacao;234110;Professor de matemática pura (no ensino superior)
+ocupacao;234115;Professor de estatística (no ensino superior)
+ocupacao;234120;Professor de computação (no ensino superior)
+ocupacao;234125;Professor de pesquisa operacional (no ensino superior)
+ocupacao;234205;Professor de física (ensino superior)
+ocupacao;234210;Professor de química (ensino superior)
+ocupacao;234215;Professor de astronomia (ensino superior)
+ocupacao;234305;Professor de arquitetura
+ocupacao;234310;Professor de engenharia
+ocupacao;234315;Professor de geofísica
+ocupacao;234320;Professor de geologia
+ocupacao;234405;Professor de ciências biológicas do ensino superior
+ocupacao;234410;Professor de educação física no ensino superior
+ocupacao;234415;Professor de enfermagem do ensino superior
+ocupacao;234420;Professor de farmácia e bioquímica
+ocupacao;234425;Professor de fisioterapia
+ocupacao;234430;Professor de fonoaudiologia
+ocupacao;234435;Professor de medicina
+ocupacao;234440;Professor de medicina veterinária
+ocupacao;234445;Professor de nutrição
+ocupacao;234450;Professor de odontologia
+ocupacao;234455;Professor de terapia ocupacional
+ocupacao;234460;Professor de zootecnia do ensino superior
+ocupacao;234505;Professor de ensino superior na área de didática
+ocupacao;234510;Professor de ensino superior na área de orientação educacional
+ocupacao;234515;Professor de ensino superior na área de pesquisa educacional
+ocupacao;234520;Professor de ensino superior na área de prática de ensino
+ocupacao;234604;Professor de língua alemã
+ocupacao;234608;Professor de língua italiana
+ocupacao;234612;Professor de língua francesa
+ocupacao;234616;Professor de língua inglesa
+ocupacao;234620;Professor de língua espanhola
+ocupacao;234624;Professor de língua portuguesa
+ocupacao;234628;Professor de literatura brasileira
+ocupacao;234632;Professor de literatura portuguesa
+ocupacao;234636;Professor de literatura alemã
+ocupacao;234640;Professor de literatura comparada
+ocupacao;234644;Professor de literatura espanhola
+ocupacao;234648;Professor de literatura francesa
+ocupacao;234652;Professor de literatura inglesa
+ocupacao;234656;Professor de literatura italiana
+ocupacao;234660;Professor de literatura de línguas estrangeiras modernas
+ocupacao;234664;Professor de outras línguas e literaturas
+ocupacao;234668;Professor de línguas estrangeiras modernas
+ocupacao;234672;Professor de linguística e linguística aplicada
+ocupacao;234676;Professor de filologia e crítica textual
+ocupacao;234680;Professor de semiótica
+ocupacao;234684;Professor de teoria da literatura
+ocupacao;234689;Professor de língua brasileira de sinais (libras)
+ocupacao;234705;Professor de antropologia do ensino superior
+ocupacao;234710;Professor de arquivologia do ensino superior
+ocupacao;234715;Professor de biblioteconomia do ensino superior
+ocupacao;234720;Professor de ciência política do ensino superior
+ocupacao;234725;Professor de comunicação social do ensino superior
+ocupacao;234730;Professor de direito do ensino superior
+ocupacao;234735;Professor de filosofia do ensino superior
+ocupacao;234740;Professor de geografia do ensino superior
+ocupacao;234745;Professor de história do ensino superior
+ocupacao;234750;Professor de jornalismo do ensino superior
+ocupacao;234755;Professor de museologia do ensino superior
+ocupacao;234760;Professor de psicologia do ensino superior
+ocupacao;234765;Professor de serviço social do ensino superior
+ocupacao;234770;Professor de sociologia do ensino superior
+ocupacao;234805;Professor de economia
+ocupacao;234810;Professor de administração
+ocupacao;234815;Professor de contabilidade
+ocupacao;234905;Professor de artes do espetáculo no ensino superior
+ocupacao;234910;Professor de artes visuais no ensino superior (artes plásticas e multimídia)
+ocupacao;234915;Professor de música no ensino superior
+ocupacao;239205;Professor de alunos com deficiência auditiva e surdos
+ocupacao;239210;Professor de alunos com deficiência física
+ocupacao;239215;Professor de alunos com deficiência mental
+ocupacao;239220;Professor de alunos com deficiência múltipla
+ocupacao;239225;Professor de alunos com deficiência visual
+ocupacao;239405;Coordenador pedagógico
+ocupacao;239410;Orientador educacional
+ocupacao;239415;Pedagogo
+ocupacao;239420;Professor de técnicas e recursos audiovisuais
+ocupacao;239425;Psicopedagogo
+ocupacao;239430;Supervisor de ensino
+ocupacao;239435;Designer educacional
+ocupacao;239440;Neuropsicopedagogo clinico
+ocupacao;239445;Neuropsicopedagogo institucional
+ocupacao;241005;Advogado
+ocupacao;241010;Advogado de empresa
+ocupacao;241015;Advogado (direito civil)
+ocupacao;241020;Advogado (direito público)
+ocupacao;241025;Advogado (direito penal)
+ocupacao;241030;Advogado (áreas especiais)
+ocupacao;241035;Advogado (direito do trabalho)
+ocupacao;241040;Consultor jurídico
+ocupacao;241205;Advogado da união
+ocupacao;241210;Procurador autárquico
+ocupacao;241215;Procurador da fazenda nacional
+ocupacao;241220;Procurador do estado
+ocupacao;241225;Procurador do município
+ocupacao;241230;Procurador federal
+ocupacao;241235;Procurador fundacional
+ocupacao;241305;Oficial de registro de contratos marítimos
+ocupacao;241310;Oficial do registro civil de pessoas jurídicas
+ocupacao;241315;Oficial do registro civil de pessoas naturais
+ocupacao;241320;Oficial do registro de distribuições
+ocupacao;241325;Oficial do registro de imóveis
+ocupacao;241330;Oficial do registro de títulos e documentos
+ocupacao;241335;Tabelião de notas
+ocupacao;241340;Tabelião de protestos
+ocupacao;241405;Conselheiro julgador
+ocupacao;242205;Procurador da república
+ocupacao;242210;Procurador de justiça
+ocupacao;242215;Procurador de justiça militar
+ocupacao;242220;Procurador do trabalho
+ocupacao;242225;Procurador regional da república
+ocupacao;242230;Procurador regional do trabalho
+ocupacao;242235;Promotor de justiça
+ocupacao;242240;Subprocurador-geral da justiça militar
+ocupacao;242245;Subprocurador-geral da república
+ocupacao;242250;Subprocurador-geral do trabalho
+ocupacao;242305;Delegado de polícia
+ocupacao;242405;Defensor público
+ocupacao;242410;Procurador da assistência judiciária
+ocupacao;242905;Oficial de inteligência
+ocupacao;242910;Oficial técnico de inteligência
+ocupacao;251105;Antropólogo
+ocupacao;251110;Arqueólogo
+ocupacao;251115;Cientista político
+ocupacao;251120;Sociólogo
+ocupacao;251205;Economista
+ocupacao;251210;Economista agroindustrial
+ocupacao;251215;Economista financeiro
+ocupacao;251220;Economista industrial
+ocupacao;251225;Economista do setor público
+ocupacao;251230;Economista ambiental
+ocupacao;251235;Economista regional e urbano
+ocupacao;251305;Geógrafo
+ocupacao;251405;Filósofo
+ocupacao;251505;Psicólogo educacional
+ocupacao;251510;Psicólogo clínico
+ocupacao;251515;Psicólogo do esporte
+ocupacao;251520;Psicólogo hospitalar
+ocupacao;251525;Psicólogo jurídico
+ocupacao;251530;Psicólogo social
+ocupacao;251535;Psicólogo do trânsito
+ocupacao;251540;Psicólogo do trabalho
+ocupacao;251545;Neuropsicólogo
+ocupacao;251550;Psicanalista
+ocupacao;251555;Psicólogo acupunturista
+ocupacao;251605;Assistente social
+ocupacao;251610;Economista doméstico
+ocupacao;252105;Administrador
+ocupacao;252205;Auditor (contadores e afins)
+ocupacao;252210;Contador
+ocupacao;252215;Perito contábil
+ocupacao;252305;Secretário executivo
+ocupacao;252310;Secretário bilíngue
+ocupacao;252315;Secretário trilíngue
+ocupacao;252320;Tecnólogo em secretariado escolar
+ocupacao;252405;Analista de recursos humanos
+ocupacao;252505;Administrador de fundos e carteiras de investimento
+ocupacao;252510;Analista de câmbio
+ocupacao;252515;Analista de cobrança (instituições financeiras)
+ocupacao;252525;Analista de crédito (instituições financeiras)
+ocupacao;252530;Analista de crédito rural
+ocupacao;252535;Analista de leasing
+ocupacao;252540;Analista de produtos bancários
+ocupacao;252545;Analista financeiro (instituições financeiras)
+ocupacao;252550;Profissional de relações com investidores
+ocupacao;252605;Gestor em segurança
+ocupacao;252705;Analista de pcp (programação e controle da produção)
+ocupacao;252710;Analista de planejamento de materias
+ocupacao;252715;Analista de logistica
+ocupacao;252720;Analista de projetos logisticos
+ocupacao;252725;Analista de gestão de estoque
+ocupacao;253110;Redator de publicidade
+ocupacao;253115;Publicitário
+ocupacao;253120;Diretor de mídia (publicidade)
+ocupacao;253125;Diretor de arte (publicidade)
+ocupacao;253130;Diretor de criação
+ocupacao;253135;Diretor de contas (publicidade)
+ocupacao;253140;Agenciador de propaganda
+ocupacao;253205;Gerente de captação (fundos e investimentos institucionais)
+ocupacao;253210;Gerente de clientes especiais (private)
+ocupacao;253215;Gerente de contas - pessoa física e jurídica
+ocupacao;253220;Gerente de grandes contas (corporate)
+ocupacao;253225;Operador de negócios
+ocupacao;253305;Corretor de valores, ativos financeiros, mercadorias e derivativos
+ocupacao;253405;Analista de mídias sociais
+ocupacao;253410;Influenciador digital
+ocupacao;254105;Auditor-fiscal da receita federal
+ocupacao;254110;Técnico da receita federal
+ocupacao;254205;Auditor-fiscal da previdência social
+ocupacao;254305;Auditor-fiscal do trabalho
+ocupacao;254310;Agente de higiene e segurança
+ocupacao;254405;Fiscal de tributos estadual
+ocupacao;254410;Fiscal de tributos municipal
+ocupacao;254415;Técnico de tributos estadual
+ocupacao;254420;Técnico de tributos municipal
+ocupacao;254505;Fiscal de atividades urbanas
+ocupacao;261105;Arquivista pesquisador (jornalismo)
+ocupacao;261110;Assessor de imprensa
+ocupacao;261115;Diretor de redação
+ocupacao;261120;Editor
+ocupacao;261125;Jornalista
+ocupacao;261130;Produtor de texto
+ocupacao;261135;Repórter (exclusive rádio e televisão)
+ocupacao;261140;Revisor de texto
+ocupacao;261205;Bibliotecário
+ocupacao;261210;Documentalista
+ocupacao;261215;Analista de informações (pesquisador de informações de rede)
+ocupacao;261305;Arquivista
+ocupacao;261310;Museólogo
+ocupacao;261405;Filólogo
+ocupacao;261410;Intérprete
+ocupacao;261415;Linguista
+ocupacao;261420;Tradutor
+ocupacao;261425;Intérprete de língua de sinais
+ocupacao;261430;Audiodescritor
+ocupacao;261505;Autor-roteirista
+ocupacao;261510;Crítico
+ocupacao;261515;Escritor de ficção
+ocupacao;261520;Escritor de não ficção
+ocupacao;261525;Poeta
+ocupacao;261530;Redator de textos técnicos
+ocupacao;261605;Editor de jornal
+ocupacao;261610;Editor de livro
+ocupacao;261615;Editor de mídia eletrônica
+ocupacao;261620;Editor de revista
+ocupacao;261625;Editor de revista científica
+ocupacao;261705;Âncora de mídias audiovisuais
+ocupacao;261710;Comentarista de mídias audiovisuais
+ocupacao;261715;Locutor de mídias audiovisuais
+ocupacao;261730;Repórter de mídias audiovisuais
+ocupacao;261805;Fotógrafo
+ocupacao;261810;Fotógrafo publicitário
+ocupacao;261815;Fotógrafo retratista
+ocupacao;261820;Repórter fotográfico
+ocupacao;261905;Continuista
+ocupacao;261910;Assistente de direção (tv)
+ocupacao;262105;Produtor cultural
+ocupacao;262110;Produtor cinematográfico
+ocupacao;262115;Produtor de rádio
+ocupacao;262120;Produtor de teatro
+ocupacao;262125;Produtor de televisão
+ocupacao;262130;Tecnólogo em produção fonográfica
+ocupacao;262135;Tecnólogo em produção audiovisual
+ocupacao;262205;Diretor de cinema
+ocupacao;262210;Diretor de programas de rádio
+ocupacao;262215;Diretor de programas de televisão
+ocupacao;262220;Diretor teatral
+ocupacao;262225;Diretor de programação
+ocupacao;262230;Diretor de produção
+ocupacao;262235;Diretor artístico
+ocupacao;262240;Diretor de elenco (audiovisual)
+ocupacao;262245;Diretor de animação (audiovisual)
+ocupacao;262305;Cenógrafo carnavalesco e de festas populares
+ocupacao;262310;Cenógrafo de cinema
+ocupacao;262315;Cenógrafo de eventos
+ocupacao;262320;Cenógrafo de teatro
+ocupacao;262325;Cenógrafo de tv
+ocupacao;262330;Diretor de arte
+ocupacao;262335;Produtor de arte (audiovisual)
+ocupacao;262405;Artista (artes visuais)
+ocupacao;262410;Desenhista industrial gráfico (designer gráfico)
+ocupacao;262415;Conservador-restaurador de bens culturais
+ocupacao;262420;Desenhista industrial de produto (designer de produto)
+ocupacao;262425;Desenhista industrial de produto de moda (designer de moda)
+ocupacao;262430;Artista visual de jogos eletrônicos
+ocupacao;262435;Designer de jogos eletrônicos
+ocupacao;262440;Designer de narrativa de jogos eletrônicos
+ocupacao;262505;Ator
+ocupacao;262605;Compositor
+ocupacao;262610;Músico arranjador
+ocupacao;262615;Músico regente
+ocupacao;262620;Musicólogo
+ocupacao;262705;Músico intérprete cantor
+ocupacao;262710;Músico intérprete instrumentista
+ocupacao;262805;Assistente de coreografia
+ocupacao;262810;Bailarino (exceto danças populares)
+ocupacao;262815;Coreógrafo
+ocupacao;262820;Dramaturgo de dança
+ocupacao;262825;Ensaiador de dança
+ocupacao;262830;Professor de dança
+ocupacao;262905;Decorador de interiores de nível superior
+ocupacao;263105;Ministro de culto religioso
+ocupacao;263110;Missionário
+ocupacao;263115;Teólogo
+ocupacao;271105;Chefe de cozinha
+ocupacao;271110;Tecnólogo em gastronomia
+ocupacao;300105;Técnico em mecatrônica - automação da manufatura
+ocupacao;300110;Técnico em mecatrônica - robótica
+ocupacao;300305;Técnico em eletromecânica
+ocupacao;301105;Técnico de laboratório industrial
+ocupacao;301110;Técnico de laboratório de análises físico-químicas (materiais de construção)
+ocupacao;301115;Técnico químico de petróleo
+ocupacao;301205;Técnico de apoio à bioengenharia
+ocupacao;311105;Técnico químico
+ocupacao;311110;Técnico de celulose e papel
+ocupacao;311115;Técnico em curtimento
+ocupacao;311205;Técnico em petroquímica
+ocupacao;311305;Técnico em materiais, produtos cerâmicos e vidros
+ocupacao;311405;Técnico em borracha
+ocupacao;311410;Técnico em plástico
+ocupacao;311505;Técnico de controle de meio ambiente
+ocupacao;311510;Técnico de meteorologia
+ocupacao;311515;Técnico de utilidade (produção e distribuição de vapor, gases, óleos, combustíveis, energia)
+ocupacao;311520;Técnico em tratamento de efluentes
+ocupacao;311605;Técnico têxtil
+ocupacao;311610;Técnico têxtil (tratamentos químicos)
+ocupacao;311615;Técnico têxtil de fiação
+ocupacao;311620;Técnico têxtil de malharia
+ocupacao;311625;Técnico têxtil de tecelagem
+ocupacao;311705;Colorista de papel
+ocupacao;311710;Colorista têxtil
+ocupacao;311715;Preparador de tintas
+ocupacao;311720;Preparador de tintas (fábrica de tecidos)
+ocupacao;311725;Tingidor de couros
+ocupacao;312105;Técnico de obras civis
+ocupacao;312205;Técnico de estradas
+ocupacao;312210;Técnico de saneamento
+ocupacao;312305;Técnico em agrimensura
+ocupacao;312310;Técnico em geodésia e cartografia
+ocupacao;312315;Técnico em hidrografia
+ocupacao;312320;Topógrafo
+ocupacao;313105;Eletrotécnico
+ocupacao;313110;Eletrotécnico (produção de energia)
+ocupacao;313115;Eletrotécnico na fabricação, montagem e instalação de máquinas e equipamentos
+ocupacao;313120;Técnico de manutenção elétrica
+ocupacao;313125;Técnico de manutenção elétrica de máquina
+ocupacao;313130;Técnico eletricista
+ocupacao;313205;Técnico de manutenção eletrônica
+ocupacao;313210;Técnico de manutenção eletrônica (circuitos de máquinas com comando numérico)
+ocupacao;313215;Técnico eletrônico
+ocupacao;313220;Técnico em manutenção de equipamentos de informática
+ocupacao;313305;Técnico de comunicação de dados (telecomunicações)
+ocupacao;313310;Técnico de rede (telecomunicações)
+ocupacao;313315;Técnico de telecomunicações (telefonia)
+ocupacao;313320;Técnico de transmissão (telecomunicações)
+ocupacao;313405;Técnico em calibração
+ocupacao;313410;Técnico em instrumentação
+ocupacao;313415;Encarregado de manutenção de instrumentos de controle, medição e similares
+ocupacao;313505;Técnico em fotônica
+ocupacao;314105;Técnico em mecânica de precisão
+ocupacao;314110;Técnico mecânico
+ocupacao;314115;Técnico mecânico (calefação, ventilação, refrigeração e climatização)
+ocupacao;314120;Técnico mecânico (máquinas)
+ocupacao;314125;Técnico mecânico (motores)
+ocupacao;314205;Técnico mecânico na fabricação de ferramentas
+ocupacao;314210;Técnico mecânico na manutenção de ferramentas
+ocupacao;314305;Técnico em automobilística
+ocupacao;314310;Técnico mecânico (aeronaves)
+ocupacao;314315;Técnico mecânico (embarcações)
+ocupacao;314405;Técnico de manutenção de sistemas e instrumentos
+ocupacao;314410;Técnico em manutenção de máquinas
+ocupacao;314610;Técnico em caldeiraria
+ocupacao;314615;Técnico em estruturas metálicas
+ocupacao;314620;Técnico em soldagem
+ocupacao;314625;Tecnólogo em soldagem
+ocupacao;314705;Técnico de acabamento em siderurgia
+ocupacao;314710;Técnico de aciaria em siderurgia
+ocupacao;314715;Técnico de fundição em siderurgia
+ocupacao;314720;Técnico de laminação em siderurgia
+ocupacao;314725;Técnico de redução na siderurgia (primeira fusão)
+ocupacao;314730;Técnico de refratário em siderurgia
+ocupacao;314805;Inspetor de equipamentos
+ocupacao;314810;Inspetor de fabricação
+ocupacao;314815;Inspetor de ensaios não destrutivos
+ocupacao;314825;Inspetor de dutos
+ocupacao;314830;Inspetor de controle dimensional
+ocupacao;314835;Inspetor de pintura
+ocupacao;314840;Inspetor de manutenção
+ocupacao;314845;Inspetor de soldagem
+ocupacao;316105;Técnico em geofísica
+ocupacao;316110;Técnico em geologia
+ocupacao;316115;Técnico em geoquímica
+ocupacao;316120;Técnico em geotecnia
+ocupacao;316305;Técnico de mineração
+ocupacao;316310;Técnico de mineração (óleo e petróleo)
+ocupacao;316315;Técnico em processamento mineral (exceto petróleo)
+ocupacao;316320;Técnico em pesquisa mineral
+ocupacao;316325;Técnico de produção em refino de petróleo
+ocupacao;316330;Técnico em planejamento de lavra de minas
+ocupacao;316335;Desincrustador (poços de petróleo)
+ocupacao;316340;Cimentador (poços de petróleo)
+ocupacao;317105;Desenvolvedor web (técnico)
+ocupacao;317110;Desenvolvedor de sistemas de tecnologia da informação (técnico)
+ocupacao;317115;Programador de máquinas - ferramenta com comando numérico
+ocupacao;317120;Desenvolvedor de aplicativos
+ocupacao;317205;Operador de computador
+ocupacao;317210;Técnico de suporte ao usuário de tecnologia da informação
+ocupacao;318005;Desenhista técnico
+ocupacao;318010;Desenhista copista
+ocupacao;318015;Desenhista detalhista
+ocupacao;318105;Desenhista técnico (arquitetura)
+ocupacao;318110;Desenhista técnico (cartografia)
+ocupacao;318115;Desenhista técnico (construção civil)
+ocupacao;318120;Desenhista técnico (instalações hidrossanitárias)
+ocupacao;318205;Desenhista técnico mecânico
+ocupacao;318210;Desenhista técnico aeronáutico
+ocupacao;318215;Desenhista técnico naval
+ocupacao;318305;Desenhista técnico (eletricidade e eletrônica)
+ocupacao;318310;Desenhista técnico (calefação, ventilação e refrigeração)
+ocupacao;318405;Desenhista técnico (artes gráficas)
+ocupacao;318410;Desenhista técnico (ilustrações artísticas)
+ocupacao;318415;Desenhista técnico (ilustrações técnicas)
+ocupacao;318420;Desenhista técnico (indústria têxtil)
+ocupacao;318425;Desenhista técnico (mobiliário)
+ocupacao;318430;Desenhista técnico de embalagens, maquetes e leiautes
+ocupacao;318505;Desenhista projetista de arquitetura
+ocupacao;318510;Desenhista projetista de construção civil
+ocupacao;318605;Desenhista projetista de máquinas
+ocupacao;318610;Desenhista projetista mecânico
+ocupacao;318705;Desenhista projetista de eletricidade
+ocupacao;318710;Desenhista projetista eletrônico
+ocupacao;318805;Projetista de móveis
+ocupacao;318810;Modelista de roupas
+ocupacao;318815;Modelista de calçados
+ocupacao;319105;Técnico em calçados e artefatos de couro
+ocupacao;319110;Técnico em confecções do vestuário
+ocupacao;319205;Técnico do mobiliário
+ocupacao;320105;Técnico em bioterismo
+ocupacao;320110;Técnico em histologia
+ocupacao;321105;Técnico agrícola
+ocupacao;321110;Técnico agropecuário
+ocupacao;321205;Técnico em madeira
+ocupacao;321210;Técnico florestal
+ocupacao;321305;Técnico em piscicultura
+ocupacao;321310;Técnico em carcinicultura
+ocupacao;321315;Técnico em mitilicultura
+ocupacao;321320;Técnico em ranicultura
+ocupacao;322110;Podólogo
+ocupacao;322130;Esteticista
+ocupacao;322135;Doula
+ocupacao;322140;Instrutor de pilates
+ocupacao;322205;Técnico de enfermagem
+ocupacao;322210;Técnico de enfermagem de terapia intensiva
+ocupacao;322215;Técnico de enfermagem do trabalho
+ocupacao;322220;Técnico de enfermagem psiquiátrica
+ocupacao;322225;Instrumentador cirúrgico
+ocupacao;322230;Auxiliar de enfermagem
+ocupacao;322235;Auxiliar de enfermagem do trabalho
+ocupacao;322240;Auxiliar de saúde (navegação marítima)
+ocupacao;322245;Técnico de enfermagem da estratégia de saúde da família
+ocupacao;322250;Auxiliar de enfermagem da estratégia de saúde da família
+ocupacao;322255;Técnico em agente comunitário de saúde
+ocupacao;322305;Técnico em óptica e optometria
+ocupacao;322405;Técnico em saúde bucal
+ocupacao;322410;Protético dentário
+ocupacao;322415;Auxiliar em saúde bucal
+ocupacao;322420;Auxiliar de prótese dentária
+ocupacao;322425;Técnico em saúde bucal da estratégia de saúde da família
+ocupacao;322430;Auxiliar em saúde bucal da estratégia de saúde da família
+ocupacao;322505;Técnico de ortopedia
+ocupacao;322605;Técnico de imobilização ortopédica
+ocupacao;322705;Técnico em acupuntura
+ocupacao;322710;Técnico em quiropraxia
+ocupacao;322715;Massoterapeuta
+ocupacao;322720;Terapeuta holístico
+ocupacao;322725;Facilitador de biodança
+ocupacao;322730;Terapeuta reiki
+ocupacao;322735;Instrutor de yoga
+ocupacao;322740;Instrutor de meditação
+ocupacao;322745;Facilitador de grupos de movimento(bioernergética)
+ocupacao;323105;Técnico em pecuária
+ocupacao;324105;Técnico em métodos eletrográficos em encefalografia
+ocupacao;324110;Técnico em métodos gráficos em cardiologia
+ocupacao;324115;Técnico em radiologia e imagenologia
+ocupacao;324120;Tecnólogo em radiologia
+ocupacao;324125;Tecnólogo oftálmico
+ocupacao;324130;Técnico em espirometria
+ocupacao;324135;Técnico em polissonografia
+ocupacao;324140;Dosimetrista clínico
+ocupacao;324205;Técnico em patologia clínica
+ocupacao;324215;Citotécnico
+ocupacao;324220;Técnico em hemoterapia
+ocupacao;325005;Enólogo
+ocupacao;325010;Aromista
+ocupacao;325015;Perfumista
+ocupacao;325105;Auxiliar técnico em laboratório de farmácia
+ocupacao;325110;Técnico em laboratório de farmácia
+ocupacao;325115;Técnico em farmácia
+ocupacao;325205;Técnico de alimentos
+ocupacao;325210;Técnico em nutrição e dietética
+ocupacao;325305;Técnico em biotecnologia
+ocupacao;325310;Técnico em imunobiológicos
+ocupacao;328105;Embalsamador
+ocupacao;328110;Taxidermista
+ocupacao;331105;Professor de nível médio na educação infantil
+ocupacao;331110;Auxiliar de desenvolvimento infantil
+ocupacao;331205;Professor de nível médio no ensino fundamental
+ocupacao;331305;Professor de nível médio no ensino profissionalizante
+ocupacao;332105;Professor leigo no ensino fundamental
+ocupacao;332205;Professor prático no ensino profissionalizante
+ocupacao;333105;Instrutor de auto-escola
+ocupacao;333110;Instrutor de cursos livres
+ocupacao;333115;Professores de cursos livres
+ocupacao;333120;Mestre das culturas populares e tradicionais
+ocupacao;334105;Inspetor de alunos de escola privada
+ocupacao;334110;Inspetor de alunos de escola pública
+ocupacao;334115;Monitor de transporte escolar
+ocupacao;341105;Piloto comercial (exceto linhas aéreas)
+ocupacao;341110;Piloto comercial de helicóptero (exceto linhas aéreas)
+ocupacao;341115;Mecânico de voo
+ocupacao;341120;Piloto agrícola
+ocupacao;341205;Contramestre de cabotagem
+ocupacao;341210;Mestre de cabotagem
+ocupacao;341215;Mestre fluvial
+ocupacao;341220;Patrão de pesca de alto-mar
+ocupacao;341225;Patrão de pesca na navegação interior
+ocupacao;341230;Piloto fluvial
+ocupacao;341235;Técnico em sinalização náutica
+ocupacao;341240;Técnicos em manobras e equipamentos de convés
+ocupacao;341245;Técnico em sinais navais
+ocupacao;341250;Auxiliar técnico de sinalização náutica
+ocupacao;341305;Condutor maquinista motorista fluvial
+ocupacao;341310;Condutor de máquinas
+ocupacao;341315;Eletricista de bordo
+ocupacao;341320;Condutor de máquinas (bombeador)
+ocupacao;341325;Condutor de máquinas (mecânico)
+ocupacao;342105;Analista de transporte em comércio exterior
+ocupacao;342110;Operador de transporte multimodal
+ocupacao;342115;Controlador de serviços de máquinas e veículos
+ocupacao;342120;Afretador
+ocupacao;342125;Tecnólogo em logística de transporte
+ocupacao;342205;Ajudante de despachante aduaneiro
+ocupacao;342210;Despachante aduaneiro
+ocupacao;342215;Analista de desembaraço aduaneiro
+ocupacao;342305;Chefe de serviço de transporte rodoviário (passageiros e cargas)
+ocupacao;342310;Inspetor de serviços de transportes rodoviários (passageiros e cargas)
+ocupacao;342315;Supervisor de carga e descarga
+ocupacao;342405;Agente de estação (ferrovia e metrô)
+ocupacao;342410;Operador de centro de controle (ferrovia e metrô)
+ocupacao;342505;Controlador de tráfego aéreo
+ocupacao;342510;Despachante operacional de voo
+ocupacao;342515;Fiscal de aviação civil (fac)
+ocupacao;342530;Inspetor de aviação civil
+ocupacao;342535;Operador de atendimento aeroviário
+ocupacao;342540;Supervisor da administração de aeroportos
+ocupacao;342545;Supervisor de empresa aérea em aeroportos
+ocupacao;342550;Agente de proteção de aviação civil
+ocupacao;342555;Fiscal de pista de aeroporto
+ocupacao;342560;Operador de rampa ( transporte aéreo)
+ocupacao;342605;Chefe de estação portuária
+ocupacao;342610;Supervisor de operações portuárias
+ocupacao;351105;Técnico de contabilidade
+ocupacao;351110;Chefe de contabilidade (técnico)
+ocupacao;351115;Consultor contábil (técnico)
+ocupacao;351305;Técnico em administração
+ocupacao;351310;Técnico em administração de comércio exterior
+ocupacao;351315;Agente de recrutamento e seleção
+ocupacao;351405;Escrevente
+ocupacao;351410;Escrivão judicial
+ocupacao;351415;Escrivão extra - judicial
+ocupacao;351420;Escrivão de polícia
+ocupacao;351425;Oficial de justiça
+ocupacao;351430;Auxiliar de serviços jurídicos
+ocupacao;351435;Mediador de conflitos
+ocupacao;351440;Árbitro extrajudicial
+ocupacao;351505;Técnico em secretariado
+ocupacao;351510;Taquígrafo
+ocupacao;351515;Estenotipista
+ocupacao;351605;Técnico de segurança do trabalho
+ocupacao;351610;Técnico em higiene ocupacional
+ocupacao;351705;Analista de seguros (técnico)
+ocupacao;351710;Analista de sinistros
+ocupacao;351715;Assistente comercial de seguros
+ocupacao;351720;Assistente técnico de seguros
+ocupacao;351725;Inspetor de risco
+ocupacao;351730;Inspetor de sinistros
+ocupacao;351735;Técnico de resseguros
+ocupacao;351740;Técnico de seguros
+ocupacao;351805;Detetive profissional
+ocupacao;351810;Investigador de polícia
+ocupacao;351815;Papiloscopista policial
+ocupacao;351905;Agente de inteligência
+ocupacao;351910;Agente técnico de inteligência
+ocupacao;352205;Agente de defesa ambiental
+ocupacao;352210;Agente de saúde pública
+ocupacao;352305;Metrologista
+ocupacao;352310;Agente fiscal de qualidade
+ocupacao;352315;Agente fiscal metrológico
+ocupacao;352320;Agente fiscal têxtil
+ocupacao;352405;Agente de direitos autorais
+ocupacao;352410;Avaliador de produtos dos meios de comunicação
+ocupacao;352420;Técnico em serviços jurídicos na área de direito autoral
+ocupacao;353205;Técnico de operações e serviços bancários - câmbio
+ocupacao;353210;Técnico de operações e serviços bancários - crédito imobiliário
+ocupacao;353215;Técnico de operações e serviços bancários - crédito rural
+ocupacao;353220;Técnico de operações e serviços bancários - leasing
+ocupacao;353225;Técnico de operações e serviços bancários - renda fixa e variável
+ocupacao;353230;Tesoureiro de banco
+ocupacao;353235;Chefe de serviços bancários
+ocupacao;354120;Agente de vendas de serviços
+ocupacao;354125;Assistente de vendas
+ocupacao;354130;Promotor de vendas especializado
+ocupacao;354135;Técnico de vendas
+ocupacao;354140;Técnico em atendimento e vendas
+ocupacao;354145;Vendedor pracista
+ocupacao;354150;Propagandista de produtos famacêuticos
+ocupacao;354205;Comprador
+ocupacao;354210;Supervisor de compras
+ocupacao;354305;Analista de exportação e importação
+ocupacao;354405;Leiloeiro
+ocupacao;354410;Avaliador de imóveis
+ocupacao;354415;Avaliador de bens móveis
+ocupacao;354505;Corretor de seguros
+ocupacao;354605;Corretor de imóveis
+ocupacao;354610;Corretor de grãos
+ocupacao;354705;Representante comercial autônomo
+ocupacao;354805;Técnico em turismo
+ocupacao;354810;Operador de turismo
+ocupacao;354815;Agente de viagem
+ocupacao;354820;Organizador de evento
+ocupacao;354825;Cerimonialista
+ocupacao;371105;Auxiliar de biblioteca
+ocupacao;371110;Técnico em biblioteconomia
+ocupacao;371205;Colecionador de selos e moedas
+ocupacao;371210;Técnico em museologia
+ocupacao;371305;Técnico em programação visual
+ocupacao;371310;Técnico gráfico
+ocupacao;371405;Recreador de acantonamento
+ocupacao;371410;Recreador
+ocupacao;371415;Brinquedista
+ocupacao;372105;Diretor de fotografia
+ocupacao;372110;Iluminador (televisão)
+ocupacao;372115;Operador de câmera de televisão
+ocupacao;372205;Operador de rede de teleprocessamento
+ocupacao;372210;Radiotelegrafista
+ocupacao;373105;Operador de mídia audiovisual
+ocupacao;373130;Técnico de sistemas audiovisuais
+ocupacao;373135;Operador de controle mestre
+ocupacao;373140;Coordenador de programação
+ocupacao;373145;Assistente de operações audiovisuais
+ocupacao;373220;Supervisor técnico operacional de sistemas de televisão e produtoras de vídeo
+ocupacao;373225;Supervisor de operações (mídias audiovisuais)
+ocupacao;373230;Supervisor técnico (mídias audiovisuais)
+ocupacao;374105;Técnico em gravação de áudio
+ocupacao;374110;Técnico em instalação de equipamentos de áudio
+ocupacao;374115;Técnico em masterização de áudio
+ocupacao;374120;Projetista de som
+ocupacao;374125;Técnico em sonorização
+ocupacao;374130;Técnico em mixagem de áudio
+ocupacao;374135;Projetista de sistemas de áudio
+ocupacao;374140;Microfonista
+ocupacao;374145;Dj (disc jockey)
+ocupacao;374150;Sonoplasta
+ocupacao;374155;Analista musical
+ocupacao;374205;Cenotécnico (cinema, vídeo, televisão, teatro e espetáculos)
+ocupacao;374210;Maquinista de cinema e vídeo
+ocupacao;374215;Maquinista de teatro e espetáculos
+ocupacao;374305;Operador de projetor cinematográfico
+ocupacao;374310;Operador-mantenedor de projetor cinematográfico
+ocupacao;374405;Editor de mídia audiovisual
+ocupacao;374410;Finalizador de filmes
+ocupacao;374415;Finalizador de vídeo
+ocupacao;374420;Montador de filmes
+ocupacao;374425;Diretor de imagens (tv)
+ocupacao;375105;Designer de interiores
+ocupacao;375110;Designer de vitrines
+ocupacao;375115;Visual merchandiser
+ocupacao;375120;Decorador de eventos
+ocupacao;375125;Produtor de moda
+ocupacao;375130;Profissional de organização (personal organizer)
+ocupacao;376105;Dançarino tradicional
+ocupacao;376110;Dançarino popular
+ocupacao;376205;Acrobata
+ocupacao;376210;Artista aéreo
+ocupacao;376215;Artista de circo (outros)
+ocupacao;376220;Contorcionista
+ocupacao;376225;Domador de animais (circense)
+ocupacao;376230;Equilibrista
+ocupacao;376235;Mágico
+ocupacao;376240;Malabarista
+ocupacao;376245;Palhaço
+ocupacao;376250;Titeriteiro
+ocupacao;376255;Trapezista
+ocupacao;376305;Apresentador de eventos
+ocupacao;376310;Apresentador de festas populares
+ocupacao;376315;Apresentador de programas de rádio
+ocupacao;376320;Apresentador de programas de televisão
+ocupacao;376325;Apresentador de circo
+ocupacao;376330;Mestre de cerimônias
+ocupacao;376405;Modelo artístico
+ocupacao;376410;Modelo de modas
+ocupacao;376415;Modelo publicitário
+ocupacao;377105;Atleta profissional (outras modalidades)
+ocupacao;377110;Atleta profissional de futebol
+ocupacao;377115;Atleta profissional de golfe
+ocupacao;377120;Atleta profissional de luta
+ocupacao;377125;Atleta profissional de tênis
+ocupacao;377130;Jóquei
+ocupacao;377135;Piloto de competição automobilística
+ocupacao;377140;Profissional de atletismo
+ocupacao;377145;Pugilista
+ocupacao;377205;Árbitro desportivo
+ocupacao;377210;Árbitro de atletismo
+ocupacao;377215;Árbitro de basquete
+ocupacao;377220;Árbitro de futebol
+ocupacao;377225;Árbitro de futebol de salão
+ocupacao;377230;Árbitro de judô
+ocupacao;377235;Árbitro de karatê
+ocupacao;377240;Árbitro de poló aquático
+ocupacao;377245;Árbitro de vôlei
+ocupacao;391105;Cronoanalista
+ocupacao;391110;Cronometrista
+ocupacao;391115;Controlador de entrada e saída
+ocupacao;391120;Planejista
+ocupacao;391125;Técnico de planejamento de produção
+ocupacao;391130;Técnico de planejamento e programação da manutenção
+ocupacao;391135;Técnico de matéria-prima e material
+ocupacao;391140;Analista de manutenção aeronáutica
+ocupacao;391145;Analista de planejamento de manutenção
+ocupacao;391205;Inspetor de qualidade
+ocupacao;391210;Técnico de garantia da qualidade
+ocupacao;391215;Operador de inspeção de qualidade
+ocupacao;391220;Técnico de painel de controle
+ocupacao;391225;Escolhedor de papel
+ocupacao;391230;Técnico operacional de serviços de correios
+ocupacao;395105;Técnico de apoio em pesquisa e desenvolvimento (exceto agropecuário e florestal)
+ocupacao;395110;Técnico de apoio em pesquisa e desenvolvimento agropecuário florestal
+ocupacao;410105;Supervisor administrativo
+ocupacao;410205;Supervisor de almoxarifado
+ocupacao;410210;Supervisor de câmbio
+ocupacao;410215;Supervisor de contas a pagar
+ocupacao;410220;Supervisor de controle patrimonial
+ocupacao;410225;Supervisor de crédito e cobrança
+ocupacao;410230;Supervisor de orçamento
+ocupacao;410235;Supervisor de tesouraria
+ocupacao;410240;Supervisor de logística
+ocupacao;411005;Auxiliar de escritório
+ocupacao;411010;Assistente administrativo
+ocupacao;411015;Atendente de judiciário
+ocupacao;411020;Auxiliar de judiciário
+ocupacao;411025;Auxiliar de cartório
+ocupacao;411030;Auxiliar de pessoal
+ocupacao;411035;Auxiliar de estatística
+ocupacao;411040;Auxiliar de seguros
+ocupacao;411045;Auxiliar de serviços de importação e exportação
+ocupacao;411050;Agente de microcrédito
+ocupacao;411055;Captador de recursos
+ocupacao;412105;Datilógrafo
+ocupacao;412110;Digitador
+ocupacao;412115;Operador de mensagens de telecomunicações (correios)
+ocupacao;412120;Supervisor de digitação e operação
+ocupacao;412205;Contínuo
+ocupacao;413105;Analista de folha de pagamento
+ocupacao;413110;Auxiliar de contabilidade
+ocupacao;413115;Auxiliar de faturamento
+ocupacao;413205;Atendente de agência
+ocupacao;413210;Caixa de banco
+ocupacao;413215;Compensador de banco
+ocupacao;413220;Conferente de serviços bancários
+ocupacao;413225;Escriturário de banco
+ocupacao;413230;Operador de cobrança bancária
+ocupacao;414105;Almoxarife
+ocupacao;414110;Armazenista
+ocupacao;414115;Balanceiro
+ocupacao;414120;Conferente mercadoria (exceto carga e descarga)
+ocupacao;414125;Estoquista
+ocupacao;414135;Expedidor de mercadorias
+ocupacao;414140;Auxiliar de logística
+ocupacao;414205;Apontador de mão de obra
+ocupacao;414210;Apontador de produção
+ocupacao;414215;Conferente de carga e descarga
+ocupacao;415105;Arquivista de documentos
+ocupacao;415115;Codificador de dados
+ocupacao;415120;Fitotecário
+ocupacao;415125;Kardexista
+ocupacao;415130;Operador de máquina copiadora (exceto operador de gráfica rápida)
+ocupacao;415205;Carteiro
+ocupacao;415210;Operador de triagem e transbordo
+ocupacao;415215;Entregador de publicações
+ocupacao;415305;Registrador de câncer
+ocupacao;415310;Analista de informação em saúde
+ocupacao;420105;Supervisor de caixas e bilheteiros (exceto caixa de banco)
+ocupacao;420110;Supervisor de cobrança
+ocupacao;420115;Supervisor de coletadores de apostas e de jogos
+ocupacao;420120;Supervisor de coleta de dados em pesquisa
+ocupacao;420125;Supervisor de recepcionistas
+ocupacao;420130;Supervisor de telefonistas
+ocupacao;420135;Supervisor de telemarketing e atendimento
+ocupacao;421105;Atendente comercial (agência postal)
+ocupacao;421110;Bilheteiro de transportes coletivos
+ocupacao;421115;Bilheteiro no serviço de diversões
+ocupacao;421120;Emissor de passagens
+ocupacao;421125;Operador de caixa
+ocupacao;421205;Recebedor de apostas (loteria)
+ocupacao;421210;Recebedor de apostas (turfe)
+ocupacao;421305;Cobrador externo
+ocupacao;421310;Cobrador interno
+ocupacao;421315;Localizador (cobrador)
+ocupacao;422105;Recepcionista, em geral
+ocupacao;422110;Recepcionista de consultório médico ou dentário
+ocupacao;422115;Recepcionista de seguro saúde
+ocupacao;422120;Recepcionista de hotel
+ocupacao;422125;Recepcionista de banco
+ocupacao;422130;Concierge
+ocupacao;422205;Telefonista
+ocupacao;422210;Teleoperador
+ocupacao;422220;Operador de rádio-chamada
+ocupacao;422305;Operador de telemarketing ativo
+ocupacao;422310;Operador de telemarketing ativo e receptivo
+ocupacao;422315;Operador de telemarketing receptivo
+ocupacao;422320;Operador de telemarketing técnico
+ocupacao;422330;Teleatendente de emergência
+ocupacao;422335;Monitor de teleatendimento
+ocupacao;423105;Despachante documentalista
+ocupacao;423110;Despachante de trânsito
+ocupacao;423115;Vistoriador veicular
+ocupacao;424105;Entrevistador censitário e de pesquisas amostrais
+ocupacao;424110;Entrevistador de pesquisa de opinião e mídia
+ocupacao;424115;Entrevistador de pesquisas de mercado
+ocupacao;424120;Entrevistador de preços
+ocupacao;424125;Escriturário em estatística
+ocupacao;424130;Entrevistador social
+ocupacao;424205;Coordenador de provas (concurso, avaliação, exame)
+ocupacao;424210;Aplicador de provas (concurso, avaliação,exame)
+ocupacao;510105;Supervisor de transportes
+ocupacao;510110;Administrador de edifícios
+ocupacao;510115;Supervisor de andar
+ocupacao;510120;Chefe de portaria de hotel
+ocupacao;510130;Chefe de bar
+ocupacao;510135;Maître
+ocupacao;510205;Supervisor de lavanderia
+ocupacao;510305;Supervisor de bombeiros
+ocupacao;510310;Supervisor de vigilantes
+ocupacao;511105;Comissário de vôo
+ocupacao;511110;Comissário de trem
+ocupacao;511115;Taifeiro (exceto militares)
+ocupacao;511205;Fiscal de transportes coletivos (exceto trem)
+ocupacao;511210;Despachante de transportes coletivos (exceto trem)
+ocupacao;511215;Cobrador de transportes coletivos (exceto trem)
+ocupacao;511220;Bilheteiro (estações de metrô, ferroviárias e assemelhadas)
+ocupacao;511405;Guia de turismo
+ocupacao;511505;Condutor de turismo de aventura
+ocupacao;511510;Condutor de turismo de pesca
+ocupacao;511515;Condutor turismo náutico
+ocupacao;512105;Empregado doméstico nos serviços gerais
+ocupacao;512110;Empregado doméstico arrumador
+ocupacao;512115;Empregado doméstico faxineiro
+ocupacao;512120;Empregado doméstico diarista
+ocupacao;513105;Mordomo de residência
+ocupacao;513110;Mordomo de hotelaria
+ocupacao;513115;Governanta de hotelaria
+ocupacao;513205;Cozinheiro geral
+ocupacao;513210;Cozinheiro do serviço doméstico
+ocupacao;513215;Cozinheiro industrial
+ocupacao;513220;Cozinheiro de hospital
+ocupacao;513225;Cozinheiro de embarcações
+ocupacao;513305;Camareiro de teatro
+ocupacao;513310;Camareiro de televisão
+ocupacao;513315;Camareiro de hotel
+ocupacao;513320;Camareiro de embarcações
+ocupacao;513325;Guarda-roupeiro de cinema
+ocupacao;513405;Garçom
+ocupacao;513410;Sommelier
+ocupacao;513415;Cumim
+ocupacao;513420;Barman
+ocupacao;513425;Copeiro
+ocupacao;513430;Copeiro de hospital
+ocupacao;513435;Atendente de lanchonete
+ocupacao;513440;Barista
+ocupacao;513505;Auxiliar nos serviços de alimentação
+ocupacao;513510;Lactarista
+ocupacao;513605;Churrasqueiro
+ocupacao;513610;Pizzaiolo
+ocupacao;513615;Sushiman
+ocupacao;514105;Ascensorista
+ocupacao;514110;Garagista
+ocupacao;514115;Sacristão
+ocupacao;514120;Zelador de edifício
+ocupacao;514205;Coletor de lixo domiciliar
+ocupacao;514215;Varredor de rua
+ocupacao;514225;Trabalhador de serviços de limpeza e conservação de áreas públicas
+ocupacao;514230;Coletor de resíduos sólidos de serviços de saúde
+ocupacao;514305;Limpador de vidros
+ocupacao;514310;Auxiliar de manutenção predial
+ocupacao;514315;Limpador de fachadas
+ocupacao;514320;Faxineiro
+ocupacao;514325;Trabalhador da manutenção de edificações
+ocupacao;514330;Limpador de piscinas
+ocupacao;514335;Hidrojatista
+ocupacao;515105;Agente comunitário de saúde
+ocupacao;515110;Atendente de enfermagem
+ocupacao;515115;Parteira tradicional
+ocupacao;515120;Visitador sanitário
+ocupacao;515125;Agente indígena de saúde
+ocupacao;515130;Agente indígena de saneamento
+ocupacao;515135;Socorrista (exceto médicos e enfermeiros)
+ocupacao;515140;Agente de combate às endemias
+ocupacao;515205;Auxiliar de banco de sangue
+ocupacao;515210;Auxiliar de farmácia de manipulação
+ocupacao;515215;Auxiliar de laboratório de análises clínicas
+ocupacao;515220;Auxiliar de laboratório de imunobiológicos
+ocupacao;515225;Auxiliar de produção farmacêutica
+ocupacao;515305;Educador social
+ocupacao;515310;Agente de ação social
+ocupacao;515315;Monitor de dependente químico
+ocupacao;515320;Conselheiro tutelar
+ocupacao;515325;Sócioeducador
+ocupacao;515330;Monitor de ressocialização prisional
+ocupacao;515335;Mediador intercultural
+ocupacao;516105;Barbeiro
+ocupacao;516110;Cabeleireiro
+ocupacao;516120;Manicure/pedicure
+ocupacao;516125;Maquiador
+ocupacao;516130;Maquiador de caracterização
+ocupacao;516145;Designer de unhas
+ocupacao;516150;Designer de sobrancelhas
+ocupacao;516155;Designer de cílios
+ocupacao;516160;Confeccionador de perucas
+ocupacao;516165;Trancista
+ocupacao;516205;Babá
+ocupacao;516210;Cuidador de idosos
+ocupacao;516215;Mãe social
+ocupacao;516220;Cuidador em saúde
+ocupacao;516305;Lavadeiro, em geral
+ocupacao;516310;Lavador de roupas à máquina
+ocupacao;516315;Lavador de artefatos de tapeçaria
+ocupacao;516320;Limpador a seco, à máquina
+ocupacao;516325;Passador de roupas em geral
+ocupacao;516330;Tingidor de roupas
+ocupacao;516335;Conferente-expedidor de roupas (lavanderias)
+ocupacao;516340;Atendente de lavanderia
+ocupacao;516345;Auxiliar de lavanderia
+ocupacao;516405;Lavador de roupas e artefatos à mão
+ocupacao;516410;Limpador de roupas a seco, à mão
+ocupacao;516415;Passador de roupas, à mão
+ocupacao;516505;Agente funerário
+ocupacao;516605;Operador de forno (serviços funerários)
+ocupacao;516610;Sepultador
+ocupacao;516705;Astrólogo
+ocupacao;516710;Numerólogo
+ocupacao;516805;Esotérico
+ocupacao;516810;Paranormal
+ocupacao;516815;Ufólogo
+ocupacao;516905;Tatuador
+ocupacao;516910;Micropigmentador
+ocupacao;516915;Body piercer
+ocupacao;517105;Bombeiro de aeródromo
+ocupacao;517110;Bombeiro civil
+ocupacao;517115;Salva-vidas
+ocupacao;517120;Brigadista florestal
+ocupacao;517125;Chefe de brigada
+ocupacao;517130;Agente de proteção e defesa civil
+ocupacao;517205;Agente de polícia federal
+ocupacao;517210;Policial rodoviário federal
+ocupacao;517215;Guarda civil municipal
+ocupacao;517220;Agente de trânsito
+ocupacao;517225;Policial legislativo
+ocupacao;517230;Policial penal
+ocupacao;517235;Guarda portuário
+ocupacao;517305;Vigilante aeroportuário
+ocupacao;517310;Agente de segurança
+ocupacao;517320;Vigilante florestal
+ocupacao;517325;Vigilante portuário
+ocupacao;517330;Vigilante patrimonial
+ocupacao;517405;Porteiro (hotel)
+ocupacao;517410;Porteiro de edifícios
+ocupacao;517415;Agente de portaria
+ocupacao;517420;Vigia
+ocupacao;517425;Fiscal de loja
+ocupacao;519105;Ciclista mensageiro
+ocupacao;519110;Motofretista
+ocupacao;519115;Mototaxista
+ocupacao;519205;Catador de material reciclável
+ocupacao;519210;Selecionador de material reciclável
+ocupacao;519215;Operador de prensa de material reciclável
+ocupacao;519305;Auxiliar de serviços em saúde animal
+ocupacao;519310;Esteticista de animais domésticos
+ocupacao;519315;Banhista de animais domésticos
+ocupacao;519320;Tosador de animais domésticos
+ocupacao;519325;Monitor de animais domésticos
+ocupacao;519330;Condutor de cães domésticos
+ocupacao;519805;Profissional do sexo
+ocupacao;519905;Cartazeiro
+ocupacao;519910;Controlador de pragas
+ocupacao;519915;Engraxate
+ocupacao;519920;Gandula
+ocupacao;519925;Guardador de veículos
+ocupacao;519930;Lavador de garrafas, vidros e outros utensílios
+ocupacao;519935;Lavador de veículos
+ocupacao;519940;Leiturista
+ocupacao;519945;Recepcionista de casas de espetáculos
+ocupacao;520105;Supervisor de vendas de serviços
+ocupacao;520110;Supervisor de vendas de produtos
+ocupacao;521105;Vendedor em comércio atacadista
+ocupacao;521110;Vendedor de comércio varejista
+ocupacao;521115;Promotor de vendas
+ocupacao;521120;Demonstrador de mercadorias
+ocupacao;521125;Repositor de mercadorias
+ocupacao;521130;Atendente de farmácia - balconista
+ocupacao;521135;Frentista
+ocupacao;521140;Atendente de lojas e mercados
+ocupacao;523105;Instalador de cortinas e persianas, portas sanfonadas e boxe
+ocupacao;523110;Instalador de som e acessórios de veículos
+ocupacao;523115;Chaveiro
+ocupacao;523120;Aplicador de vinil autoadesivo
+ocupacao;523125;Estampador de placa de identificação veicular (epiv)
+ocupacao;524105;Vendedor em domicílio
+ocupacao;524205;Feirante
+ocupacao;524210;Jornaleiro (em banca de jornal)
+ocupacao;524215;Vendedor permissionário
+ocupacao;524305;Vendedor ambulante
+ocupacao;524310;Pipoqueiro ambulante
+ocupacao;524315;Baiana de acarajé
+ocupacao;611005;Produtor agropecuário, em geral
+ocupacao;612005;Produtor agrícola polivalente
+ocupacao;612105;Produtor de arroz
+ocupacao;612110;Produtor de cana-de-açúcar
+ocupacao;612115;Produtor de cereais de inverno
+ocupacao;612120;Produtor de gramíneas forrageiras
+ocupacao;612125;Produtor de milho e sorgo
+ocupacao;612205;Produtor de algodão
+ocupacao;612210;Produtor de curauá
+ocupacao;612215;Produtor de juta
+ocupacao;612220;Produtor de rami
+ocupacao;612225;Produtor de sisal
+ocupacao;612305;Produtor na olericultura de legumes
+ocupacao;612310;Produtor na olericultura de raízes, bulbos e tubérculos
+ocupacao;612315;Produtor na olericultura de talos, folhas e flores
+ocupacao;612320;Produtor na olericultura de frutos e sementes
+ocupacao;612405;Produtor de flores de corte
+ocupacao;612410;Produtor de flores em vaso
+ocupacao;612415;Produtor de forrações
+ocupacao;612420;Produtor de plantas ornamentais
+ocupacao;612505;Produtor de árvores frutíferas
+ocupacao;612510;Produtor de espécies frutíferas rasteiras
+ocupacao;612515;Produtor de espécies frutíferas trepadeiras
+ocupacao;612605;Cafeicultor
+ocupacao;612610;Produtor de cacau
+ocupacao;612615;Produtor de erva-mate
+ocupacao;612620;Produtor de fumo
+ocupacao;612625;Produtor de guaraná
+ocupacao;612705;Produtor da cultura de amendoim
+ocupacao;612710;Produtor da cultura de canola
+ocupacao;612715;Produtor da cultura de coco-da-baia
+ocupacao;612720;Produtor da cultura de dendê
+ocupacao;612725;Produtor da cultura de girassol
+ocupacao;612730;Produtor da cultura de linho
+ocupacao;612735;Produtor da cultura de mamona
+ocupacao;612740;Produtor da cultura de soja
+ocupacao;612805;Produtor de especiarias
+ocupacao;612810;Produtor de plantas aromáticas e medicinais
+ocupacao;613005;Criador em pecuária polivalente
+ocupacao;613010;Criador de animais domésticos
+ocupacao;613105;Criador de asininos e muares
+ocupacao;613110;Criador de bovinos (corte)
+ocupacao;613115;Criador de bovinos (leite)
+ocupacao;613120;Criador de bubalinos (corte)
+ocupacao;613125;Criador de bubalinos (leite)
+ocupacao;613130;Criador de equínos
+ocupacao;613205;Criador de caprinos
+ocupacao;613210;Criador de ovinos
+ocupacao;613215;Criador de suínos
+ocupacao;613305;Avicultor
+ocupacao;613310;Cunicultor
+ocupacao;613405;Apicultor
+ocupacao;613410;Criador de animais produtores de veneno
+ocupacao;613415;Minhocultor
+ocupacao;613420;Sericultor
+ocupacao;620105;Supervisor de exploração agrícola
+ocupacao;620110;Supervisor de exploração agropecuária
+ocupacao;620115;Supervisor de exploração pecuária
+ocupacao;621005;Trabalhador agropecuário em geral
+ocupacao;622005;Caseiro (agricultura)
+ocupacao;622010;Jardineiro
+ocupacao;622015;Trabalhador na produção de mudas e sementes
+ocupacao;622020;Trabalhador volante da agricultura
+ocupacao;622105;Trabalhador da cultura de arroz
+ocupacao;622110;Trabalhador da cultura de cana-de-açúcar
+ocupacao;622115;Trabalhador da cultura de milho e sorgo
+ocupacao;622120;Trabalhador da cultura de trigo, aveia, cevada e triticale
+ocupacao;622205;Trabalhador da cultura de algodão
+ocupacao;622210;Trabalhador da cultura de sisal
+ocupacao;622215;Trabalhador da cultura do rami
+ocupacao;622305;Trabalhador na olericultura (frutos e sementes)
+ocupacao;622310;Trabalhador na olericultura (legumes)
+ocupacao;622315;Trabalhador na olericultura (raízes, bulbos e tubérculos)
+ocupacao;622320;Trabalhador na olericultura (talos, folhas e flores)
+ocupacao;622405;Trabalhador no cultivo de flores e folhagens de corte
+ocupacao;622410;Trabalhador no cultivo de flores em vaso
+ocupacao;622415;Trabalhador no cultivo de forrações
+ocupacao;622420;Trabalhador no cultivo de mudas
+ocupacao;622425;Trabalhador no cultivo de plantas ornamentais
+ocupacao;622505;Trabalhador no cultivo de árvores frutíferas
+ocupacao;622510;Trabalhador no cultivo de espécies frutíferas rasteiras
+ocupacao;622515;Trabalhador no cultivo de trepadeiras frutíferas
+ocupacao;622605;Trabalhador da cultura de cacau
+ocupacao;622610;Trabalhador da cultura de café
+ocupacao;622615;Trabalhador da cultura de erva-mate
+ocupacao;622620;Trabalhador da cultura de fumo
+ocupacao;622625;Trabalhador da cultura de guaraná
+ocupacao;622705;Trabalhador na cultura de amendoim
+ocupacao;622710;Trabalhador na cultura de canola
+ocupacao;622715;Trabalhador na cultura de coco-da-baía
+ocupacao;622720;Trabalhador na cultura de dendê
+ocupacao;622725;Trabalhador na cultura de mamona
+ocupacao;622730;Trabalhador na cultura de soja
+ocupacao;622735;Trabalhador na cultura do girassol
+ocupacao;622740;Trabalhador na cultura do linho
+ocupacao;622805;Trabalhador da cultura de especiarias
+ocupacao;622810;Trabalhador da cultura de plantas aromáticas e medicinais
+ocupacao;623005;Adestrador de animais
+ocupacao;623010;Inseminador
+ocupacao;623015;Trabalhador de pecuária polivalente
+ocupacao;623020;Tratador de animais
+ocupacao;623025;Casqueador de animais
+ocupacao;623030;Ferrador de animais
+ocupacao;623035;Instrutor de mobilidade com cães-guia
+ocupacao;623105;Trabalhador da pecuária (asininos e muares)
+ocupacao;623110;Trabalhador da pecuária (bovinos corte)
+ocupacao;623115;Trabalhador da pecuária (bovinos leite)
+ocupacao;623120;Trabalhador da pecuária (bubalinos)
+ocupacao;623125;Trabalhador da pecuária (equinos)
+ocupacao;623205;Trabalhador da caprinocultura
+ocupacao;623210;Trabalhador da ovinocultura
+ocupacao;623215;Trabalhador da suinocultura
+ocupacao;623305;Trabalhador da avicultura de corte
+ocupacao;623310;Trabalhador da avicultura de postura
+ocupacao;623315;Operador de incubadora de ovos
+ocupacao;623320;Trabalhador da cunicultura
+ocupacao;623325;Sexador
+ocupacao;623405;Trabalhador em criatórios de animais produtores de veneno
+ocupacao;623410;Trabalhador na apicultura
+ocupacao;623415;Trabalhador na minhocultura
+ocupacao;623420;Trabalhador na sericicultura
+ocupacao;630105;Supervisor da aqüicultura
+ocupacao;630110;Supervisor da área florestal
+ocupacao;631005;Catador de caranguejos e siris
+ocupacao;631010;Catador de mariscos
+ocupacao;631015;Pescador artesanal de lagostas
+ocupacao;631020;Pescador artesanal de peixes e camarões
+ocupacao;631105;Pescador artesanal de água doce
+ocupacao;631205;Pescador industrial
+ocupacao;631210;Pescador profissional
+ocupacao;631305;Criador de camarões
+ocupacao;631310;Criador de jacarés
+ocupacao;631315;Criador de mexilhões
+ocupacao;631320;Criador de ostras
+ocupacao;631325;Criador de peixes
+ocupacao;631330;Criador de quelônios
+ocupacao;631335;Criador de rãs
+ocupacao;631405;Gelador industrial
+ocupacao;631410;Gelador profissional
+ocupacao;631415;Proeiro
+ocupacao;631420;Redeiro (pesca)
+ocupacao;632005;Guia florestal
+ocupacao;632010;Raizeiro
+ocupacao;632015;Viveirista florestal
+ocupacao;632105;Classificador de toras
+ocupacao;632110;Cubador de madeira
+ocupacao;632115;Identificador florestal
+ocupacao;632120;Operador de motosserra
+ocupacao;632125;Trabalhador de extração florestal, em geral
+ocupacao;632205;Seringueiro
+ocupacao;632210;Trabalhador da exploração de espécies produtoras de gomas não elásticas
+ocupacao;632215;Trabalhador da exploração de resinas
+ocupacao;632305;Trabalhador da exploração de andiroba
+ocupacao;632310;Trabalhador da exploração de babaçu
+ocupacao;632315;Trabalhador da exploração de bacaba
+ocupacao;632320;Trabalhador da exploração de buriti
+ocupacao;632325;Trabalhador da exploração de carnaúba
+ocupacao;632330;Trabalhador da exploração de coco-da-praia
+ocupacao;632335;Trabalhador da exploração de copaíba
+ocupacao;632340;Trabalhador da exploração de malva (pãina)
+ocupacao;632345;Trabalhador da exploração de murumuru
+ocupacao;632350;Trabalhador da exploração de oiticica
+ocupacao;632355;Trabalhador da exploração de ouricuri
+ocupacao;632360;Trabalhador da exploração de pequi
+ocupacao;632365;Trabalhador da exploração de piaçava
+ocupacao;632370;Trabalhador da exploração de tucum
+ocupacao;632405;Trabalhador da exploração de açaí
+ocupacao;632410;Trabalhador da exploração de castanha
+ocupacao;632415;Trabalhador da exploração de pinhão
+ocupacao;632420;Trabalhador da exploração de pupunha
+ocupacao;632505;Trabalhador da exploração de árvores e arbustos produtores de substâncias aromáticas, medicinais e tóxicas
+ocupacao;632510;Trabalhador da exploração de cipós produtores de substâncias aromáticas, medicinais e tóxicas
+ocupacao;632515;Trabalhador da exploração de madeiras tanantes
+ocupacao;632520;Trabalhador da exploração de raízes produtoras de substâncias aromáticas, medicinais e tóxicas
+ocupacao;632525;Trabalhador da extração de substâncias aromáticas, medicinais e tóxicas, em geral
+ocupacao;632605;Carvoeiro
+ocupacao;632610;Carbonizador
+ocupacao;632615;Ajudante de carvoaria
+ocupacao;641005;Operador de colheitadeira
+ocupacao;641010;Operador de máquinas de beneficiamento de produtos agrícolas
+ocupacao;641015;Tratorista agrícola
+ocupacao;642005;Operador de colhedor florestal
+ocupacao;642010;Operador de máquinas florestais estáticas
+ocupacao;642015;Operador de trator florestal
+ocupacao;643005;Trabalhador na operação de sistema de irrigação localizada (microaspersão e gotejamento)
+ocupacao;643010;Trabalhador na operação de sistema de irrigação por aspersão (pivô central)
+ocupacao;643015;Trabalhador na operação de sistemas convencionais de irrigação por aspersão
+ocupacao;643020;Trabalhador na operação de sistemas de irrigação e aspersão (alto propelido)
+ocupacao;643025;Trabalhador na operação de sistemas de irrigação por superfície e drenagem
+ocupacao;710105;Supervisor de apoio operacional na mineração
+ocupacao;710110;Supervisor de extração de sal
+ocupacao;710115;Supervisor de perfuração e desmonte
+ocupacao;710120;Supervisor de produção na mineração
+ocupacao;710125;Supervisor de transporte na mineração
+ocupacao;710205;Mestre (construção civil)
+ocupacao;710210;Mestre de linhas (ferrovias)
+ocupacao;710215;Inspetor de terraplenagem
+ocupacao;710220;Supervisor de usina de concreto
+ocupacao;710225;Fiscal de pátio de usina de concreto
+ocupacao;711105;Amostrador de minérios
+ocupacao;711110;Canteiro
+ocupacao;711115;Destroçador de pedra
+ocupacao;711120;Detonador
+ocupacao;711125;Escorador de minas
+ocupacao;711130;Mineiro
+ocupacao;711205;Operador de caminhão (minas e pedreiras)
+ocupacao;711210;Operador de pá carregadeira
+ocupacao;711215;Operador de máquina cortadora (minas e pedreiras)
+ocupacao;711220;Operador de máquina de extração contínua (minas de carvão)
+ocupacao;711225;Operador de máquina perfuradora (minas e pedreiras)
+ocupacao;711230;Operador de máquina perfuratriz
+ocupacao;711235;Operador de motoniveladora (extração de minerais sólidos)
+ocupacao;711240;Operador de schutthecar
+ocupacao;711245;Operador de trator (minas e pedreiras)
+ocupacao;711305;Operador de sonda a percussão
+ocupacao;711310;Operador de sonda rotativa
+ocupacao;711315;Sondador (poços de petróleo e gás)
+ocupacao;711320;Sondador de poços (exceto de petróleo e gás)
+ocupacao;711325;Plataformista (petróleo)
+ocupacao;711330;Torrista (petróleo)
+ocupacao;711405;Garimpeiro
+ocupacao;711410;Operador de salina (sal marinho)
+ocupacao;712105;Moleiro de minérios
+ocupacao;712110;Operador de aparelho de flotação
+ocupacao;712115;Operador de aparelho de precipitação (minas de ouro ou prata)
+ocupacao;712120;Operador de britador de mandíbulas
+ocupacao;712125;Operador de espessador
+ocupacao;712130;Operador de jig (minas)
+ocupacao;712135;Operador de peneiras hidráulicas
+ocupacao;712205;Cortador de pedras
+ocupacao;712210;Gravador de inscrições em pedra
+ocupacao;712215;Gravador de relevos em pedra
+ocupacao;712220;Polidor de pedras
+ocupacao;712225;Torneiro (lavra de pedra)
+ocupacao;712230;Traçador de pedras
+ocupacao;715105;Operador de bate-estacas
+ocupacao;715110;Operador de compactadora de solos
+ocupacao;715115;Operador de escavadeira
+ocupacao;715120;Operador de máquina de abrir valas
+ocupacao;715125;Operador de máquinas de construção civil e mineração
+ocupacao;715130;Operador de motoniveladora
+ocupacao;715135;Operador de pá carregadeira
+ocupacao;715140;Operador de pavimentadora (asfalto, concreto e materiais similares)
+ocupacao;715145;Operador de trator de lâmina
+ocupacao;715205;Calceteiro
+ocupacao;715210;Pedreiro
+ocupacao;715215;Pedreiro (chaminés industriais)
+ocupacao;715220;Pedreiro (material refratário)
+ocupacao;715225;Pedreiro (mineração)
+ocupacao;715230;Pedreiro de edificações
+ocupacao;715305;Armador de estrutura de concreto
+ocupacao;715310;Moldador de corpos de prova em usinas de concreto
+ocupacao;715315;Armador de estrutura de concreto armado
+ocupacao;715405;Operador de betoneira
+ocupacao;715410;Operador de bomba de concreto
+ocupacao;715415;Operador de central de concreto
+ocupacao;715420;Operador de usina de asfalto
+ocupacao;715505;Carpinteiro
+ocupacao;715510;Carpinteiro (esquadrias)
+ocupacao;715515;Carpinteiro (cenários)
+ocupacao;715520;Carpinteiro (mineração)
+ocupacao;715525;Carpinteiro de obras
+ocupacao;715530;Carpinteiro (telhados)
+ocupacao;715535;Carpinteiro de fôrmas para concreto
+ocupacao;715540;Carpinteiro de obras civis de arte (pontes, túneis, barragens)
+ocupacao;715545;Montador de andaimes (edificações)
+ocupacao;715605;Eletricista de instalações (cenários)
+ocupacao;715610;Eletricista de instalações (edifícios)
+ocupacao;715615;Eletricista de instalações
+ocupacao;715705;Aplicador de asfalto impermeabilizante (coberturas)
+ocupacao;715710;Instalador de isolantes acústicos
+ocupacao;715715;Instalador de isolantes térmicos (refrigeração e climatização)
+ocupacao;715720;Instalador de isolantes térmicos de caldeira e tubulações
+ocupacao;715725;Instalador de material isolante, à mão (edificações)
+ocupacao;715730;Instalador de material isolante, à máquina (edificações)
+ocupacao;716105;Acabador de superfícies de concreto
+ocupacao;716110;Revestidor de superfícies de concreto
+ocupacao;716205;Telhador (telhas de argila e materiais similares)
+ocupacao;716210;Telhador (telhas de fibrocimento)
+ocupacao;716215;Telhador (telhas metálicas)
+ocupacao;716220;Telhador (telhas plásticas)
+ocupacao;716305;Vidraceiro
+ocupacao;716310;Vidraceiro (edificações)
+ocupacao;716315;Vidraceiro (vitrais)
+ocupacao;716405;Gesseiro
+ocupacao;716505;Assentador de revestimentos e laminados de madeira
+ocupacao;716510;Assentador de revestimentos cerâmicos
+ocupacao;716515;Pastilheiro
+ocupacao;716520;Lustrador de piso
+ocupacao;716525;Assentador de mármores, granitos e outras pedras decorativas
+ocupacao;716530;Mosaísta
+ocupacao;716535;Taqueiro
+ocupacao;716540;Rejuntador de revestimentos
+ocupacao;716605;Calafetador
+ocupacao;716610;Pintor de obras
+ocupacao;716615;Revestidor de interiores (papel, material plástico e emborrachados)
+ocupacao;717005;Demolidor de edificações
+ocupacao;717010;Operador de martelete
+ocupacao;717015;Poceiro (edificações)
+ocupacao;717020;Servente de obras
+ocupacao;717025;Vibradorista
+ocupacao;720105;Mestre (afiador de ferramentas)
+ocupacao;720110;Mestre de caldeiraria
+ocupacao;720115;Mestre de ferramentaria
+ocupacao;720120;Mestre de forjaria
+ocupacao;720125;Mestre de fundição
+ocupacao;720130;Mestre de galvanoplastia
+ocupacao;720135;Mestre de pintura (tratamento de superfícies)
+ocupacao;720140;Mestre de soldagem
+ocupacao;720145;Mestre de trefilação de metais
+ocupacao;720150;Mestre de usinagem
+ocupacao;720155;Mestre serralheiro
+ocupacao;720160;Supervisor de controle de tratamento térmico
+ocupacao;720205;Mestre (construção naval)
+ocupacao;720210;Mestre (indústria de automotores e material de transportes)
+ocupacao;720215;Mestre (indústria de máquinas e outros equipamentos mecânicos)
+ocupacao;720220;Mestre de construção de fornos
+ocupacao;721105;Ferramenteiro
+ocupacao;721110;Ferramenteiro de mandris, calibradores e outros dispositivos
+ocupacao;721115;Modelador de metais (fundição)
+ocupacao;721205;Operador de máquina de eletroerosão
+ocupacao;721210;Operador de máquinas operatrizes
+ocupacao;721215;Operador de máquinas-ferramenta convencionais
+ocupacao;721220;Operador de usinagem convencional por abrasão
+ocupacao;721225;Preparador de máquinas-ferramenta
+ocupacao;721305;Afiador de cardas
+ocupacao;721310;Afiador de cutelaria
+ocupacao;721315;Afiador de ferramentas
+ocupacao;721320;Afiador de serras
+ocupacao;721325;Polidor de metais
+ocupacao;721405;Operador de centro de usinagem com comando numérico
+ocupacao;721410;Operador de fresadora com comando numérico
+ocupacao;721415;Operador de mandriladora com comando numérico
+ocupacao;721420;Operador de máquina eletroerosão, à fio, com comando numérico
+ocupacao;721425;Operador de retificadora com comando numérico
+ocupacao;721430;Operador de torno com comando numérico
+ocupacao;722105;Forjador
+ocupacao;722110;Forjador a martelo
+ocupacao;722115;Forjador prensista
+ocupacao;722205;Fundidor de metais
+ocupacao;722210;Operador de lingotamento
+ocupacao;722215;Operador de acabamento de peças fundidas
+ocupacao;722220;Operador de máquina de fundição
+ocupacao;722230;Operador de vazamento
+ocupacao;722235;Preparador de panelas
+ocupacao;722305;Macheiro, a mão
+ocupacao;722310;Macheiro, a máquina
+ocupacao;722315;Moldador e fundição, a mão
+ocupacao;722320;Moldador em fundição, a máquina
+ocupacao;722325;Operador de equipamentos de preparação de areia
+ocupacao;722330;Operador de máquina de moldar automatizada
+ocupacao;722405;Cableador
+ocupacao;722410;Estirador de tubos de metal sem costura
+ocupacao;722415;Trefilador de metais, à máquina
+ocupacao;723105;Cementador de metais
+ocupacao;723110;Normalizador de metais e de compósitos
+ocupacao;723115;Operador de equipamento para resfriamento
+ocupacao;723120;Operador de forno de tratamento térmico de metais
+ocupacao;723125;Temperador de metais e de compósitos
+ocupacao;723205;Decapador
+ocupacao;723210;Fosfatizador
+ocupacao;723215;Galvanizador
+ocupacao;723220;Metalizador, à pistola
+ocupacao;723225;Metalizador (banho quente)
+ocupacao;723230;Operador de máquina recobridora de arame
+ocupacao;723235;Operador de zincagem (processo eletrolítico)
+ocupacao;723240;Oxidador
+ocupacao;723305;Operador de equipamento de secagem de pintura
+ocupacao;723310;Pintor a pincel e rolo (exceto obras e estruturas metálicas)
+ocupacao;723315;Pintor de estruturas metálicas
+ocupacao;723320;Pintor de veículos (fabricação)
+ocupacao;723325;Pintor por imersão
+ocupacao;723330;Pintor, a pistola (exceto obras e estruturas metálicas)
+ocupacao;724105;Assentador de canalização (edificações)
+ocupacao;724110;Encanador
+ocupacao;724115;Instalador de tubulações
+ocupacao;724120;Instalador de tubulações (aeronaves)
+ocupacao;724125;Instalador de tubulações (embarcações)
+ocupacao;724130;Instalador de tubulações de gás combustível (produção e distribuição)
+ocupacao;724135;Instalador de tubulações de vapor (produção e distribuição)
+ocupacao;724205;Montador de estruturas metálicas
+ocupacao;724210;Montador de estruturas metálicas de embarcações
+ocupacao;724215;Rebitador a martelo pneumático
+ocupacao;724220;Preparador de estruturas metálicas
+ocupacao;724225;Riscador de estruturas metálicas
+ocupacao;724230;Rebitador, a mão
+ocupacao;724305;Brasador
+ocupacao;724310;Oxicortador a mão e a máquina
+ocupacao;724315;Soldador
+ocupacao;724320;Soldador a oxigás
+ocupacao;724325;Soldador elétrico
+ocupacao;724405;Caldeireiro (chapas de cobre)
+ocupacao;724410;Caldeireiro (chapas de ferro e aço)
+ocupacao;724415;Chapeador
+ocupacao;724420;Chapeador de carrocerias metálicas (fabricação)
+ocupacao;724425;Chapeador naval
+ocupacao;724430;Chapeador de aeronaves
+ocupacao;724435;Funileiro industrial
+ocupacao;724440;Serralheiro
+ocupacao;724505;Operador de máquina de cilindrar chapas
+ocupacao;724510;Operador de máquina de dobrar chapas
+ocupacao;724515;Prensista (operador de prensa)
+ocupacao;724605;Operador de laços de cabos de aço
+ocupacao;724610;Trançador de cabos de aço
+ocupacao;725005;Ajustador ferramenteiro
+ocupacao;725010;Ajustador mecânico
+ocupacao;725015;Ajustador mecânico (usinagem em bancada e em máquinas-ferramentas)
+ocupacao;725020;Ajustador mecânico em bancada
+ocupacao;725025;Ajustador naval (reparo e construção)
+ocupacao;725030;Operador de manutenção e recarga de extintor de incêndio
+ocupacao;725105;Montador de máquinas, motores e acessórios (montagem em série)
+ocupacao;725205;Montador de máquinas
+ocupacao;725210;Montador de máquinas gráficas
+ocupacao;725215;Montador de máquinas operatrizes para madeira
+ocupacao;725220;Montador de máquinas têxteis
+ocupacao;725225;Montador de máquinas-ferramentas (usinagem de metais)
+ocupacao;725305;Montador de equipamento de levantamento
+ocupacao;725310;Montador de máquinas agrícolas
+ocupacao;725315;Montador de máquinas de minas e pedreiras
+ocupacao;725320;Montador de máquinas de terraplenagem
+ocupacao;725405;Mecânico montador de motores de aeronaves
+ocupacao;725410;Mecânico montador de motores de embarcações
+ocupacao;725415;Mecânico montador de motores de explosão e diesel
+ocupacao;725420;Mecânico montador de turboalimentadores
+ocupacao;725505;Montador de veículos (linha de montagem)
+ocupacao;725510;Operador de time de montagem
+ocupacao;725605;Montador de estruturas de aeronaves
+ocupacao;725610;Montador de sistemas de combustível de aeronaves
+ocupacao;725705;Mecânico de refrigeração e climatização
+ocupacao;730105;Supervisor de montagem e instalação eletroeletrônica
+ocupacao;731105;Montador de equipamentos eletroeletrônicos odonto-médico-hospitalares
+ocupacao;731110;Montador de equipamentos eletrônicos (computadores e equipamentos auxiliares)
+ocupacao;731115;Montador de equipamentos eletroeletrônicos (instrumentos de medição)
+ocupacao;731120;Montador de equipamentos eletroeletrônicos (aparelhos eletrodomésticos)
+ocupacao;731125;Montador de equipamentos elétricos (centrais elétricas)
+ocupacao;731130;Montador de equipamentos elétricos (motores e dínamos)
+ocupacao;731135;Montador de equipamentos elétricos
+ocupacao;731140;Montador de equipamentos eletrônicos (instalações de sinalização)
+ocupacao;731145;Montador de equipamentos eletroeletrônicos (máquinas industriais)
+ocupacao;731150;Montador de equipamentos eletrônicos
+ocupacao;731155;Montador de equipamentos elétricos (elevadores e equipamentos similares)
+ocupacao;731160;Montador de equipamentos elétricos (transformadores)
+ocupacao;731165;Bobinador eletricista, à mão
+ocupacao;731170;Bobinador eletricista, à máquina
+ocupacao;731175;Operador de linha de montagem (aparelhos elétricos)
+ocupacao;731180;Operador de linha de montagem (aparelhos eletrônicos)
+ocupacao;731205;Montador de equipamentos eletrônicos (estação de rádio, tv e equipamentos de radar)
+ocupacao;731305;Instalador-reparador de equipamentos de comutação em telefonia
+ocupacao;731310;Instalador-reparador de equipamentos de energia em telefonia
+ocupacao;731315;Instalador-reparador de equipamentos de transmissão em telefonia
+ocupacao;731320;Instalador-reparador de linhas e aparelhos de telecomunicações
+ocupacao;731325;Instalador-reparador de redes e cabos telefônicos
+ocupacao;731330;Reparador de aparelhos de telecomunicações em laboratório
+ocupacao;732105;Eletricista de manutenção de linhas elétricas, telefônicas e de comunicação de dados
+ocupacao;732110;Emendador de cabos elétricos e telefônicos (aéreos e subterrâneos)
+ocupacao;732115;Examinador de cabos, linhas elétricas e telefônicas
+ocupacao;732120;Instalador de linhas elétricas de alta e baixa tensão (rede aérea e subterrânea)
+ocupacao;732125;Instalador eletricista (tração de veículos)
+ocupacao;732130;Instalador-reparador de redes telefônicas e de comunicação de dados
+ocupacao;732135;Ligador de linhas de comunicação de voz e dados
+ocupacao;732140;Instalador de sistemas fotovoltaicos
+ocupacao;740105;Supervisor da mecânica de precisão
+ocupacao;740110;Supervisor de fabricação de instrumentos musicais
+ocupacao;741105;Ajustador de instrumentos de precisão
+ocupacao;741110;Montador de instrumentos de óptica
+ocupacao;741115;Montador de instrumentos de precisão
+ocupacao;741120;Relojoeiro (fabricação)
+ocupacao;741125;Relojoeiro (reparação)
+ocupacao;742105;Afinador de instrumentos musicais
+ocupacao;742110;Confeccionador de acordeão
+ocupacao;742115;Confeccionador de instrumentos de corda
+ocupacao;742120;Confeccionador de instrumentos de percussão (pele, couro ou plástico)
+ocupacao;742125;Confeccionador de instrumentos de sopro (madeira)
+ocupacao;742130;Confeccionador de instrumentos de sopro (metal)
+ocupacao;742135;Confeccionador de órgão
+ocupacao;742140;Confeccionador de piano acústico
+ocupacao;750105;Supervisor de joalheria
+ocupacao;750205;Supervisor da indústria de minerais não metálicos (exceto os derivados de petróleo e carvão)
+ocupacao;751005;Engastador (jóias)
+ocupacao;751010;Joalheiro
+ocupacao;751015;Joalheiro (reparações)
+ocupacao;751020;Lapidador (joias)
+ocupacao;751105;Bate-folha a máquina
+ocupacao;751110;Fundidor (joalheria e ourivesaria)
+ocupacao;751115;Gravador (joalheria e ourivesaria)
+ocupacao;751120;Laminador de metais preciosos à máquina
+ocupacao;751125;Ourives
+ocupacao;751130;Trefilador (joalheria e ourivesaria)
+ocupacao;752105;Artesão modelador (vidros)
+ocupacao;752110;Moldador (vidros)
+ocupacao;752115;Soprador de vidro
+ocupacao;752120;Transformador de tubos de vidro
+ocupacao;752205;Aplicador serigráfico em vidros
+ocupacao;752210;Cortador de vidro
+ocupacao;752215;Gravador de vidro a água-forte
+ocupacao;752220;Gravador de vidro a esmeril
+ocupacao;752225;Gravador de vidro a jato de areia
+ocupacao;752230;Lapidador de vidros e cristais
+ocupacao;752235;Surfassagista
+ocupacao;752305;Ceramista
+ocupacao;752310;Ceramista (torno de pedal e motor)
+ocupacao;752315;Ceramista (torno semiautomático)
+ocupacao;752320;Ceramista modelador
+ocupacao;752325;Ceramista moldador
+ocupacao;752330;Ceramista prensador
+ocupacao;752405;Decorador de cerâmica
+ocupacao;752410;Decorador de vidro
+ocupacao;752415;Decorador de vidro, a pincel
+ocupacao;752420;Operador de esmaltadeira
+ocupacao;752425;Operador de espelhamento
+ocupacao;752430;Pintor de cerâmica, a pincel
+ocupacao;760105;Contramestre de acabamento (indústria têxtil)
+ocupacao;760110;Contramestre de fiação (indústria têxtil)
+ocupacao;760115;Contramestre de malharia (indústria têxtil)
+ocupacao;760120;Contramestre de tecelagem (indústria têxtil)
+ocupacao;760125;Mestre (indústria têxtil e de confecções)
+ocupacao;760205;Supervisor de curtimento
+ocupacao;760305;Encarregado de corte na confecção do vestuário
+ocupacao;760310;Encarregado de costura na confecção do vestuário
+ocupacao;760405;Supervisor (indústria de calçados e artefatos de couro)
+ocupacao;760505;Supervisor da confecção de artefatos de tecidos, couros e afins
+ocupacao;760605;Supervisor das artes gráficas (indústria editorial e gráfica)
+ocupacao;761005;Operador polivalente da indústria têxtil
+ocupacao;761105;Classificador de fibras têxteis
+ocupacao;761110;Lavador de lã
+ocupacao;761205;Operador de abertura (fiação)
+ocupacao;761210;Operador de binadeira
+ocupacao;761215;Operador de bobinadeira
+ocupacao;761220;Operador de cardas
+ocupacao;761225;Operador de conicaleira
+ocupacao;761230;Operador de filatório
+ocupacao;761235;Operador de laminadeira e reunideira
+ocupacao;761240;Operador de maçaroqueira
+ocupacao;761245;Operador de open-end
+ocupacao;761250;Operador de passador (fiação)
+ocupacao;761255;Operador de penteadeira
+ocupacao;761260;Operador de retorcedeira
+ocupacao;761303;Tecelão (redes)
+ocupacao;761306;Tecelão (rendas e bordados)
+ocupacao;761309;Tecelão (tear automático)
+ocupacao;761312;Tecelão (tear jacquard)
+ocupacao;761315;Tecelão (tear mecânico de maquineta)
+ocupacao;761318;Tecelão (tear mecânico de xadrez)
+ocupacao;761321;Tecelão (tear mecânico liso)
+ocupacao;761324;Tecelão (tear mecânico, exceto jacquard)
+ocupacao;761327;Tecelão de malhas, a máquina
+ocupacao;761330;Tecelão de malhas (máquina circular)
+ocupacao;761333;Tecelão de malhas (máquina retilínea)
+ocupacao;761336;Tecelão de meias, a máquina
+ocupacao;761339;Tecelão de meias (máquina circular)
+ocupacao;761342;Tecelão de meias (máquina retilínea)
+ocupacao;761345;Tecelão de tapetes, a máquina
+ocupacao;761348;Operador de engomadeira de urdume
+ocupacao;761351;Operador de espuladeira
+ocupacao;761354;Operador de máquina de cordoalha
+ocupacao;761357;Operador de urdideira
+ocupacao;761360;Passamaneiro a máquina
+ocupacao;761363;Remetedor de fios
+ocupacao;761366;Picotador de cartões jacquard
+ocupacao;761405;Alvejador (tecidos)
+ocupacao;761410;Estampador de tecido
+ocupacao;761415;Operador de calandras (tecidos)
+ocupacao;761420;Operador de chamuscadeira de tecidos
+ocupacao;761425;Operador de impermeabilizador de tecidos
+ocupacao;761430;Operador de máquina de lavar fios e tecidos
+ocupacao;761435;Operador de rameuse
+ocupacao;761805;Inspetor de estamparia (produção têxtil)
+ocupacao;761810;Revisor de fios (produção têxtil)
+ocupacao;761815;Revisor de tecidos acabados
+ocupacao;761820;Revisor de tecidos crus
+ocupacao;762005;Trabalhador polivalente do curtimento de couros e peles
+ocupacao;762105;Classificador de peles
+ocupacao;762110;Descarnador de couros
+ocupacao;762115;Estirador de couros e peles (preparação)
+ocupacao;762120;Fuloneiro
+ocupacao;762125;Rachador de couros
+ocupacao;762205;Curtidor (couros e peles)
+ocupacao;762210;Classificador de couros
+ocupacao;762215;Enxugador de couros
+ocupacao;762220;Rebaixador de couros
+ocupacao;762305;Estirador de couros e peles (acabamento)
+ocupacao;762310;Fuloneiro no acabamento de couros e peles
+ocupacao;762315;Lixador de couros e peles
+ocupacao;762320;Matizador de couros e peles
+ocupacao;762325;Operador de máquinas do acabamento de couros e peles
+ocupacao;762330;Prensador de couros e peles
+ocupacao;762335;Palecionador de couros e peles
+ocupacao;762340;Preparador de couros curtidos
+ocupacao;762345;Vaqueador de couros e peles
+ocupacao;763005;Alfaiate
+ocupacao;763010;Costureira de peças sob encomenda
+ocupacao;763015;Costureira de reparação de roupas
+ocupacao;763020;Costureiro de roupa de couro e pele
+ocupacao;763105;Auxiliar de corte (preparação da confecção de roupas)
+ocupacao;763110;Cortador de roupas
+ocupacao;763115;Enfestador de roupas
+ocupacao;763120;Riscador de roupas
+ocupacao;763125;Ajudante de confecção
+ocupacao;763205;Costureiro de roupas de couro e pele, a máquina na confecção em série
+ocupacao;763210;Costureiro na confecção em série
+ocupacao;763215;Costureiro, a máquina na confecção em série
+ocupacao;763305;Arrematadeira
+ocupacao;763310;Bordador, à máquina
+ocupacao;763315;Marcador de peças confeccionadas para bordar
+ocupacao;763320;Operador de máquina de costura para acabamento
+ocupacao;763325;Passadeira de peças confeccionadas
+ocupacao;764005;Trabalhador polivalente da confecção de calçados
+ocupacao;764105;Cortador de calçados, a máquina (exceto solas e palmilhas)
+ocupacao;764110;Cortador de solas e palmilhas, a máquina
+ocupacao;764115;Preparador de calçados
+ocupacao;764120;Preparador de solas e palmilhas
+ocupacao;764205;Costurador de calçados, a máquina
+ocupacao;764210;Montador de calçados
+ocupacao;764305;Acabador de calçados
+ocupacao;765005;Confeccionador de artefatos de couro (exceto sapatos)
+ocupacao;765010;Chapeleiro de senhoras
+ocupacao;765015;Boneleiro
+ocupacao;765105;Cortador de artefatos de couro (exceto roupas e calçados)
+ocupacao;765110;Cortador de tapeçaria
+ocupacao;765205;Colchoeiro (confecção de colchões)
+ocupacao;765215;Confeccionador de brinquedos de pano
+ocupacao;765225;Confeccionador de velas náuticas, barracas e toldos
+ocupacao;765230;Estofador de aviões
+ocupacao;765235;Estofador de móveis
+ocupacao;765240;Tapeceiro de autos
+ocupacao;765310;Costurador de artefatos de couro, à máquina (exceto roupas e calçados)
+ocupacao;765315;Montador de artefatos de couro (exceto roupas e calçados)
+ocupacao;765405;Trabalhador do acabamento de artefatos de tecidos e couros
+ocupacao;766105;Copiador de chapa
+ocupacao;766115;Gravador de matriz para flexografia (clicherista)
+ocupacao;766120;Editor de texto e imagem
+ocupacao;766125;Montador de fotolito (analógico e digital)
+ocupacao;766130;Gravador de matriz para rotogravura (eletromecânico e químico)
+ocupacao;766135;Gravador de matriz calcográfica
+ocupacao;766140;Gravador de matriz serigráfica
+ocupacao;766145;Operador de sistemas de prova (analógico e digital)
+ocupacao;766150;Operador de processo de tratamento de imagem
+ocupacao;766155;Programador visual gráfico
+ocupacao;766205;Impressor (serigrafia)
+ocupacao;766210;Impressor calcográfico
+ocupacao;766215;Impressor de ofsete (plano e rotativo)
+ocupacao;766220;Impressor de rotativa
+ocupacao;766225;Impressor de rotogravura
+ocupacao;766230;Impressor digital
+ocupacao;766235;Impressor flexográfico
+ocupacao;766240;Impressor letterset
+ocupacao;766245;Impressor tampográfico
+ocupacao;766250;Impressor tipográfico
+ocupacao;766305;Acabador de embalagens (flexíveis e cartotécnicas)
+ocupacao;766310;Impressor de corte e vinco
+ocupacao;766315;Operador de acabamento (indústria gráfica)
+ocupacao;766320;Operador de guilhotina (corte de papel)
+ocupacao;766325;Preparador de matrizes de corte e vinco
+ocupacao;766405;Laboratorista fotográfico
+ocupacao;766410;Revelador de filmes fotográficos, em preto e branco
+ocupacao;766415;Revelador de filmes fotográficos, em cores
+ocupacao;766420;Auxiliar de radiologia (revelação fotográfica)
+ocupacao;768105;Tecelão (tear manual)
+ocupacao;768110;Tecelão de tapetes, à mão
+ocupacao;768115;Tricoteiro, à mão
+ocupacao;768120;Redeiro
+ocupacao;768125;Chapeleiro (chapéus de palha)
+ocupacao;768130;Crocheteiro, a mão
+ocupacao;768205;Bordador, à mão
+ocupacao;768210;Cerzidor
+ocupacao;768305;Artífice do couro
+ocupacao;768310;Cortador de calçados, à mão (exceto solas)
+ocupacao;768315;Costurador de artefatos de couro, à mão (exceto roupas e calçados)
+ocupacao;768320;Sapateiro (calçados sob medida)
+ocupacao;768325;Seleiro
+ocupacao;768605;Tipógrafo
+ocupacao;768610;Linotipista
+ocupacao;768615;Monotipista
+ocupacao;768620;Paginador
+ocupacao;768625;Pintor de letreiros
+ocupacao;768630;Confeccionador de carimbos de borracha
+ocupacao;768705;Encadernador e gravador de capas e lombadas
+ocupacao;768710;Restaurador de livros
+ocupacao;770105;Encarregado de produção (indústria de madeira e mobiliário)
+ocupacao;770110;Encarregado de carpintaria
+ocupacao;771105;Marceneiro
+ocupacao;771110;Modelador de madeira
+ocupacao;771115;Maquetista na marcenaria
+ocupacao;771120;Tanoeiro
+ocupacao;772105;Classificador de madeira
+ocupacao;772110;Impregnador de madeira
+ocupacao;772115;Operador de secagem de madeira
+ocupacao;773105;Cortador de laminados de madeira
+ocupacao;773110;Operador de serras no desdobramento de madeira
+ocupacao;773115;Serrador de bordas no desdobramento de madeira
+ocupacao;773120;Serrador de madeira
+ocupacao;773125;Serrador de madeira (serra circular múltipla)
+ocupacao;773130;Serrador de madeira (serra de fita múltipla)
+ocupacao;773205;Operador de máquina intercaladora de placas (compensados)
+ocupacao;773210;Prensista de aglomerados
+ocupacao;773215;Prensista de compensados
+ocupacao;773220;Preparador de aglomerantes
+ocupacao;773305;Operador de desempenadeira na usinagem convencional de madeira
+ocupacao;773310;Operador de entalhadeira (usinagem de madeira)
+ocupacao;773315;Operador de fresadora (usinagem de madeira)
+ocupacao;773320;Operador de lixadeira (usinagem de madeira)
+ocupacao;773325;Operador de máquina de usinagem madeira, em geral
+ocupacao;773330;Operador de molduradora (usinagem de madeira)
+ocupacao;773335;Operador de plaina desengrossadeira
+ocupacao;773340;Operador de serras (usinagem de madeira)
+ocupacao;773345;Operador de torno automático (usinagem de madeira)
+ocupacao;773350;Operador de tupia (usinagem de madeira)
+ocupacao;773355;Torneiro na usinagem convencional de madeira
+ocupacao;773405;Operador de máquina bordatriz
+ocupacao;773410;Operador de máquina de cortina d´água (produção de móveis)
+ocupacao;773415;Operador de máquina de usinagem de madeira (produção em série)
+ocupacao;773420;Operador de prensa de alta frequência na produção de painéis de madeira
+ocupacao;773505;Operador de centro de usinagem de madeira (cnc)
+ocupacao;773510;Operador de máquinas de usinar madeira (cnc)
+ocupacao;774105;Montador de móveis e artefatos de madeira
+ocupacao;775105;Entalhador de madeira
+ocupacao;775110;Folheador de móveis de madeira
+ocupacao;775115;Lustrador de peças de madeira
+ocupacao;775120;Marcheteiro
+ocupacao;776405;Cesteiro
+ocupacao;776410;Confeccionador de escovas, pincéis e produtos similares (à mão)
+ocupacao;776415;Confeccionador de escovas, pincéis e produtos similares (à máquina)
+ocupacao;776420;Confeccionador de móveis de vime, junco e bambu
+ocupacao;776425;Esteireiro
+ocupacao;776430;Vassoureiro
+ocupacao;777105;Carpinteiro naval (construção de pequenas embarcações)
+ocupacao;777110;Carpinteiro naval (embarcações)
+ocupacao;777115;Carpinteiro naval (estaleiros)
+ocupacao;777205;Carpinteiro de carretas
+ocupacao;777210;Carpinteiro de carrocerias
+ocupacao;780105;Supervisor de embalagem e etiquetagem
+ocupacao;781105;Condutor de processos robotizados de pintura
+ocupacao;781110;Condutor de processos robotizados de soldagem
+ocupacao;781305;Operador de veículos subaquáticos controlados remotamente
+ocupacao;781310;Operador de aeronaves não tripuladas
+ocupacao;781705;Mergulhador profissional (raso e profundo)
+ocupacao;782105;Operador de draga
+ocupacao;782110;Operador de guindaste (fixo)
+ocupacao;782115;Operador de guindaste móvel
+ocupacao;782120;Operador de máquina rodoferroviária
+ocupacao;782125;Operador de monta-cargas (construção civil)
+ocupacao;782130;Operador de ponte rolante
+ocupacao;782135;Operador de pórtico rolante
+ocupacao;782140;Operador de talha elétrica
+ocupacao;782145;Sinaleiro (ponte rolante)
+ocupacao;782205;Guincheiro (construção civil)
+ocupacao;782210;Operador de docagem
+ocupacao;782220;Operador de empilhadeira
+ocupacao;782305;Motorista de carro de passeio
+ocupacao;782310;Motorista de furgão ou veículo similar
+ocupacao;782315;Motorista de táxi
+ocupacao;782320;Condutor de ambulância
+ocupacao;782325;Motorista de transporte por aplicativos
+ocupacao;782405;Motorista de ônibus rodoviário
+ocupacao;782410;Motorista de ônibus urbano
+ocupacao;782415;Motorista de trólebus
+ocupacao;782420;Condutor escolar (terrestre)
+ocupacao;782505;Caminhoneiro autônomo (rotas regionais e internacionais)
+ocupacao;782510;Motorista de caminhão (rotas regionais e internacionais)
+ocupacao;782515;Motorista operacional de guincho
+ocupacao;782605;Operador de trem de metrô
+ocupacao;782610;Maquinista de trem
+ocupacao;782615;Maquinista de trem metropolitano
+ocupacao;782620;Motorneiro
+ocupacao;782625;Auxiliar de maquinista de trem
+ocupacao;782630;Operador de teleférico (passageiros)
+ocupacao;782705;Marinheiro de convés (marítimo e fluviário)
+ocupacao;782710;Marinheiro de máquinas
+ocupacao;782715;Moço de convés
+ocupacao;782720;Moço de máquinas
+ocupacao;782725;Marinheiro de esporte e recreio
+ocupacao;782730;Marinheiro auxiliar de convés (marítimo e aquaviário)
+ocupacao;782735;Marinheiro auxiliar de máquinas (marítimo e aquaviário)
+ocupacao;782805;Condutor de veículos de tração animal (ruas e estradas)
+ocupacao;782810;Tropeiro
+ocupacao;782815;Boiadeiro
+ocupacao;783105;Agente de pátio
+ocupacao;783110;Manobrador
+ocupacao;783205;Carregador (aeronaves)
+ocupacao;783210;Carregador (armazém)
+ocupacao;783215;Carregador (veículos de transportes terrestres)
+ocupacao;783220;Estivador
+ocupacao;783225;Ajudante de motorista
+ocupacao;783230;Bloqueiro (trabalhador portuário)
+ocupacao;783235;Trabalhador portuário de capatazia
+ocupacao;783240;Amarrador e desamarrador de embarcações
+ocupacao;784105;Embalador, a mão
+ocupacao;784110;Embalador, a máquina
+ocupacao;784115;Operador de máquina de etiquetar
+ocupacao;784120;Operador de máquina de envasar líquidos
+ocupacao;784125;Operador de prensa de enfardamento
+ocupacao;784205;Alimentador de linha de produção
+ocupacao;791105;Artesão bordador
+ocupacao;791110;Artesão ceramista
+ocupacao;791115;Artesão com material reciclável
+ocupacao;791120;Artesão confeccionador de biojóias e ecojóias
+ocupacao;791125;Artesão do couro
+ocupacao;791130;Artesão escultor
+ocupacao;791135;Artesão moveleiro (exceto reciclado)
+ocupacao;791140;Artesão tecelão
+ocupacao;791145;Artesão trançador
+ocupacao;791150;Artesão crocheteiro
+ocupacao;791155;Artesão tricoteiro
+ocupacao;791160;Artesão rendeiro
+ocupacao;810105;Mestre (indústria petroquímica e carboquímica)
+ocupacao;810110;Mestre de produção química
+ocupacao;810205;Mestre (indústria de borracha e plástico)
+ocupacao;810305;Mestre de produção farmacêutica
+ocupacao;811005;Operador de processos químicos e petroquímicos
+ocupacao;811010;Operador de sala de controle de instalações químicas, petroquímicas e afins
+ocupacao;811105;Moleiro (tratamentos químicos e afins)
+ocupacao;811110;Operador de máquina misturadeira (tratamentos químicos e afins)
+ocupacao;811115;Operador de britadeira (tratamentos químicos e afins)
+ocupacao;811120;Operador de concentração
+ocupacao;811125;Trabalhador da fabricação de resinas e vernizes
+ocupacao;811130;Trabalhador de fabricação de tintas
+ocupacao;811205;Operador de calcinação (tratamento químico e afins)
+ocupacao;811215;Operador de tratamento químico de materiais radioativos
+ocupacao;811305;Operador de centrifugadora (tratamentos químicos e afins)
+ocupacao;811310;Operador de exploração de petróleo
+ocupacao;811315;Operador de filtro de secagem (mineração)
+ocupacao;811320;Operador de filtro de tambor rotativo (tratamentos químicos e afins)
+ocupacao;811325;Operador de filtro-esteira (mineração)
+ocupacao;811330;Operador de filtro-prensa (tratamentos químicos e afins)
+ocupacao;811335;Operador de filtros de parafina (tratamentos químicos e afins)
+ocupacao;811405;Destilador de madeira
+ocupacao;811410;Destilador de produtos químicos por batelada (exceto petróleo)
+ocupacao;811415;Operador de destilação de produtos químicos por processo contínuo (exceto petróleo)
+ocupacao;811420;Operador de aparelho de reação e conversão (produtos químicos, exceto petróleo)
+ocupacao;811425;Operador de equipamento de destilação de álcool
+ocupacao;811430;Operador de evaporador na destilação
+ocupacao;811505;Operador de painel de controle (refinação de petróleo)
+ocupacao;811510;Operador de transferência e estocagem - na refinação do petróleo
+ocupacao;811605;Operador de britador de coque
+ocupacao;811610;Operador de carro de apagamento e coque
+ocupacao;811615;Operador de destilação e subprodutos de coque
+ocupacao;811620;Operador de enfornamento e desenfornamento de coque
+ocupacao;811625;Operador de exaustor (coqueria)
+ocupacao;811630;Operador de painel de controle (coqueificação)
+ocupacao;811635;Operador de preservação e controle térmico
+ocupacao;811640;Operador de reator de coque de petróleo
+ocupacao;811645;Operador de refrigeração (coqueria)
+ocupacao;811650;Operador de sistema de reversão (coqueria)
+ocupacao;811705;Bamburista
+ocupacao;811710;Calandrista de borracha
+ocupacao;811715;Confeccionador de pneumáticos
+ocupacao;811725;Confeccionador de velas por imersão
+ocupacao;811735;Confeccionador de velas por moldagem
+ocupacao;811745;Laminador de plástico
+ocupacao;811750;Moldador de borracha por compressão
+ocupacao;811760;Moldador de plástico por compressão
+ocupacao;811770;Moldador de plástico por injeção
+ocupacao;811775;Trefilador de borracha
+ocupacao;811805;Operador de máquina de produtos farmacêuticos
+ocupacao;811810;Drageador (medicamentos)
+ocupacao;811815;Operador de máquina de fabricação de cosméticos
+ocupacao;811820;Operador de máquina de fabricação de produtos de higiene e limpeza (sabão, sabonete, detergente, absorvente, fraldas cotonetes e outros)
+ocupacao;812105;Pirotécnico
+ocupacao;812110;Trabalhador da fabricação de munição e explosivos
+ocupacao;813105;Cilindrista (petroquímica e afins)
+ocupacao;813110;Operador de calandra (química, petroquímica e afins)
+ocupacao;813115;Operador de extrusora (química, petroquímica e afins)
+ocupacao;813120;Operador de processo (química, petroquímica e afins)
+ocupacao;813125;Operador de produção (química, petroquímica e afins)
+ocupacao;813130;Técnico de operação (química, petroquímica e afins)
+ocupacao;818105;Assistente de laboratório industrial
+ocupacao;818110;Auxiliar de laboratório de análises físico-químicas
+ocupacao;820105;Mestre de siderurgia
+ocupacao;820110;Mestre de aciaria
+ocupacao;820115;Mestre de alto-forno
+ocupacao;820120;Mestre de forno elétrico
+ocupacao;820125;Mestre de laminação
+ocupacao;820205;Supervisor de fabricação de produtos cerâmicos, porcelanatos e afins
+ocupacao;820210;Supervisor de fabricação de produtos de vidro
+ocupacao;821105;Operador de centro de controle ( sinterização)
+ocupacao;821110;Operador de máquina de sinterizar
+ocupacao;821205;Forneiro e operador (alto-forno)
+ocupacao;821210;Forneiro e operador (conversor a oxigênio)
+ocupacao;821215;Forneiro e operador (forno elétrico)
+ocupacao;821220;Forneiro e operador (refino de metais não-ferrosos)
+ocupacao;821225;Forneiro e operador de forno de redução direta
+ocupacao;821230;Operador de aciaria (basculamento de convertedor)
+ocupacao;821235;Operador de aciaria (dessulfuração de gusa)
+ocupacao;821240;Operador de aciaria (recebimento de gusa)
+ocupacao;821245;Operador de área de corrida
+ocupacao;821250;Operador de desgaseificação
+ocupacao;821255;Soprador de convertedor
+ocupacao;821305;Operador de laminador
+ocupacao;821310;Operador de laminador de barras a frio
+ocupacao;821315;Operador de laminador de barras a quente
+ocupacao;821320;Operador de laminador de metais não-ferrosos
+ocupacao;821325;Operador de laminador de tubos
+ocupacao;821330;Operador de montagem de cilindros e mancais
+ocupacao;821335;Recuperador de guias e cilindros
+ocupacao;821405;Encarregado de acabamento de chapas e metais (têmpera)
+ocupacao;821410;Escarfador
+ocupacao;821415;Marcador de produtos (siderúrgico e metalúrgico)
+ocupacao;821420;Operador de bobinadeira de tiras a quente, no acabamento de chapas e metais
+ocupacao;821425;Operador de cabine de laminação (fio-máquina)
+ocupacao;821430;Operador de escória e sucata
+ocupacao;821435;Operador de jato abrasivo
+ocupacao;821440;Operador de tesoura mecânica e máquina de corte, no acabamento de chapas e metais
+ocupacao;821445;Preparador de sucata e aparas
+ocupacao;821450;Rebarbador de metal
+ocupacao;822105;Forneiro de cubilô
+ocupacao;822110;Forneiro de forno-poço
+ocupacao;822115;Forneiro de fundição (forno de redução)
+ocupacao;822120;Forneiro de reaquecimento e tratamento térmico na metalurgia
+ocupacao;822125;Forneiro de revérbero
+ocupacao;823105;Preparador de massa (fabricação de abrasivos)
+ocupacao;823110;Preparador de massa (fabricação de vidro)
+ocupacao;823115;Preparador de massa de argila
+ocupacao;823120;Preparador de barbotina
+ocupacao;823125;Preparador de esmaltes (cerâmica)
+ocupacao;823130;Preparador de aditivos
+ocupacao;823135;Operador de atomizador
+ocupacao;823210;Extrusor de fios ou fibras de vidro
+ocupacao;823215;Forneiro na fundição de vidro
+ocupacao;823220;Forneiro no recozimento de vidro
+ocupacao;823230;Moldador de abrasivos na fabricação de cerâmica, vidro e porcelana
+ocupacao;823235;Operador de banho metálico de vidro por flutuação
+ocupacao;823240;Operador de máquina de soprar vidro
+ocupacao;823245;Operador de máquina extrusora de varetas e tubos de vidro
+ocupacao;823250;Operador de prensa de moldar vidro
+ocupacao;823255;Temperador de vidro
+ocupacao;823265;Trabalhador na fabricação de produtos abrasivos
+ocupacao;823305;Classificador e empilhador de tijolos refratários
+ocupacao;823315;Forneiro (materiais de construção)
+ocupacao;823320;Trabalhador da elaboração de pré-fabricados (fibrocimento sem amianto)
+ocupacao;823325;Trabalhador da elaboração de pré-fabricados (concreto armado)
+ocupacao;823330;Trabalhador da fabricação de pedras artificiais
+ocupacao;828105;Oleiro (fabricação de telhas)
+ocupacao;828110;Oleiro (fabricação de tijolos)
+ocupacao;830105;Mestre (indústria de celulose, papel e papelão)
+ocupacao;831105;Cilindreiro na preparação de pasta para fabricação de papel
+ocupacao;831110;Operador de branqueador de pasta para fabricação de papel
+ocupacao;831115;Operador de digestor de pasta para fabricação de papel
+ocupacao;831120;Operador de lavagem e depuração de pasta para fabricação de papel
+ocupacao;831125;Operador de máquina de secar celulose
+ocupacao;832105;Calandrista de papel
+ocupacao;832110;Operador de cortadeira de papel
+ocupacao;832115;Operador de máquina de fabricar papel (fase úmida)
+ocupacao;832120;Operador de máquina de fabricar papel (fase seca)
+ocupacao;832125;Operador de máquina de fabricar papel e papelão
+ocupacao;832135;Operador de rebobinadeira na fabricação de papel e papelão
+ocupacao;833105;Cartonageiro, a máquina
+ocupacao;833110;Confeccionador de bolsas, sacos e sacolas e papel, a máquina
+ocupacao;833115;Confeccionador de sacos de celofane, a máquina
+ocupacao;833120;Operador de máquina de cortar e dobrar papelão
+ocupacao;833125;Operador de prensa de embutir papelão
+ocupacao;833205;Cartonageiro, a mão (caixas de papelão)
+ocupacao;840105;Supervisor de produção da indústria alimentícia
+ocupacao;840110;Supervisor da indústria de bebidas
+ocupacao;840115;Supervisor da indústria de fumo
+ocupacao;840120;Chefe de confeitaria
+ocupacao;841105;Moleiro de cereais (exceto arroz)
+ocupacao;841110;Moleiro de especiarias
+ocupacao;841115;Operador de processo de moagem
+ocupacao;841205;Moedor de sal
+ocupacao;841210;Refinador de sal
+ocupacao;841305;Operador de cristalização na refinação de açucar
+ocupacao;841310;Operador de equipamentos de refinação de açúcar (processo contínuo)
+ocupacao;841315;Operador de moenda na fabricação de açúcar
+ocupacao;841320;Operador de tratamento de calda na refinação de açúcar
+ocupacao;841408;Cozinhador (conservação de alimentos)
+ocupacao;841416;Cozinhador de carnes
+ocupacao;841420;Cozinhador de frutas e legumes
+ocupacao;841428;Cozinhador de pescado
+ocupacao;841432;Desidratador de alimentos
+ocupacao;841440;Esterilizador de alimentos
+ocupacao;841444;Hidrogenador de óleos e gorduras
+ocupacao;841448;Lagareiro
+ocupacao;841456;Operador de câmaras frias
+ocupacao;841460;Operador de preparação de grãos vegetais (óleos e gorduras)
+ocupacao;841464;Prensador de frutas (exceto oleaginosas)
+ocupacao;841468;Preparador de rações
+ocupacao;841472;Refinador de óleo e gordura
+ocupacao;841476;Trabalhador de fabricação de margarina
+ocupacao;841484;Trabalhador de preparação de pescados (limpeza)
+ocupacao;841505;Trabalhador de tratamento do leite e fabricação de laticínios e afins
+ocupacao;841605;Misturador de café
+ocupacao;841610;Torrador de café
+ocupacao;841615;Moedor de café
+ocupacao;841620;Operador de extração de café solúvel
+ocupacao;841625;Torrador de cacau
+ocupacao;841630;Misturador de chá ou mate
+ocupacao;841705;Alambiqueiro
+ocupacao;841710;Filtrador de cerveja
+ocupacao;841715;Fermentador
+ocupacao;841720;Trabalhador de fabricação de vinhos
+ocupacao;841725;Malteiro (germinação)
+ocupacao;841730;Cozinhador de malte
+ocupacao;841735;Dessecador de malte
+ocupacao;841740;Vinagreiro
+ocupacao;841745;Xaropeiro
+ocupacao;841805;Operador de forno (fabricação de pães, biscoitos e similares)
+ocupacao;841810;Operador de máquinas de fabricação de doces, salgados e massas alimentícias
+ocupacao;841815;Operador de máquinas de fabricação de chocolates e achocolatados
+ocupacao;842105;Preparador de melado e essência de fumo
+ocupacao;842110;Processador de fumo
+ocupacao;842115;Classificador de fumo
+ocupacao;842120;Auxiliar de processamento de fumo
+ocupacao;842125;Operador de máquina (fabricação de cigarros)
+ocupacao;842135;Operador de máquina de preparação de matéria prima para produção de cigarros
+ocupacao;842205;Preparador de fumo na fabricação de charutos
+ocupacao;842210;Operador de máquina de fabricar charutos e cigarrilhas
+ocupacao;842215;Classificador de charutos
+ocupacao;842220;Cortador de charutos
+ocupacao;842225;Celofanista na fabricação de charutos
+ocupacao;842230;Charuteiro a mão
+ocupacao;842235;Degustador de charutos
+ocupacao;848105;Defumador de carnes e pescados
+ocupacao;848110;Salgador de alimentos
+ocupacao;848115;Salsicheiro (fabricação de lingüiça, salsicha e produtos similares)
+ocupacao;848205;Pasteurizador
+ocupacao;848210;Queijeiro na fabricação de laticínio
+ocupacao;848215;Manteigueiro na fabricação de laticínio
+ocupacao;848305;Padeiro
+ocupacao;848310;Confeiteiro
+ocupacao;848315;Masseiro (massas alimentícias)
+ocupacao;848325;Trabalhador de fabricação de sorvete
+ocupacao;848405;Degustador de café
+ocupacao;848410;Degustador de chá
+ocupacao;848415;Degustador de derivados de cacau
+ocupacao;848420;Degustador de vinhos ou licores
+ocupacao;848425;Classificador de grãos
+ocupacao;848505;Abatedor
+ocupacao;848510;Açougueiro
+ocupacao;848515;Desossador
+ocupacao;848520;Magarefe
+ocupacao;848525;Retalhador de carne
+ocupacao;848605;Trabalhador do beneficiamento de fumo
+ocupacao;860105;Supervisor de manutenção eletromecânica (utilidades)
+ocupacao;860110;Supervisor de operação de fluidos (distribuição, captação, tratamento de água, gases, vapor)
+ocupacao;860115;Supervisor de operação elétrica (geração, transmissão e distribuição de energia elétrica)
+ocupacao;861105;Operador de central hidrelétrica
+ocupacao;861110;Operador de quadro de distribuição de energia elétrica
+ocupacao;861115;Operador de central termoelétrica
+ocupacao;861120;Operador de reator nuclear
+ocupacao;861205;Operador de subestação
+ocupacao;862105;Foguista (locomotivas a vapor)
+ocupacao;862110;Maquinista de embarcações
+ocupacao;862115;Operador de bateria de gás de hulha
+ocupacao;862120;Operador de caldeira
+ocupacao;862130;Operador de compressor de ar
+ocupacao;862140;Operador de estação de bombeamento
+ocupacao;862150;Operador de máquinas fixas, em geral
+ocupacao;862155;Operador de utilidade (produção e distribuição de vapor, gás, óleo, combustível, energia, oxigênio)
+ocupacao;862160;Operador de abastecimento de combustível de aeronave
+ocupacao;862205;Operador de estação de captação, tratamento e distribuição de água
+ocupacao;862305;Operador de estação de tratamento de água e efluentes
+ocupacao;862310;Operador de forno de incineração no tratamento de água, efluentes e resíduos industriais
+ocupacao;862405;Operador de instalação de extração, processamento, envasamento e distribuição de gases
+ocupacao;862505;Operador de instalação de refrigeração
+ocupacao;862510;Operador de refrigeração com amônia
+ocupacao;862515;Operador de instalação de ar-condicionado
+ocupacao;910105;Encarregado de manutenção mecânica de sistemas operacionais
+ocupacao;910110;Supervisor de manutenção de aparelhos térmicos, de climatização e de refrigeração
+ocupacao;910115;Supervisor de manutenção de bombas, motores, compressores e equipamentos de transmissão
+ocupacao;910120;Supervisor de manutenção de máquinas gráficas
+ocupacao;910125;Supervisor de manutenção de máquinas industriais têxteis
+ocupacao;910130;Supervisor de manutenção de máquinas operatrizes e de usinagem
+ocupacao;910205;Supervisor da manutenção e reparação de veículos leves
+ocupacao;910210;Supervisor da manutenção e reparação de veículos pesados
+ocupacao;910905;Supervisor de reparos linhas férreas
+ocupacao;910910;Supervisor de manutenção de vias férreas
+ocupacao;911105;Mecânico de manutenção de bomba injetora (exceto de veículos automotores)
+ocupacao;911110;Mecânico de manutenção de bombas
+ocupacao;911115;Mecânico de manutenção de compressores de ar
+ocupacao;911120;Mecânico de manutenção de motores diesel (exceto de veículos automotores)
+ocupacao;911125;Mecânico de manutenção de redutores
+ocupacao;911130;Mecânico de manutenção de turbinas (exceto de aeronaves)
+ocupacao;911135;Mecânico de manutenção de turbocompressores
+ocupacao;911205;Mecânico de manutenção e instalação de aparelhos de climatização e refrigeração
+ocupacao;911305;Mecânico de manutenção de máquinas, em geral
+ocupacao;911310;Mecânico de manutenção de máquinas gráficas
+ocupacao;911315;Mecânico de manutenção de máquinas operatrizes (lavra de madeira)
+ocupacao;911320;Mecânico de manutenção de máquinas têxteis
+ocupacao;911325;Mecânico de manutenção de máquinas-ferramentas (usinagem de metais)
+ocupacao;913105;Mecânico de manutenção de aparelhos de levantamento
+ocupacao;913110;Mecânico de manutenção de equipamento de mineração
+ocupacao;913115;Mecânico de manutenção de máquinas agrícolas
+ocupacao;913120;Mecânico de manutenção de máquinas de construção e terraplenagem
+ocupacao;913125;Vulcanizador de correias transportadoras
+ocupacao;914105;Mecânico de manutenção de aeronaves, em geral
+ocupacao;914110;Mecânico de manutenção de sistema hidráulico de aeronaves (serviços de pista e hangar)
+ocupacao;914205;Mecânico de manutenção de motores e equipamentos navais
+ocupacao;914305;Mecânico de manutenção de veículos ferroviários
+ocupacao;914405;Mecânico de manutenção de automóveis e veículos similares
+ocupacao;914410;Mecânico de manutenção de empilhadeiras e outros veículos de cargas leves
+ocupacao;914415;Mecânico de manutenção de motocicletas
+ocupacao;914420;Mecânico de manutenção de tratores
+ocupacao;914425;Mecânico de veículos automotores a diesel (exceto tratores)
+ocupacao;915105;Técnico em manutenção de instrumentos de medição e precisão
+ocupacao;915110;Técnico em manutenção de hidrômetros
+ocupacao;915115;Técnico em manutenção de balanças
+ocupacao;915205;Restaurador de instrumentos musicais (exceto cordas arcadas)
+ocupacao;915210;Reparador de instrumentos musicais
+ocupacao;915215;Luthier (restauração de cordas arcadas)
+ocupacao;915305;Técnico em manutenção de equipamentos e instrumentos odonto-médico-hospitalares
+ocupacao;915405;Reparador de equipamentos fotográficos
+ocupacao;919105;Lubrificador industrial
+ocupacao;919110;Lubrificador de veículos automotores (exceto embarcações)
+ocupacao;919115;Lubrificador de embarcações
+ocupacao;919205;Mecânico de manutenção de máquinas cortadoras de grama, roçadeiras, motosserras e similares
+ocupacao;919305;Mecânico de manutenção de aparelhos esportivos e de ginástica
+ocupacao;919310;Mecânico de manutenção de bicicletas e veículos similares
+ocupacao;919315;Montador de bicicletas
+ocupacao;950105;Supervisor de manutenção elétrica de alta tensão industrial
+ocupacao;950110;Supervisor de manutenção eletromecânica industrial, comercial e predial
+ocupacao;950205;Encarregado de manutenção eletroeletrônica de veículos
+ocupacao;950305;Supervisor de manutenção eletromecânica
+ocupacao;951105;Eletricista de manutenção eletroeletrônica
+ocupacao;951305;Instalador de sistemas eletroeletrônicos de segurança
+ocupacao;951310;Mantenedor de sistemas eletroeletrônicos de segurança
+ocupacao;951315;Monitor de sistemas eletrônicos de segurança interno
+ocupacao;951320;Monitor de sistemas eletrônicos de segurança externo
+ocupacao;953105;Eletricista de instalações (aeronaves)
+ocupacao;953110;Eletricista de instalações (embarcações)
+ocupacao;953115;Eletricista de instalações (veículos automotores e máquinas operatrizes, exceto aeronaves e embarcações)
+ocupacao;954105;Eletromecânico de manutenção de elevadores
+ocupacao;954110;Eletromecânico de manutenção de escadas rolantes
+ocupacao;954115;Eletromecânico de manutenção de portas automáticas
+ocupacao;954120;Mecânico de manutenção de instalações mecânicas de edifícios
+ocupacao;954125;Operador eletromecânico
+ocupacao;954205;Reparador de aparelhos eletrodomésticos (exceto imagem e som)
+ocupacao;954210;Reparador de rádio, tv e som
+ocupacao;954305;Reparador de equipamentos de escritório
+ocupacao;991105;Conservador de via permanente (trilhos)
+ocupacao;991110;Inspetor de via permanente (trilhos)
+ocupacao;991115;Operador de máquinas especiais em conservação de via permanente (trilhos)
+ocupacao;991120;Soldador aluminotérmico em conservação de trilhos
+ocupacao;991205;Mantenedor de equipamentos de parques de diversões e similares
+ocupacao;991305;Funileiro de veículos (reparação)
+ocupacao;991310;Montador de veículos (reparação)
+ocupacao;991315;Pintor de veículos (reparação)
+ocupacao;992105;Alinhador veicular
+ocupacao;992110;Balanceador
+ocupacao;992115;Borracheiro
+ocupacao;992120;Lavador de peças
+ocupacao;992205;Encarregado geral de operações de conservação de vias permanentes (exceto trilhos)
+ocupacao;992210;Encarregado de equipe de conservação de vias permanentes (exceto trilhos)
+ocupacao;992215;Operador de ceifadeira na conservação de vias permanentes
+ocupacao;992220;Pedreiro de conservação de vias permanentes (exceto trilhos)
+ocupacao;992225;Auxiliar geral de conservação de vias permanentes (exceto trilhos)

@@ -1,0 +1,130 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabulador SUS</title>
+<link rel="icon" href="/static/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topo">
+  <button class="icone" id="bt-painel" title="Mostrar ou ocultar as variáveis" aria-label="Mostrar ou ocultar as variáveis" aria-pressed="true">☰</button>
+  <span class="nome-ferramenta">Tabulador SUS</span>
+  <label class="campo-fato" title="Tabela de dados: define o que é contado (cada registro)">
+    <select id="sel-fato" aria-label="Tabela de dados"></select>
+    <span id="atualizacao" class="atualizacao"></span>
+  </label>
+  <div class="grupo-botoes">
+    <button id="bt-nova" title="Nova análise">Nova</button>
+    <button id="bt-abrir" title="Abrir análise salva ou do histórico">Abrir</button>
+    <button id="bt-salvar" title="Salvar análise (Ctrl+S)">Salvar</button>
+    <button id="bt-desfazer" class="icone" title="Desfazer (Ctrl+Z)" aria-label="Desfazer">↶</button>
+    <button id="bt-refazer" class="icone" title="Refazer (Ctrl+Y)" aria-label="Refazer">↷</button>
+  </div>
+  <div class="espaco"></div>
+  <span id="nome-analise" class="nome-analise"></span>
+  <button id="bt-assistente" title="Perguntar em linguagem natural (assistente)" aria-pressed="false">✦ Perguntar</button>
+  <button id="pg-status" class="pg" title="Atualização de cada tabela de dados" aria-haspopup="dialog">Dados…</button>
+  <div class="menu-wrap">
+    <button id="bt-menu" class="icone" aria-label="Menu" title="Mais opções">⋯</button>
+    <div id="menu" class="menu" hidden>
+      <button data-acao="notas">Ficha técnica do conjunto</button>
+      <button data-acao="avisos">Avisos de atualização</button>
+      <button data-acao="atalhos">Atalhos de teclado</button>
+      <div class="menu-titulo">Tema</div>
+      <button data-acao="tema-sistema" data-tema="sistema" role="menuitemradio">Igual ao sistema</button>
+      <button data-acao="tema-claro" data-tema="claro" role="menuitemradio">Claro</button>
+      <button data-acao="tema-escuro" data-tema="escuro" role="menuitemradio">Escuro</button>
+      <div class="menu-titulo">Configurações</div>
+      <button data-acao="dados">Gerenciar dados…</button>
+      <button data-acao="maquina">Uso da máquina…</button>
+      <button data-acao="ia">Assistente de IA…</button>
+      <div class="menu-titulo">Manutenção</div>
+      <button data-acao="metadados">Atualizar metadados</button>
+      <button data-acao="diagnostico">Diagnóstico do banco</button>
+      <div class="versao" id="versao" title="Impressão digital do código: igual nas duas máquinas quando o código é o mesmo"></div>
+    </div>
+  </div>
+</header>
+
+<div class="corpo">
+  <aside class="painel" id="painel">
+    <div class="busca">
+      <input id="busca" type="search" placeholder="Buscar variável…" autocomplete="off">
+    </div>
+    <div class="arvore" id="arvore" aria-label="Variáveis disponíveis"></div>
+    <div class="dica-painel">Arraste para Linhas, Colunas, Valores ou Filtros. Duplo clique adiciona às linhas.</div>
+  </aside>
+
+  <main class="principal">
+    <section class="assistente" id="assistente" aria-label="Pergunte em linguagem natural" hidden>
+      <form id="form-pergunta" class="pergunta">
+        <input id="pergunta" type="text" autocomplete="off"
+               placeholder="Ex.: quais as 10 principais causas de internação de idosos em SE em 2024?">
+        <button type="submit" class="primario" id="bt-perguntar">Perguntar</button>
+        <button type="button" id="bt-manual" title="Usar qualquer chat de IA (copiar e colar)">Modo manual</button>
+      </form>
+      <div class="resposta-ia" id="resposta-ia" hidden></div>
+    </section>
+    <section class="recorte" id="recorte" aria-label="Recorte (filtros globais)"></section>
+
+    <section class="zonas">
+      <div class="zona" data-zona="filtros">
+        <div class="zona-titulo">Filtros
+          <span class="combinar" id="combinar" role="radiogroup" aria-label="Como combinar os filtros">
+            <button data-op="e" class="ativo" title="Os registros precisam atender a todos os filtros (E)">todos</button><button data-op="ou" title="Basta atender a um dos filtros (OU)">qualquer</button>
+          </span>
+        </div>
+        <div class="zona-lista" data-zona="filtros"></div>
+      </div>
+      <div class="zona" data-zona="linhas">
+        <div class="zona-titulo">Linhas <span class="sub">dimensões</span></div>
+        <div class="zona-lista" data-zona="linhas"></div>
+      </div>
+      <div class="zona" data-zona="colunas">
+        <div class="zona-titulo">Colunas <span class="sub">cruzamento</span></div>
+        <div class="zona-lista" data-zona="colunas"></div>
+      </div>
+      <div class="zona" data-zona="valores">
+        <div class="zona-titulo">Valores <span class="sub">métricas</span></div>
+        <div class="zona-lista" data-zona="valores"></div>
+      </div>
+    </section>
+
+    <section class="resultado">
+      <div class="impressao" id="impressao"></div>
+      <div class="barra-resultado">
+        <div class="status" id="status" aria-live="polite"></div>
+        <div class="espaco"></div>
+        <select id="sel-visual" title="Visualização do resultado" aria-label="Visualização"></select>
+        <select id="sel-metrica-grafico" title="Métrica mostrada no gráfico" aria-label="Métrica do gráfico" hidden></select>
+        <label class="auto" title="Executa sozinho consultas rápidas a cada mudança"><input type="checkbox" id="auto" checked> automático</label>
+        <button id="bt-sql" title="Ver o SQL gerado">SQL</button>
+        <div class="menu-wrap">
+          <button id="bt-exportar" title="Exportar o resultado">Exportar ▾</button>
+          <div id="menu-exportar" class="menu" hidden>
+            <button data-formato="xlsx">Excel (.xlsx)</button>
+            <button data-formato="csv">CSV (; e vírgula decimal)</button>
+            <button data-formato="pdf">PDF (imprimir / salvar como PDF)</button>
+          </div>
+        </div>
+        <button id="bt-executar" class="primario">Executar</button>
+        <button id="bt-cancelar" class="perigo" hidden>Cancelar</button>
+      </div>
+      <div class="avisos" id="avisos"></div>
+      <div class="area-tabela" id="area"></div>
+      <div class="paginacao" id="paginacao"></div>
+    </section>
+  </main>
+</div>
+
+<div id="pop" class="pop" hidden></div>
+<dialog id="dlg"><form method="dialog" id="dlg-form"></form></dialog>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="/static/vendor/Sortable.min.js"></script>
+<script src="/static/app.js" type="module"></script>
+</body>
+</html>

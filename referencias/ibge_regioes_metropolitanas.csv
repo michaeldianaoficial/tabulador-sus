@@ -1,0 +1,1426 @@
+municipio;codigo;nome
+1100205;101;Região Metropolitana de Porto Velho
+1100809;101;Região Metropolitana de Porto Velho
+1300300;201;Região Metropolitana de Manaus
+1301100;201;Região Metropolitana de Manaus
+1301159;201;Região Metropolitana de Manaus
+1301852;201;Região Metropolitana de Manaus
+1301902;201;Região Metropolitana de Manaus
+1302009;201;Região Metropolitana de Manaus
+1302504;201;Região Metropolitana de Manaus
+1302553;201;Região Metropolitana de Manaus
+1302603;201;Região Metropolitana de Manaus
+1303205;201;Região Metropolitana de Manaus
+1303536;201;Região Metropolitana de Manaus
+1303569;201;Região Metropolitana de Manaus
+1304005;201;Região Metropolitana de Manaus
+1400050;301;Região Metropolitana da Capital
+1400100;301;Região Metropolitana da Capital
+1400159;301;Região Metropolitana da Capital
+1400175;301;Região Metropolitana da Capital
+1400209;401;Região Metropolitana de Central
+1400233;501;Região Metropolitana do Sul do Estado
+1400282;401;Região Metropolitana de Central
+1400308;301;Região Metropolitana da Capital
+1400472;501;Região Metropolitana do Sul do Estado
+1400506;501;Região Metropolitana do Sul do Estado
+1400605;501;Região Metropolitana do Sul do Estado
+1500800;601;Região Metropolitana de Belém
+1501303;601;Região Metropolitana de Belém
+1501402;601;Região Metropolitana de Belém
+1501451;701;Região Metropolitana de Santarém
+1501501;601;Região Metropolitana de Belém
+1502400;601;Região Metropolitana de Belém
+1504422;601;Região Metropolitana de Belém
+1504752;701;Região Metropolitana de Santarém
+1506351;601;Região Metropolitana de Belém
+1506500;601;Região Metropolitana de Belém
+1506807;701;Região Metropolitana de Santarém
+1600055;9301;Região Metropolitana do Vale do Amapari
+1600105;9101;Região Metropolitana da Região dos Lagos
+1600154;9301;Região Metropolitana do Vale do Amapari
+1600204;9201;Região Metropolitana do Norte do Estado
+1600212;9501;Região Metropolitana do Leste do Estado
+1600238;9401;Região Metropolitana do Vale do Araguari
+1600253;9501;Região Metropolitana do Leste do Estado
+1600279;9001;Região Metropolitana do Vale do Jari
+1600303;801;Região Metropolitana de Macapá
+1600402;801;Região Metropolitana de Macapá
+1600501;9201;Região Metropolitana do Norte do Estado
+1600535;9401;Região Metropolitana do Vale do Araguari
+1600550;9101;Região Metropolitana da Região dos Lagos
+1600600;801;Região Metropolitana de Macapá
+1600709;9101;Região Metropolitana da Região dos Lagos
+1600808;9001;Região Metropolitana do Vale do Jari
+1700350;1001;Região Metropolitana de Gurupi
+1700707;1001;Região Metropolitana de Gurupi
+1701101;901;Região Metropolitana de Palmas
+1702000;1001;Região Metropolitana de Gurupi
+1703107;901;Região Metropolitana de Palmas
+1703701;901;Região Metropolitana de Palmas
+1703867;1001;Região Metropolitana de Gurupi
+1704600;901;Região Metropolitana de Palmas
+1706100;901;Região Metropolitana de Palmas
+1706258;1001;Região Metropolitana de Gurupi
+1707108;901;Região Metropolitana de Palmas
+1707306;1001;Região Metropolitana de Gurupi
+1707553;901;Região Metropolitana de Palmas
+1707652;1001;Região Metropolitana de Gurupi
+1708205;1001;Região Metropolitana de Gurupi
+1709500;1001;Região Metropolitana de Gurupi
+1709807;901;Região Metropolitana de Palmas
+1711506;1001;Região Metropolitana de Gurupi
+1711902;901;Região Metropolitana de Palmas
+1711951;901;Região Metropolitana de Palmas
+1712009;901;Região Metropolitana de Palmas
+1712405;901;Região Metropolitana de Palmas
+1712702;901;Região Metropolitana de Palmas
+1713205;901;Região Metropolitana de Palmas
+1713304;901;Região Metropolitana de Palmas
+1713601;901;Região Metropolitana de Palmas
+1713700;901;Região Metropolitana de Palmas
+1715002;901;Região Metropolitana de Palmas
+1715101;901;Região Metropolitana de Palmas
+1715507;901;Região Metropolitana de Palmas
+1715754;1001;Região Metropolitana de Gurupi
+1716109;901;Região Metropolitana de Palmas
+1716604;1001;Região Metropolitana de Gurupi
+1717909;901;Região Metropolitana de Palmas
+1718204;901;Região Metropolitana de Palmas
+1718451;901;Região Metropolitana de Palmas
+1718709;901;Região Metropolitana de Palmas
+1718758;901;Região Metropolitana de Palmas
+1718840;1001;Região Metropolitana de Gurupi
+1719004;901;Região Metropolitana de Palmas
+1720150;901;Região Metropolitana de Palmas
+1720259;1001;Região Metropolitana de Gurupi
+1720499;1001;Região Metropolitana de Gurupi
+1720655;901;Região Metropolitana de Palmas
+1720853;1001;Região Metropolitana de Gurupi
+1720978;1001;Região Metropolitana de Gurupi
+1721000;901;Região Metropolitana de Palmas
+1721109;901;Região Metropolitana de Palmas
+2100055;1201;Região Metropolitana do Sudoeste Maranhense
+2100204;1101;Região Metropolitana da Grande São Luís
+2100303;8301;Região Metropolitana da Zona Leste do Estado do Maranhão
+2100600;1201;Região Metropolitana do Sudoeste Maranhense
+2101103;1101;Região Metropolitana da Grande São Luís
+2101251;1101;Região Metropolitana da Grande São Luís
+2101939;8801;Região Metropolitana da Grande Pedreiras
+2102358;1201;Região Metropolitana do Sudoeste Maranhense
+2102374;1101;Região Metropolitana da Grande São Luís
+2102556;1201;Região Metropolitana do Sudoeste Maranhense
+2102804;1201;Região Metropolitana do Sudoeste Maranhense
+2103000;8301;Região Metropolitana da Zona Leste do Estado do Maranhão
+2103257;1201;Região Metropolitana do Sudoeste Maranhense
+2103307;8301;Região Metropolitana da Zona Leste do Estado do Maranhão
+2103752;1201;Região Metropolitana do Sudoeste Maranhense
+2104057;1201;Região Metropolitana do Sudoeste Maranhense
+2104552;1201;Região Metropolitana do Sudoeste Maranhense
+2105104;1101;Região Metropolitana da Grande São Luís
+2105203;8801;Região Metropolitana da Grande Pedreiras
+2105302;1201;Região Metropolitana do Sudoeste Maranhense
+2105427;1201;Região Metropolitana do Sudoeste Maranhense
+2105500;1201;Região Metropolitana do Sudoeste Maranhense
+2105609;8801;Região Metropolitana da Grande Pedreiras
+2105948;8801;Região Metropolitana da Grande Pedreiras
+2105989;1201;Região Metropolitana do Sudoeste Maranhense
+2106003;8801;Região Metropolitana da Grande Pedreiras
+2106607;8301;Região Metropolitana da Zona Leste do Estado do Maranhão
+2107001;1201;Região Metropolitana do Sudoeste Maranhense
+2107100;1101;Região Metropolitana da Grande São Luís
+2107506;1101;Região Metropolitana da Grande São Luís
+2107803;8301;Região Metropolitana da Zona Leste do Estado do Maranhão
+2108207;8801;Região Metropolitana da Grande Pedreiras
+2108900;8801;Região Metropolitana da Grande Pedreiras
+2109007;1201;Região Metropolitana do Sudoeste Maranhense
+2109205;1101;Região Metropolitana da Grande São Luís
+2109452;1101;Região Metropolitana da Grande São Luís
+2109551;1201;Região Metropolitana do Sudoeste Maranhense
+2109601;1101;Região Metropolitana da Grande São Luís
+2110203;1101;Região Metropolitana da Grande São Luís
+2110856;1201;Região Metropolitana do Sudoeste Maranhense
+2111052;1201;Região Metropolitana do Sudoeste Maranhense
+2111078;8301;Região Metropolitana da Zona Leste do Estado do Maranhão
+2111201;1101;Região Metropolitana da Grande São Luís
+2111300;1101;Região Metropolitana da Grande São Luís
+2111532;1201;Região Metropolitana do Sudoeste Maranhense
+2111763;1201;Região Metropolitana do Sudoeste Maranhense
+2111805;1201;Região Metropolitana do Sudoeste Maranhense
+2112209;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2112233;8801;Região Metropolitana da Grande Pedreiras
+2112852;1201;Região Metropolitana do Sudoeste Maranhense
+2200400;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2201606;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2202083;8701;Região Metropolitana de Parnaíba
+2202737;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2203255;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2203305;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2204659;8701;Região Metropolitana de Parnaíba
+2205508;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2205557;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2205581;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2205706;8701;Região Metropolitana de Parnaíba
+2206308;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2206407;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2206720;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2207702;8701;Região Metropolitana de Parnaíba
+2211001;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2211100;1301;Região Integrada de Desenvolvimento da Grande Teresina
+2300507;1601;Região Metropolitana de Sobral
+2301000;1401;Região Metropolitana de Fortaleza
+2301901;1501;Região Metropolitana do Cariri
+2303105;1601;Região Metropolitana de Sobral
+2303204;1501;Região Metropolitana do Cariri
+2303501;1401;Região Metropolitana de Fortaleza
+2303709;1401;Região Metropolitana de Fortaleza
+2303956;1401;Região Metropolitana de Fortaleza
+2304004;1601;Região Metropolitana de Sobral
+2304202;1501;Região Metropolitana do Cariri
+2304285;1401;Região Metropolitana de Fortaleza
+2304301;1501;Região Metropolitana do Cariri
+2304350;1601;Região Metropolitana de Sobral
+2304400;1401;Região Metropolitana de Fortaleza
+2304509;1601;Região Metropolitana de Sobral
+2304657;1601;Região Metropolitana de Sobral
+2304905;1601;Região Metropolitana de Sobral
+2304954;1401;Região Metropolitana de Fortaleza
+2305233;1401;Região Metropolitana de Fortaleza
+2306256;1401;Região Metropolitana de Fortaleza
+2307106;1501;Região Metropolitana do Cariri
+2307304;1501;Região Metropolitana do Cariri
+2307650;1401;Região Metropolitana de Fortaleza
+2307700;1401;Região Metropolitana de Fortaleza
+2308005;1601;Região Metropolitana de Sobral
+2308203;1601;Região Metropolitana de Sobral
+2308401;1501;Região Metropolitana do Cariri
+2308807;1601;Região Metropolitana de Sobral
+2309003;1601;Região Metropolitana de Sobral
+2309201;1501;Região Metropolitana do Cariri
+2309607;1401;Região Metropolitana de Fortaleza
+2309706;1401;Região Metropolitana de Fortaleza
+2309904;1601;Região Metropolitana de Sobral
+2310209;1401;Região Metropolitana de Fortaleza
+2310258;1401;Região Metropolitana de Fortaleza
+2310852;1401;Região Metropolitana de Fortaleza
+2310951;1601;Região Metropolitana de Sobral
+2311702;1601;Região Metropolitana de Sobral
+2312007;1601;Região Metropolitana de Sobral
+2312106;1501;Região Metropolitana do Cariri
+2312403;1401;Região Metropolitana de Fortaleza
+2312601;1401;Região Metropolitana de Fortaleza
+2312809;1601;Região Metropolitana de Sobral
+2312908;1601;Região Metropolitana de Sobral
+2313500;1401;Região Metropolitana de Fortaleza
+2313955;1601;Região Metropolitana de Sobral
+2401206;1701;Região Metropolitana de Natal
+2401701;1701;Região Metropolitana de Natal
+2402600;1701;Região Metropolitana de Natal
+2403251;1701;Região Metropolitana de Natal
+2403608;1701;Região Metropolitana de Natal
+2404200;1701;Região Metropolitana de Natal
+2404606;1701;Região Metropolitana de Natal
+2407104;1701;Região Metropolitana de Natal
+2407500;1701;Região Metropolitana de Natal
+2407807;1701;Região Metropolitana de Natal
+2408102;1701;Região Metropolitana de Natal
+2408201;1701;Região Metropolitana de Natal
+2412005;1701;Região Metropolitana de Natal
+2412203;1701;Região Metropolitana de Natal
+2414803;1701;Região Metropolitana de Natal
+2500205;2401;Região Metropolitana do Vale do Piancó
+2500403;2201;Região Metropolitana de Esperança
+2500502;2001;Região Metropolitana de Guarabira
+2500536;1901;Região Metropolitana de Campina Grande
+2500577;2201;Região Metropolitana de Esperança
+2500601;1801;Região Metropolitana de João Pessoa
+2500700;2301;Região Metropolitana de Cajazeiras
+2500775;2701;Região Metropolitana de Sousa
+2500809;2001;Região Metropolitana de Guarabira
+2500908;2001;Região Metropolitana de Guarabira
+2501005;2901;Região Metropolitana de Araruna
+2501104;2201;Região Metropolitana de Esperança
+2501153;2101;Região Metropolitana de Patos
+2501203;2201;Região Metropolitana de Esperança
+2501302;1901;Região Metropolitana de Campina Grande
+2501401;2601;Região Metropolitana do Vale do Mamanguape
+2501500;2001;Região Metropolitana de Guarabira
+2501534;2501;Região Metropolitana de Barra de Santa Rosa
+2501575;1901;Região Metropolitana de Campina Grande
+2501609;2501;Região Metropolitana de Barra de Santa Rosa
+2501807;1801;Região Metropolitana de João Pessoa
+2501906;2001;Região Metropolitana de Guarabira
+2502052;2301;Região Metropolitana de Cajazeiras
+2502102;2401;Região Metropolitana do Vale do Piancó
+2502151;1901;Região Metropolitana de Campina Grande
+2502201;2301;Região Metropolitana de Cajazeiras
+2502409;2301;Região Metropolitana de Cajazeiras
+2502508;1901;Região Metropolitana de Campina Grande
+2502607;2401;Região Metropolitana do Vale do Piancó
+2502706;2001;Região Metropolitana de Guarabira
+2503001;1801;Região Metropolitana de João Pessoa
+2503209;1801;Região Metropolitana de João Pessoa
+2503308;2301;Região Metropolitana de Cajazeiras
+2503407;2101;Região Metropolitana de Patos
+2503506;2901;Região Metropolitana de Araruna
+2503555;2101;Região Metropolitana de Patos
+2503605;2001;Região Metropolitana de Guarabira
+2503704;2301;Região Metropolitana de Cajazeiras
+2503803;2801;Região Metropolitana de Itabaiana
+2504009;1901;Região Metropolitana de Campina Grande
+2504108;2301;Região Metropolitana de Cajazeiras
+2504207;2401;Região Metropolitana do Vale do Piancó
+2504355;1901;Região Metropolitana de Campina Grande
+2504405;2401;Região Metropolitana do Vale do Piancó
+2504504;2101;Região Metropolitana de Patos
+2504603;1801;Região Metropolitana de João Pessoa
+2504801;2401;Região Metropolitana do Vale do Piancó
+2504900;1801;Região Metropolitana de João Pessoa
+2505105;2501;Região Metropolitana de Barra de Santa Rosa
+2505204;2001;Região Metropolitana de Guarabira
+2505238;2601;Região Metropolitana do Vale do Mamanguape
+2505279;2601;Região Metropolitana do Vale do Mamanguape
+2505303;2401;Região Metropolitana do Vale do Piancó
+2505352;2901;Região Metropolitana de Araruna
+2505402;2101;Região Metropolitana de Patos
+2505501;2101;Região Metropolitana de Patos
+2505600;2401;Região Metropolitana do Vale do Piancó
+2505709;2901;Região Metropolitana de Araruna
+2505808;2001;Região Metropolitana de Guarabira
+2505907;2101;Região Metropolitana de Patos
+2506004;2201;Região Metropolitana de Esperança
+2506103;1901;Região Metropolitana de Campina Grande
+2506202;2501;Região Metropolitana de Barra de Santa Rosa
+2506251;1901;Região Metropolitana de Campina Grande
+2506301;2001;Região Metropolitana de Guarabira
+2506400;2801;Região Metropolitana de Itabaiana
+2506608;2401;Região Metropolitana do Vale do Piancó
+2506806;2801;Região Metropolitana de Itabaiana
+2506905;2801;Região Metropolitana de Itabaiana
+2507002;2401;Região Metropolitana do Vale do Piancó
+2507101;2601;Região Metropolitana do Vale do Mamanguape
+2507200;1901;Região Metropolitana de Campina Grande
+2507309;2601;Região Metropolitana do Vale do Mamanguape
+2507507;1801;Região Metropolitana de João Pessoa
+2507606;2801;Região Metropolitana de Itabaiana
+2507804;2101;Região Metropolitana de Patos
+2507903;2801;Região Metropolitana de Itabaiana
+2508208;2001;Região Metropolitana de Guarabira
+2508307;1901;Região Metropolitana de Campina Grande
+2508406;2701;Região Metropolitana de Sousa
+2508554;2001;Região Metropolitana de Guarabira
+2508604;1801;Região Metropolitana de João Pessoa
+2508703;2101;Região Metropolitana de Patos
+2508802;2101;Região Metropolitana de Patos
+2508901;2601;Região Metropolitana do Vale do Mamanguape
+2509057;2601;Região Metropolitana do Vale do Mamanguape
+2509156;2701;Região Metropolitana de Sousa
+2509206;1901;Região Metropolitana de Campina Grande
+2509305;2601;Região Metropolitana do Vale do Mamanguape
+2509339;1901;Região Metropolitana de Campina Grande
+2509396;2101;Região Metropolitana de Patos
+2509404;2801;Região Metropolitana de Itabaiana
+2509503;2201;Região Metropolitana de Esperança
+2509602;2301;Região Metropolitana de Cajazeiras
+2509800;2001;Região Metropolitana de Guarabira
+2509909;1901;Região Metropolitana de Campina Grande
+2510006;2701;Região Metropolitana de Sousa
+2510105;2501;Região Metropolitana de Barra de Santa Rosa
+2510204;2401;Região Metropolitana do Vale do Piancó
+2510303;2501;Região Metropolitana de Barra de Santa Rosa
+2510709;2101;Região Metropolitana de Patos
+2510808;2101;Região Metropolitana de Patos
+2511202;1801;Região Metropolitana de João Pessoa
+2511301;2401;Região Metropolitana do Vale do Piancó
+2511400;2501;Região Metropolitana de Barra de Santa Rosa
+2511509;2801;Região Metropolitana de Itabaiana
+2511608;2001;Região Metropolitana de Guarabira
+2511707;2001;Região Metropolitana de Guarabira
+2511806;2001;Região Metropolitana de Guarabira
+2511905;1801;Região Metropolitana de João Pessoa
+2512002;2201;Região Metropolitana de Esperança
+2512036;2301;Região Metropolitana de Cajazeiras
+2512077;2301;Região Metropolitana de Cajazeiras
+2512408;1901;Região Metropolitana de Campina Grande
+2512507;1901;Região Metropolitana de Campina Grande
+2512606;2101;Região Metropolitana de Patos
+2512705;2201;Região Metropolitana de Esperança
+2512721;2601;Região Metropolitana do Vale do Mamanguape
+2512747;2901;Região Metropolitana de Araruna
+2512754;2801;Região Metropolitana de Itabaiana
+2512903;1801;Região Metropolitana de João Pessoa
+2513000;2101;Região Metropolitana de Patos
+2513109;2801;Região Metropolitana de Itabaiana
+2513158;1901;Região Metropolitana de Campina Grande
+2513208;2701;Região Metropolitana de Sousa
+2513307;2301;Região Metropolitana de Cajazeiras
+2513356;2401;Região Metropolitana do Vale do Piancó
+2513406;2101;Região Metropolitana de Patos
+2513505;2401;Região Metropolitana do Vale do Piancó
+2513604;2401;Região Metropolitana do Vale do Piancó
+2513653;2301;Região Metropolitana de Cajazeiras
+2513703;1801;Região Metropolitana de João Pessoa
+2513802;2101;Região Metropolitana de Patos
+2513984;2701;Região Metropolitana de Sousa
+2514206;2701;Região Metropolitana de Sousa
+2514305;2401;Região Metropolitana do Vale do Piancó
+2514404;2101;Região Metropolitana de Patos
+2514453;2801;Região Metropolitana de Itabaiana
+2514503;2301;Região Metropolitana de Cajazeiras
+2514602;2101;Região Metropolitana de Patos
+2514701;2101;Região Metropolitana de Patos
+2514909;2101;Região Metropolitana de Patos
+2515005;2801;Região Metropolitana de Itabaiana
+2515104;2201;Região Metropolitana de Esperança
+2515609;2001;Região Metropolitana de Guarabira
+2515708;2401;Região Metropolitana do Vale do Piancó
+2515807;1901;Região Metropolitana de Campina Grande
+2515906;2001;Região Metropolitana de Guarabira
+2515930;2001;Região Metropolitana de Guarabira
+2516003;2001;Região Metropolitana de Guarabira
+2516151;2501;Região Metropolitana de Barra de Santa Rosa
+2516201;2701;Região Metropolitana de Sousa
+2516409;2901;Região Metropolitana de Araruna
+2516706;2101;Região Metropolitana de Patos
+2516805;2301;Região Metropolitana de Cajazeiras
+2516904;2301;Região Metropolitana de Cajazeiras
+2517001;1901;Região Metropolitana de Campina Grande
+2517100;2101;Região Metropolitana de Patos
+2517209;2701;Região Metropolitana de Sousa
+2600054;3001;Região Metropolitana de Recife
+2601052;3001;Região Metropolitana de Recife
+2602902;3001;Região Metropolitana de Recife
+2603454;3001;Região Metropolitana de Recife
+2606804;3001;Região Metropolitana de Recife
+2607208;3001;Região Metropolitana de Recife
+2607604;3001;Região Metropolitana de Recife
+2607752;3001;Região Metropolitana de Recife
+2607901;3001;Região Metropolitana de Recife
+2608750;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2609402;3001;Região Metropolitana de Recife
+2609600;3001;Região Metropolitana de Recife
+2609808;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2610707;3001;Região Metropolitana de Recife
+2611101;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2611606;3001;Região Metropolitana de Recife
+2612604;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2613701;3001;Região Metropolitana de Recife
+2700300;3301;Região Metropolitana do Agreste
+2700409;3201;Região Metropolitana de Maceió
+2700508;3201;Região Metropolitana de Maceió
+2700607;3201;Região Metropolitana de Maceió
+2700805;3301;Região Metropolitana do Agreste
+2701506;3301;Região Metropolitana do Agreste
+2702009;3301;Região Metropolitana do Agreste
+2702207;3201;Região Metropolitana de Maceió
+2702355;3301;Região Metropolitana do Agreste
+2702553;3301;Região Metropolitana do Agreste
+2702603;3301;Região Metropolitana do Agreste
+2702900;3301;Região Metropolitana do Agreste
+2703106;3301;Região Metropolitana do Agreste
+2703700;3301;Região Metropolitana do Agreste
+2704005;3301;Região Metropolitana do Agreste
+2704104;3301;Região Metropolitana do Agreste
+2704203;3301;Região Metropolitana do Agreste
+2704302;3201;Região Metropolitana de Maceió
+2704708;3201;Região Metropolitana de Maceió
+2705200;3201;Região Metropolitana de Maceió
+2705507;3201;Região Metropolitana de Maceió
+2705903;3301;Região Metropolitana do Agreste
+2706307;3301;Região Metropolitana do Agreste
+2706448;3201;Região Metropolitana de Maceió
+2706901;3201;Região Metropolitana de Maceió
+2707701;3201;Região Metropolitana de Maceió
+2707909;3201;Região Metropolitana de Maceió
+2708204;3301;Região Metropolitana do Agreste
+2708808;3301;Região Metropolitana do Agreste
+2708907;3201;Região Metropolitana de Maceió
+2709004;3301;Região Metropolitana do Agreste
+2709103;3301;Região Metropolitana do Agreste
+2709202;3301;Região Metropolitana do Agreste
+2800308;4101;Região Metropolitana de Aracaju
+2800605;4101;Região Metropolitana de Aracaju
+2804805;4101;Região Metropolitana de Aracaju
+2806701;4101;Região Metropolitana de Aracaju
+2901106;4401;Região Metropolitana de Feira de Santana
+2901502;4402;Área de Expansão Metropolitana
+2901700;4402;Área de Expansão Metropolitana
+2905701;4201;Região Metropolitana de Salvador
+2906402;4402;Área de Expansão Metropolitana
+2906501;4201;Região Metropolitana de Salvador
+2907202;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2908200;4401;Região Metropolitana de Feira de Santana
+2908507;4401;Região Metropolitana de Feira de Santana
+2908903;4402;Área de Expansão Metropolitana
+2909901;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2910057;4201;Região Metropolitana de Salvador
+2910800;4401;Região Metropolitana de Feira de Santana
+2913804;4402;Área de Expansão Metropolitana
+2914505;4402;Área de Expansão Metropolitana
+2916104;4201;Região Metropolitana de Salvador
+2918407;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2919207;4201;Região Metropolitana de Salvador
+2919926;4201;Região Metropolitana de Salvador
+2921005;4201;Região Metropolitana de Salvador
+2925204;4201;Região Metropolitana de Salvador
+2926301;4402;Área de Expansão Metropolitana
+2927408;4201;Região Metropolitana de Salvador
+2927507;4402;Área de Expansão Metropolitana
+2928307;4402;Área de Expansão Metropolitana
+2929206;4201;Região Metropolitana de Salvador
+2929305;4401;Região Metropolitana de Feira de Santana
+2929503;4201;Região Metropolitana de Salvador
+2930402;4402;Área de Expansão Metropolitana
+2930709;4201;Região Metropolitana de Salvador
+2930774;3101;Região Administrativa Integrada de Desenvolvimento do Polo Petrolina/PE e Juazeiro/BA
+2931103;4401;Região Metropolitana de Feira de Santana
+2933208;4201;Região Metropolitana de Salvador
+3100500;4602;Colar Metropolitano
+3103009;4602;Colar Metropolitano
+3104502;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+3105004;4501;Região Metropolitana de Belo Horizonte
+3105400;4502;Colar Metropolitano de Belo Horizonte
+3106200;4501;Região Metropolitana de Belo Horizonte
+3106309;4602;Colar Metropolitano
+3106408;4502;Colar Metropolitano de Belo Horizonte
+3106705;4501;Região Metropolitana de Belo Horizonte
+3107703;4502;Colar Metropolitano de Belo Horizonte
+3107802;4602;Colar Metropolitano
+3108107;4502;Colar Metropolitano de Belo Horizonte
+3108800;4602;Colar Metropolitano
+3109006;4501;Região Metropolitana de Belo Horizonte
+3109253;4602;Colar Metropolitano
+3109303;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+3109451;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+3110004;4501;Região Metropolitana de Belo Horizonte
+3112505;4501;Região Metropolitana de Belo Horizonte
+3113404;4602;Colar Metropolitano
+3117876;4501;Região Metropolitana de Belo Horizonte
+3118601;4501;Região Metropolitana de Belo Horizonte
+3119401;4601;Região Metropolitana do Vale do Aço
+3120003;4602;Colar Metropolitano
+3121803;4602;Colar Metropolitano
+3122504;4602;Colar Metropolitano
+3123858;4602;Colar Metropolitano
+3124104;4501;Região Metropolitana de Belo Horizonte
+3126000;4501;Região Metropolitana de Belo Horizonte
+3126406;4502;Colar Metropolitano de Belo Horizonte
+3127206;4502;Colar Metropolitano de Belo Horizonte
+3129301;4602;Colar Metropolitano
+3129806;4501;Região Metropolitana de Belo Horizonte
+3130101;4501;Região Metropolitana de Belo Horizonte
+3131000;4502;Colar Metropolitano de Belo Horizonte
+3131158;4602;Colar Metropolitano
+3131307;4601;Região Metropolitana do Vale do Aço
+3131901;4502;Colar Metropolitano de Belo Horizonte
+3132206;4501;Região Metropolitana de Belo Horizonte
+3133709;4501;Região Metropolitana de Belo Horizonte
+3133808;4502;Colar Metropolitano de Belo Horizonte
+3134608;4501;Região Metropolitana de Belo Horizonte
+3135001;4602;Colar Metropolitano
+3136108;4602;Colar Metropolitano
+3136603;4501;Região Metropolitana de Belo Horizonte
+3136652;4501;Região Metropolitana de Belo Horizonte
+3137601;4501;Região Metropolitana de Belo Horizonte
+3140159;4501;Região Metropolitana de Belo Horizonte
+3140308;4602;Colar Metropolitano
+3140704;4501;Região Metropolitana de Belo Horizonte
+3141108;4501;Região Metropolitana de Belo Horizonte
+3141702;4602;Colar Metropolitano
+3142304;4502;Colar Metropolitano de Belo Horizonte
+3144359;4602;Colar Metropolitano
+3144805;4501;Região Metropolitana de Belo Horizonte
+3147105;4502;Colar Metropolitano de Belo Horizonte
+3149309;4501;Região Metropolitana de Belo Horizonte
+3149952;4602;Colar Metropolitano
+3150539;4602;Colar Metropolitano
+3153608;4502;Colar Metropolitano de Belo Horizonte
+3153905;4501;Região Metropolitana de Belo Horizonte
+3154606;4501;Região Metropolitana de Belo Horizonte
+3154804;4501;Região Metropolitana de Belo Horizonte
+3155306;4501;Região Metropolitana de Belo Horizonte
+3156700;4501;Região Metropolitana de Belo Horizonte
+3157203;4502;Colar Metropolitano de Belo Horizonte
+3157807;4501;Região Metropolitana de Belo Horizonte
+3158953;4601;Região Metropolitana do Vale do Aço
+3161908;4502;Colar Metropolitano de Belo Horizonte
+3162609;4602;Colar Metropolitano
+3162922;4501;Região Metropolitana de Belo Horizonte
+3162955;4501;Região Metropolitana de Belo Horizonte
+3163102;4502;Colar Metropolitano de Belo Horizonte
+3163409;4602;Colar Metropolitano
+3165537;4501;Região Metropolitana de Belo Horizonte
+3167202;4502;Colar Metropolitano de Belo Horizonte
+3167707;4602;Colar Metropolitano
+3168309;4501;Região Metropolitana de Belo Horizonte
+3168705;4601;Região Metropolitana do Vale do Aço
+3170404;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+3170578;4602;Colar Metropolitano
+3171204;4501;Região Metropolitana de Belo Horizonte
+3201308;4701;Região Metropolitana da Grande Vitória
+3202207;4701;Região Metropolitana da Grande Vitória
+3202405;4701;Região Metropolitana da Grande Vitória
+3205002;4701;Região Metropolitana da Grande Vitória
+3205101;4701;Região Metropolitana da Grande Vitória
+3205200;4701;Região Metropolitana da Grande Vitória
+3205309;4701;Região Metropolitana da Grande Vitória
+3300456;4801;Região Metropolitana do Rio de Janeiro
+3300803;4801;Região Metropolitana do Rio de Janeiro
+3301702;4801;Região Metropolitana do Rio de Janeiro
+3301850;4801;Região Metropolitana do Rio de Janeiro
+3301900;4801;Região Metropolitana do Rio de Janeiro
+3302007;4801;Região Metropolitana do Rio de Janeiro
+3302270;4801;Região Metropolitana do Rio de Janeiro
+3302502;4801;Região Metropolitana do Rio de Janeiro
+3302700;4801;Região Metropolitana do Rio de Janeiro
+3302858;4801;Região Metropolitana do Rio de Janeiro
+3303203;4801;Região Metropolitana do Rio de Janeiro
+3303302;4801;Região Metropolitana do Rio de Janeiro
+3303500;4801;Região Metropolitana do Rio de Janeiro
+3303609;4801;Região Metropolitana do Rio de Janeiro
+3303906;4801;Região Metropolitana do Rio de Janeiro
+3304144;4801;Região Metropolitana do Rio de Janeiro
+3304300;4801;Região Metropolitana do Rio de Janeiro
+3304557;4801;Região Metropolitana do Rio de Janeiro
+3304904;4801;Região Metropolitana do Rio de Janeiro
+3305109;4801;Região Metropolitana do Rio de Janeiro
+3305554;4801;Região Metropolitana do Rio de Janeiro
+3305752;4801;Região Metropolitana do Rio de Janeiro
+3500204;8002;Região Metropolitana de São José do Rio Preto
+3500600;8201;Região Metropolitana de Piracicaba
+3500758;5301;Região Metropolitana de Sorocaba
+3501004;5401;Região Metropolitana de Ribeirão Preto
+3501152;5301;Região Metropolitana de Sorocaba
+3501608;5101;Região Metropolitana de Campinas
+3502002;8201;Região Metropolitana de Piracicaba
+3502507;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3502754;5301;Região Metropolitana de Sorocaba
+3502903;5301;Região Metropolitana de Sorocaba
+3503158;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3503307;8201;Região Metropolitana de Piracicaba
+3503505;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3503802;5101;Região Metropolitana de Campinas
+3503901;4901;Região Metropolitana de São Paulo
+3504602;8002;Região Metropolitana de São José do Rio Preto
+3504800;8002;Região Metropolitana de São José do Rio Preto
+3504909;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3505609;5401;Região Metropolitana de Ribeirão Preto
+3505708;4901;Região Metropolitana de São Paulo
+3505906;5401;Região Metropolitana de Ribeirão Preto
+3506359;5001;Região Metropolitana da Baixada Santista
+3506607;4901;Região Metropolitana de São Paulo
+3507001;5301;Região Metropolitana de Sorocaba
+3507803;5401;Região Metropolitana de Ribeirão Preto
+3508405;8101;Região Metropolitana de Jundiaí
+3508504;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3508603;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3509007;4901;Região Metropolitana de São Paulo
+3509205;4901;Região Metropolitana de São Paulo
+3509403;5401;Região Metropolitana de Ribeirão Preto
+3509502;5101;Região Metropolitana de Campinas
+3509601;8101;Região Metropolitana de Jundiaí
+3509700;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3509957;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3510302;5301;Região Metropolitana de Sorocaba
+3510401;8201;Região Metropolitana de Piracicaba
+3510500;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3510609;4901;Região Metropolitana de São Paulo
+3510906;5401;Região Metropolitana de Ribeirão Preto
+3511300;8002;Região Metropolitana de São José do Rio Preto
+3511508;5301;Região Metropolitana de Sorocaba
+3511607;5301;Região Metropolitana de Sorocaba
+3511706;8201;Região Metropolitana de Piracicaba
+3512209;8201;Região Metropolitana de Piracicaba
+3512407;8201;Região Metropolitana de Piracicaba
+3512704;8201;Região Metropolitana de Piracicaba
+3512803;5101;Região Metropolitana de Campinas
+3513009;4901;Região Metropolitana de São Paulo
+3513108;5401;Região Metropolitana de Ribeirão Preto
+3513405;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3513504;5001;Região Metropolitana da Baixada Santista
+3513603;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3513801;4901;Região Metropolitana de São Paulo
+3514601;5401;Região Metropolitana de Ribeirão Preto
+3514908;8201;Região Metropolitana de Piracicaba
+3515004;4901;Região Metropolitana de São Paulo
+3515103;4901;Região Metropolitana de São Paulo
+3515152;5101;Região Metropolitana de Campinas
+3515707;4901;Região Metropolitana de São Paulo
+3516309;4901;Região Metropolitana de São Paulo
+3516408;4901;Região Metropolitana de São Paulo
+3517505;8002;Região Metropolitana de São José do Rio Preto
+3518305;4901;Região Metropolitana de São Paulo
+3518404;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3518602;5401;Região Metropolitana de Ribeirão Preto
+3518701;5001;Região Metropolitana da Baixada Santista
+3518800;4901;Região Metropolitana de São Paulo
+3518859;5401;Região Metropolitana de Ribeirão Preto
+3519055;5101;Região Metropolitana de Campinas
+3519071;5101;Região Metropolitana de Campinas
+3519402;8002;Região Metropolitana de São José do Rio Preto
+3519709;5301;Região Metropolitana de Sorocaba
+3519808;8002;Região Metropolitana de São José do Rio Preto
+3520202;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3520400;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3520509;5101;Região Metropolitana de Campinas
+3521002;5301;Região Metropolitana de Sorocaba
+3521101;8201;Região Metropolitana de Piracicaba
+3521150;8002;Região Metropolitana de São José do Rio Preto
+3521408;8201;Região Metropolitana de Piracicaba
+3521507;8002;Região Metropolitana de São José do Rio Preto
+3522109;5001;Região Metropolitana da Baixada Santista
+3522208;4901;Região Metropolitana de São Paulo
+3522307;5301;Região Metropolitana de Sorocaba
+3522505;4901;Região Metropolitana de São Paulo
+3523107;4901;Região Metropolitana de São Paulo
+3523404;5101;Região Metropolitana de Campinas
+3523909;5301;Região Metropolitana de Sorocaba
+3524006;8101;Região Metropolitana de Jundiaí
+3524303;5401;Região Metropolitana de Ribeirão Preto
+3524402;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3524501;8002;Região Metropolitana de São José do Rio Preto
+3524709;5101;Região Metropolitana de Campinas
+3524907;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3525003;4901;Região Metropolitana de São Paulo
+3525102;5401;Região Metropolitana de Ribeirão Preto
+3525201;8101;Região Metropolitana de Jundiaí
+3525706;8002;Região Metropolitana de São José do Rio Preto
+3525854;5301;Região Metropolitana de Sorocaba
+3525904;8101;Região Metropolitana de Jundiaí
+3526209;4901;Região Metropolitana de São Paulo
+3526308;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3526605;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3526704;8201;Região Metropolitana de Piracicaba
+3526902;8201;Região Metropolitana de Piracicaba
+3527207;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3527306;8101;Região Metropolitana de Jundiaí
+3527603;5401;Região Metropolitana de Ribeirão Preto
+3528106;8002;Região Metropolitana de São José do Rio Preto
+3528403;5301;Região Metropolitana de Sorocaba
+3528502;4901;Região Metropolitana de São Paulo
+3529401;4901;Região Metropolitana de São Paulo
+3529500;8002;Região Metropolitana de São José do Rio Preto
+3530300;8002;Região Metropolitana de São José do Rio Preto
+3530409;8002;Região Metropolitana de São José do Rio Preto
+3530508;5401;Região Metropolitana de Ribeirão Preto
+3530607;4901;Região Metropolitana de São Paulo
+3530904;8201;Região Metropolitana de Piracicaba
+3531100;5001;Região Metropolitana da Baixada Santista
+3531308;5401;Região Metropolitana de Ribeirão Preto
+3531407;8002;Região Metropolitana de São José do Rio Preto
+3531704;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3531803;5101;Região Metropolitana de Campinas
+3531902;5401;Região Metropolitana de Ribeirão Preto
+3532009;5101;Região Metropolitana de Campinas
+3532306;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3532504;8002;Região Metropolitana de São José do Rio Preto
+3532702;8002;Região Metropolitana de São José do Rio Preto
+3532801;8002;Região Metropolitana de São José do Rio Preto
+3533007;8002;Região Metropolitana de São José do Rio Preto
+3533403;5101;Região Metropolitana de Campinas
+3533601;5401;Região Metropolitana de Ribeirão Preto
+3533908;8002;Região Metropolitana de São José do Rio Preto
+3534005;8002;Região Metropolitana de São José do Rio Preto
+3534203;8002;Região Metropolitana de São José do Rio Preto
+3534302;5401;Região Metropolitana de Ribeirão Preto
+3534401;4901;Região Metropolitana de São Paulo
+3535002;8002;Região Metropolitana de São José do Rio Preto
+3535606;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3536505;5101;Região Metropolitana de Campinas
+3536604;8002;Região Metropolitana de São José do Rio Preto
+3537107;5101;Região Metropolitana de Campinas
+3537602;5001;Região Metropolitana da Baixada Santista
+3537800;5301;Região Metropolitana de Sorocaba
+3537909;5301;Região Metropolitana de Sorocaba
+3538006;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3538501;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3538709;8201;Região Metropolitana de Piracicaba
+3539103;4901;Região Metropolitana de São Paulo
+3539301;8201;Região Metropolitana de Piracicaba
+3539509;5401;Região Metropolitana de Ribeirão Preto
+3539608;8002;Região Metropolitana de São José do Rio Preto
+3539806;4901;Região Metropolitana de São Paulo
+3539905;8002;Região Metropolitana de São José do Rio Preto
+3540200;5401;Região Metropolitana de Ribeirão Preto
+3540606;5301;Região Metropolitana de Sorocaba
+3540754;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3540804;8002;Região Metropolitana de São José do Rio Preto
+3540903;5401;Região Metropolitana de Ribeirão Preto
+3541000;5001;Região Metropolitana da Baixada Santista
+3541901;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3542107;8201;Região Metropolitana de Piracicaba
+3542305;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3543303;4901;Região Metropolitana de São Paulo
+3543402;5401;Região Metropolitana de Ribeirão Preto
+3543907;8201;Região Metropolitana de Piracicaba
+3544004;8201;Região Metropolitana de Piracicaba
+3544103;4901;Região Metropolitana de São Paulo
+3544301;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3544806;8002;Região Metropolitana de São José do Rio Preto
+3544905;5401;Região Metropolitana de Ribeirão Preto
+3545001;4901;Região Metropolitana de São Paulo
+3545159;8201;Região Metropolitana de Piracicaba
+3545209;5301;Região Metropolitana de Sorocaba
+3545308;5301;Região Metropolitana de Sorocaba
+3545803;5101;Região Metropolitana de Campinas
+3546009;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3546207;8201;Região Metropolitana de Piracicaba
+3546256;5401;Região Metropolitana de Ribeirão Preto
+3546702;8201;Região Metropolitana de Piracicaba
+3546801;4901;Região Metropolitana de São Paulo
+3547007;8201;Região Metropolitana de Piracicaba
+3547304;4901;Região Metropolitana de São Paulo
+3547502;5401;Região Metropolitana de Ribeirão Preto
+3547601;5401;Região Metropolitana de Ribeirão Preto
+3547809;4901;Região Metropolitana de São Paulo
+3547908;5401;Região Metropolitana de Ribeirão Preto
+3548005;5101;Região Metropolitana de Campinas
+3548203;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3548500;5001;Região Metropolitana da Baixada Santista
+3548609;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3548708;4901;Região Metropolitana de São Paulo
+3548807;4901;Região Metropolitana de São Paulo
+3549607;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3549805;8002;Região Metropolitana de São José do Rio Preto
+3549904;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3549953;4901;Região Metropolitana de São Paulo
+3550001;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3550209;5301;Região Metropolitana de Sorocaba
+3550308;4901;Região Metropolitana de São Paulo
+3550407;8201;Região Metropolitana de Piracicaba
+3550605;5301;Região Metropolitana de Sorocaba
+3550704;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3550902;5401;Região Metropolitana de Ribeirão Preto
+3551009;5001;Região Metropolitana da Baixada Santista
+3551108;5301;Região Metropolitana de Sorocaba
+3551405;5401;Região Metropolitana de Ribeirão Preto
+3551504;5401;Região Metropolitana de Ribeirão Preto
+3551702;5401;Região Metropolitana de Ribeirão Preto
+3551900;8002;Região Metropolitana de São José do Rio Preto
+3552007;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3552205;5301;Região Metropolitana de Sorocaba
+3552403;5101;Região Metropolitana de Campinas
+3552502;4901;Região Metropolitana de São Paulo
+3552809;4901;Região Metropolitana de São Paulo
+3553203;5401;Região Metropolitana de Ribeirão Preto
+3553302;5401;Região Metropolitana de Ribeirão Preto
+3553401;8002;Região Metropolitana de São José do Rio Preto
+3553500;5301;Região Metropolitana de Sorocaba
+3553658;5401;Região Metropolitana de Ribeirão Preto
+3554003;5301;Região Metropolitana de Sorocaba
+3554102;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3554508;5301;Região Metropolitana de Sorocaba
+3554805;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3555356;8002;Região Metropolitana de São José do Rio Preto
+3555406;5201;Região Metropolitana do Vale do Paraíba e Litoral Norte
+3555604;8002;Região Metropolitana de São José do Rio Preto
+3555703;8002;Região Metropolitana de São José do Rio Preto
+3556008;8002;Região Metropolitana de São José do Rio Preto
+3556206;5101;Região Metropolitana de Campinas
+3556453;4901;Região Metropolitana de São Paulo
+3556503;8101;Região Metropolitana de Jundiaí
+3556701;5101;Região Metropolitana de Campinas
+3557006;5301;Região Metropolitana de Sorocaba
+3557154;8002;Região Metropolitana de São José do Rio Preto
+4100202;5501;Região Metropolitana de Curitiba
+4100301;5501;Região Metropolitana de Curitiba
+4100400;5501;Região Metropolitana de Curitiba
+4100459;6001;Região Metropolitana de Campo Mourão
+4100509;5801;Região Metropolitana de Umuarama
+4100707;5801;Região Metropolitana de Umuarama
+4100806;5601;Região Metropolitana de Londrina
+4101051;6101;Região Metropolitana de Cascavel
+4101150;5701;Região Metropolitana de Maringá
+4101408;5901;Região Metropolitana de Apucarana
+4101507;5601;Região Metropolitana de Londrina
+4101655;5901;Região Metropolitana de Apucarana
+4101705;6001;Região Metropolitana de Campo Mourão
+4101804;5501;Região Metropolitana de Curitiba
+4101853;5901;Região Metropolitana de Apucarana
+4101903;5601;Região Metropolitana de Londrina
+4102000;6201;Região Metropolitana de Toledo
+4102109;5701;Região Metropolitana de Maringá
+4102208;5701;Região Metropolitana de Maringá
+4102307;5501;Região Metropolitana de Curitiba
+4102505;6001;Região Metropolitana de Campo Mourão
+4102802;5601;Região Metropolitana de Londrina
+4103008;6001;Região Metropolitana de Campo Mourão
+4103057;6101;Região Metropolitana de Cascavel
+4103107;5501;Região Metropolitana de Curitiba
+4103206;5701;Região Metropolitana de Maringá
+4103305;5901;Região Metropolitana de Apucarana
+4103354;6101;Região Metropolitana de Cascavel
+4103370;5801;Região Metropolitana de Umuarama
+4103453;6101;Região Metropolitana de Cascavel
+4103479;5801;Região Metropolitana de Umuarama
+4103503;5901;Região Metropolitana de Apucarana
+4103701;5601;Região Metropolitana de Londrina
+4103800;5701;Região Metropolitana de Maringá
+4103909;6001;Região Metropolitana de Campo Mourão
+4104006;5501;Região Metropolitana de Curitiba
+4104055;6101;Região Metropolitana de Cascavel
+4104105;5501;Região Metropolitana de Curitiba
+4104204;5501;Região Metropolitana de Curitiba
+4104253;5501;Região Metropolitana de Curitiba
+4104303;6001;Região Metropolitana de Campo Mourão
+4104600;6101;Região Metropolitana de Cascavel
+4104808;6101;Região Metropolitana de Cascavel
+4105003;6101;Região Metropolitana de Cascavel
+4105102;5601;Região Metropolitana de Londrina
+4105201;5501;Região Metropolitana de Curitiba
+4105300;6101;Região Metropolitana de Cascavel
+4105607;5801;Região Metropolitana de Umuarama
+4105805;5501;Região Metropolitana de Curitiba
+4106209;5501;Região Metropolitana de Curitiba
+4106308;6101;Região Metropolitana de Cascavel
+4106555;6001;Região Metropolitana de Campo Mourão
+4106605;5801;Região Metropolitana de Umuarama
+4106852;5901;Região Metropolitana de Apucarana
+4106902;5501;Região Metropolitana de Curitiba
+4107124;6101;Região Metropolitana de Cascavel
+4107157;6201;Região Metropolitana de Toledo
+4107256;5801;Região Metropolitana de Umuarama
+4107306;5701;Região Metropolitana de Maringá
+4107504;6001;Região Metropolitana de Campo Mourão
+4107520;5801;Região Metropolitana de Umuarama
+4107538;6201;Região Metropolitana de Toledo
+4107553;6001;Região Metropolitana de Campo Mourão
+4107603;5901;Região Metropolitana de Apucarana
+4107652;5501;Região Metropolitana de Curitiba
+4107702;6001;Região Metropolitana de Campo Mourão
+4107801;5701;Região Metropolitana de Maringá
+4107900;5701;Região Metropolitana de Maringá
+4108007;5601;Região Metropolitana de Londrina
+4108106;5701;Região Metropolitana de Maringá
+4108205;6101;Região Metropolitana de Cascavel
+4108320;5801;Região Metropolitana de Umuarama
+4108551;5901;Região Metropolitana de Apucarana
+4108601;6001;Região Metropolitana de Campo Mourão
+4108700;5901;Região Metropolitana de Apucarana
+4108809;6201;Região Metropolitana de Toledo
+4109203;5601;Região Metropolitana de Londrina
+4109302;6101;Região Metropolitana de Cascavel
+4109757;6101;Região Metropolitana de Cascavel
+4109807;5601;Região Metropolitana de Londrina
+4109906;5801;Região Metropolitana de Umuarama
+4110003;5701;Região Metropolitana de Maringá
+4110052;6101;Região Metropolitana de Cascavel
+4110607;5801;Região Metropolitana de Umuarama
+4110656;6101;Região Metropolitana de Cascavel
+4110805;6001;Região Metropolitana de Campo Mourão
+4111100;5701;Região Metropolitana de Maringá
+4111258;5501;Região Metropolitana de Curitiba
+4111506;5901;Região Metropolitana de Apucarana
+4111555;5801;Região Metropolitana de Umuarama
+4111605;5701;Região Metropolitana de Maringá
+4111902;5601;Região Metropolitana de Londrina
+4112108;5701;Região Metropolitana de Maringá
+4112207;6001;Região Metropolitana de Campo Mourão
+4112504;5901;Região Metropolitana de Apucarana
+4112702;5601;Região Metropolitana de Londrina
+4112751;6101;Região Metropolitana de Cascavel
+4112959;6001;Região Metropolitana de Campo Mourão
+4113106;5901;Região Metropolitana de Apucarana
+4113205;5501;Região Metropolitana de Curitiba
+4113429;5901;Região Metropolitana de Apucarana
+4113452;6101;Região Metropolitana de Cascavel
+4113601;5701;Região Metropolitana de Maringá
+4113700;5601;Região Metropolitana de Londrina
+4113734;6001;Região Metropolitana de Campo Mourão
+4113759;5901;Região Metropolitana de Apucarana
+4113809;5601;Região Metropolitana de Londrina
+4114005;6001;Região Metropolitana de Campo Mourão
+4114104;5701;Região Metropolitana de Maringá
+4114203;5701;Região Metropolitana de Maringá
+4114302;5501;Região Metropolitana de Curitiba
+4114609;6201;Região Metropolitana de Toledo
+4114708;5801;Região Metropolitana de Umuarama
+4114807;5701;Região Metropolitana de Maringá
+4114906;5901;Região Metropolitana de Apucarana
+4115101;5801;Região Metropolitana de Umuarama
+4115200;5701;Região Metropolitana de Maringá
+4115358;6201;Região Metropolitana de Toledo
+4115507;5901;Região Metropolitana de Apucarana
+4115606;6101;Região Metropolitana de Cascavel
+4115754;5901;Região Metropolitana de Apucarana
+4115853;6201;Região Metropolitana de Toledo
+4116000;5601;Região Metropolitana de Londrina
+4116109;6001;Região Metropolitana de Campo Mourão
+4116307;5701;Região Metropolitana de Maringá
+4116703;6101;Região Metropolitana de Cascavel
+4116802;6001;Região Metropolitana de Campo Mourão
+4116901;5701;Região Metropolitana de Maringá
+4117206;5801;Região Metropolitana de Umuarama
+4117222;6201;Região Metropolitana de Toledo
+4117297;5901;Região Metropolitana de Apucarana
+4117404;5701;Região Metropolitana de Maringá
+4117453;6201;Região Metropolitana de Toledo
+4117503;5701;Região Metropolitana de Maringá
+4117909;6201;Região Metropolitana de Toledo
+4118451;6201;Região Metropolitana de Toledo
+4118808;6001;Região Metropolitana de Campo Mourão
+4118857;5801;Região Metropolitana de Umuarama
+4118907;5801;Região Metropolitana de Umuarama
+4119103;5501;Região Metropolitana de Curitiba
+4119152;5501;Região Metropolitana de Curitiba
+4119509;5501;Região Metropolitana de Curitiba
+4119657;5601;Região Metropolitana de Londrina
+4120002;5601;Região Metropolitana de Londrina
+4120333;5601;Região Metropolitana de Londrina
+4120408;5701;Região Metropolitana de Maringá
+4120507;5601;Região Metropolitana de Londrina
+4120655;6001;Região Metropolitana de Campo Mourão
+4120804;5501;Região Metropolitana de Curitiba
+4120853;6201;Região Metropolitana de Toledo
+4121109;6001;Região Metropolitana de Campo Mourão
+4121208;5501;Região Metropolitana de Curitiba
+4121307;5601;Região Metropolitana de Londrina
+4121356;6001;Região Metropolitana de Campo Mourão
+4122107;5901;Região Metropolitana de Apucarana
+4122172;5901;Região Metropolitana de Apucarana
+4122206;5501;Região Metropolitana de Curitiba
+4122305;5501;Região Metropolitana de Curitiba
+4122404;5601;Região Metropolitana de Londrina
+4122503;6001;Região Metropolitana de Campo Mourão
+4122651;5901;Região Metropolitana de Apucarana
+4122701;5601;Região Metropolitana de Londrina
+4123402;5701;Região Metropolitana de Maringá
+4123501;6201;Região Metropolitana de Toledo
+4123824;6101;Região Metropolitana de Cascavel
+4124020;6101;Região Metropolitana de Cascavel
+4125001;5901;Região Metropolitana de Apucarana
+4125308;5701;Região Metropolitana de Maringá
+4125357;5801;Região Metropolitana de Umuarama
+4125456;6201;Região Metropolitana de Toledo
+4125506;5501;Região Metropolitana de Curitiba
+4125753;6201;Região Metropolitana de Toledo
+4125803;5901;Região Metropolitana de Apucarana
+4126256;5701;Região Metropolitana de Maringá
+4126405;5601;Região Metropolitana de Londrina
+4126504;5601;Região Metropolitana de Londrina
+4126678;5601;Região Metropolitana de Londrina
+4126801;5801;Região Metropolitana de Umuarama
+4126900;5801;Região Metropolitana de Umuarama
+4127205;6001;Região Metropolitana de Campo Mourão
+4127403;6201;Região Metropolitana de Toledo
+4127601;5501;Região Metropolitana de Curitiba
+4127700;6201;Região Metropolitana de Toledo
+4127858;6101;Região Metropolitana de Cascavel
+4127882;5501;Região Metropolitana de Curitiba
+4127908;5801;Região Metropolitana de Umuarama
+4127957;6201;Região Metropolitana de Toledo
+4128005;6001;Região Metropolitana de Campo Mourão
+4128104;5801;Região Metropolitana de Umuarama
+4128401;5601;Região Metropolitana de Londrina
+4128559;6101;Região Metropolitana de Cascavel
+4128625;5801;Região Metropolitana de Umuarama
+4128633;5501;Região Metropolitana de Curitiba
+4128807;5801;Região Metropolitana de Umuarama
+4200051;7301;Região Metropolitana do Contestado
+4200101;7201;Região Metropolitana do Extremo Oeste
+4200200;7001;Região Metropolitana do Alto Vale do Itajaí
+4200309;7001;Região Metropolitana do Alto Vale do Itajaí
+4200408;7301;Região Metropolitana do Contestado
+4200507;7101;Região Metropolitana de Chapecó
+4200556;7101;Região Metropolitana de Chapecó
+4200606;6301;Região Metropolitana de Florianópolis
+4200705;6301;Região Metropolitana de Florianópolis
+4200754;7301;Região Metropolitana do Contestado
+4200804;7201;Região Metropolitana do Extremo Oeste
+4200903;6301;Região Metropolitana de Florianópolis
+4201000;6601;Região Metropolitana de Lages
+4201109;6301;Região Metropolitana de Florianópolis
+4201208;6301;Região Metropolitana de Florianópolis
+4201257;6401;Região Metropolitana do Vale Europeu
+4201273;7301;Região Metropolitana do Contestado
+4201307;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4201406;6801;Região Metropolitana Carbonífera
+4201505;6901;Região Metropolitana de Tubarão
+4201604;7301;Região Metropolitana do Contestado
+4201653;7101;Região Metropolitana de Chapecó
+4201703;6401;Região Metropolitana do Vale Europeu
+4201802;7001;Região Metropolitana do Alto Vale do Itajaí
+4201901;7001;Região Metropolitana do Alto Vale do Itajaí
+4201950;6801;Região Metropolitana Carbonífera
+4202008;6701;Região Metropolitana da Foz do Rio Itajaí
+4202057;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4202073;6801;Região Metropolitana Carbonífera
+4202081;7201;Região Metropolitana do Extremo Oeste
+4202099;7201;Região Metropolitana do Extremo Oeste
+4202107;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4202131;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4202156;7201;Região Metropolitana do Extremo Oeste
+4202206;6401;Região Metropolitana do Vale Europeu
+4202305;6301;Região Metropolitana de Florianópolis
+4202404;6401;Região Metropolitana do Vale Europeu
+4202438;6601;Região Metropolitana de Lages
+4202453;6701;Região Metropolitana da Foz do Rio Itajaí
+4202503;6601;Região Metropolitana de Lages
+4202537;7201;Região Metropolitana do Extremo Oeste
+4202578;7201;Região Metropolitana do Extremo Oeste
+4202602;6601;Região Metropolitana de Lages
+4202701;6401;Região Metropolitana do Vale Europeu
+4202800;6901;Região Metropolitana de Tubarão
+4202859;7001;Região Metropolitana do Alto Vale do Itajaí
+4202875;7301;Região Metropolitana do Contestado
+4202909;6401;Região Metropolitana do Vale Europeu
+4203006;7301;Região Metropolitana do Contestado
+4203105;7201;Região Metropolitana do Extremo Oeste
+4203154;7301;Região Metropolitana do Contestado
+4203204;6701;Região Metropolitana da Foz do Rio Itajaí
+4203253;6601;Região Metropolitana de Lages
+4203303;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4203402;6601;Região Metropolitana de Lages
+4203501;7201;Região Metropolitana do Extremo Oeste
+4203600;7301;Região Metropolitana do Contestado
+4203709;6301;Região Metropolitana de Florianópolis
+4203808;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4203907;7301;Região Metropolitana do Contestado
+4203956;6901;Região Metropolitana de Tubarão
+4204004;7301;Região Metropolitana do Contestado
+4204103;7101;Região Metropolitana de Chapecó
+4204152;7301;Região Metropolitana do Contestado
+4204178;6601;Região Metropolitana de Lages
+4204194;7001;Região Metropolitana do Alto Vale do Itajaí
+4204202;7101;Região Metropolitana de Chapecó
+4204251;6801;Região Metropolitana Carbonífera
+4204301;7301;Região Metropolitana do Contestado
+4204350;7101;Região Metropolitana de Chapecó
+4204400;7101;Região Metropolitana de Chapecó
+4204459;7201;Região Metropolitana do Extremo Oeste
+4204509;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4204558;6601;Região Metropolitana de Lages
+4204608;6801;Região Metropolitana Carbonífera
+4204707;7201;Região Metropolitana do Extremo Oeste
+4204756;7101;Região Metropolitana de Chapecó
+4204806;6601;Região Metropolitana de Lages
+4204905;7201;Região Metropolitana do Extremo Oeste
+4205001;7201;Região Metropolitana do Extremo Oeste
+4205100;7001;Região Metropolitana do Alto Vale do Itajaí
+4205159;6401;Região Metropolitana do Vale Europeu
+4205175;7201;Região Metropolitana do Extremo Oeste
+4205191;6801;Região Metropolitana Carbonífera
+4205209;7301;Região Metropolitana do Contestado
+4205308;7101;Região Metropolitana de Chapecó
+4205357;7201;Região Metropolitana do Extremo Oeste
+4205407;6301;Região Metropolitana de Florianópolis
+4205431;7201;Região Metropolitana do Extremo Oeste
+4205456;6801;Região Metropolitana Carbonífera
+4205506;7301;Região Metropolitana do Contestado
+4205555;6601;Região Metropolitana de Lages
+4205605;7201;Região Metropolitana do Extremo Oeste
+4205704;6301;Região Metropolitana de Florianópolis
+4205803;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4205902;6401;Região Metropolitana do Vale Europeu
+4206009;6301;Região Metropolitana de Florianópolis
+4206108;6901;Região Metropolitana de Tubarão
+4206207;6901;Região Metropolitana de Tubarão
+4206306;6401;Região Metropolitana do Vale Europeu
+4206405;7201;Região Metropolitana do Extremo Oeste
+4206504;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4206603;7201;Região Metropolitana do Extremo Oeste
+4206652;7101;Região Metropolitana de Chapecó
+4206702;7301;Região Metropolitana do Contestado
+4206751;7301;Região Metropolitana do Contestado
+4206801;7301;Região Metropolitana do Contestado
+4206900;7001;Região Metropolitana do Alto Vale do Itajaí
+4207007;6801;Região Metropolitana Carbonífera
+4207106;6401;Região Metropolitana do Vale Europeu
+4207205;6901;Região Metropolitana de Tubarão
+4207304;6901;Região Metropolitana de Tubarão
+4207403;7001;Região Metropolitana do Alto Vale do Itajaí
+4207502;6401;Região Metropolitana do Vale Europeu
+4207577;7301;Região Metropolitana do Contestado
+4207601;7301;Região Metropolitana do Contestado
+4207650;7201;Região Metropolitana do Extremo Oeste
+4207684;7201;Região Metropolitana do Extremo Oeste
+4207700;7301;Região Metropolitana do Contestado
+4207759;7201;Região Metropolitana do Extremo Oeste
+4207809;7301;Região Metropolitana do Contestado
+4207858;7201;Região Metropolitana do Extremo Oeste
+4207908;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4208005;7101;Região Metropolitana de Chapecó
+4208104;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4208203;6701;Região Metropolitana da Foz do Rio Itajaí
+4208302;6701;Região Metropolitana da Foz do Rio Itajaí
+4208401;7201;Região Metropolitana do Extremo Oeste
+4208450;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4208500;7001;Região Metropolitana do Alto Vale do Itajaí
+4208609;7301;Região Metropolitana do Contestado
+4208708;6801;Região Metropolitana Carbonífera
+4208807;6901;Região Metropolitana de Tubarão
+4208906;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4208955;7201;Região Metropolitana do Extremo Oeste
+4209003;7301;Região Metropolitana do Contestado
+4209102;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4209151;7001;Região Metropolitana do Alto Vale do Itajaí
+4209177;7201;Região Metropolitana do Extremo Oeste
+4209201;7301;Região Metropolitana do Contestado
+4209300;6601;Região Metropolitana de Lages
+4209409;6901;Região Metropolitana de Tubarão
+4209458;7101;Região Metropolitana de Chapecó
+4209508;7001;Região Metropolitana do Alto Vale do Itajaí
+4209607;6801;Região Metropolitana Carbonífera
+4209706;7301;Região Metropolitana do Contestado
+4209805;6301;Região Metropolitana de Florianópolis
+4209854;7301;Região Metropolitana do Contestado
+4209904;7001;Região Metropolitana do Alto Vale do Itajaí
+4210001;6401;Região Metropolitana do Vale Europeu
+4210035;7301;Região Metropolitana do Contestado
+4210050;7301;Região Metropolitana do Contestado
+4210100;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4210209;6301;Região Metropolitana de Florianópolis
+4210308;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4210407;6801;Região Metropolitana Carbonífera
+4210506;7201;Região Metropolitana do Extremo Oeste
+4210555;7101;Região Metropolitana de Chapecó
+4210605;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4210704;7301;Região Metropolitana do Contestado
+4210803;6801;Região Metropolitana Carbonífera
+4210852;7001;Região Metropolitana do Alto Vale do Itajaí
+4210902;7201;Região Metropolitana do Extremo Oeste
+4211009;7201;Região Metropolitana do Extremo Oeste
+4211058;7301;Região Metropolitana do Contestado
+4211108;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4211207;6801;Região Metropolitana Carbonífera
+4211256;6801;Região Metropolitana Carbonífera
+4211306;6701;Região Metropolitana da Foz do Rio Itajaí
+4211405;7101;Região Metropolitana de Chapecó
+4211454;7101;Região Metropolitana de Chapecó
+4211504;6301;Região Metropolitana de Florianópolis
+4211603;6801;Região Metropolitana Carbonífera
+4211652;7201;Região Metropolitana do Extremo Oeste
+4211702;6901;Região Metropolitana de Tubarão
+4211751;6601;Região Metropolitana de Lages
+4211801;7301;Região Metropolitana do Contestado
+4211850;7201;Região Metropolitana do Extremo Oeste
+4211876;7101;Região Metropolitana de Chapecó
+4211892;6601;Região Metropolitana de Lages
+4211900;6301;Região Metropolitana de Florianópolis
+4212007;7201;Região Metropolitana do Extremo Oeste
+4212056;6601;Região Metropolitana de Lages
+4212106;7101;Região Metropolitana de Chapecó
+4212205;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4212239;7201;Região Metropolitana do Extremo Oeste
+4212254;6801;Região Metropolitana Carbonífera
+4212270;7101;Região Metropolitana de Chapecó
+4212304;6301;Região Metropolitana de Florianópolis
+4212403;6901;Região Metropolitana de Tubarão
+4212502;6701;Região Metropolitana da Foz do Rio Itajaí
+4212601;7301;Região Metropolitana do Contestado
+4212650;6901;Região Metropolitana de Tubarão
+4212700;7001;Região Metropolitana do Alto Vale do Itajaí
+4212809;6701;Região Metropolitana da Foz do Rio Itajaí
+4212908;7101;Região Metropolitana de Chapecó
+4213005;7301;Região Metropolitana do Contestado
+4213104;7301;Região Metropolitana do Contestado
+4213153;7101;Região Metropolitana de Chapecó
+4213203;6401;Região Metropolitana do Vale Europeu
+4213302;6601;Região Metropolitana de Lages
+4213351;6601;Região Metropolitana de Lages
+4213401;7101;Região Metropolitana de Chapecó
+4213500;6701;Região Metropolitana da Foz do Rio Itajaí
+4213609;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4213708;7001;Região Metropolitana do Alto Vale do Itajaí
+4213807;6801;Região Metropolitana Carbonífera
+4213906;7301;Região Metropolitana do Contestado
+4214003;7001;Região Metropolitana do Alto Vale do Itajaí
+4214102;7001;Região Metropolitana do Alto Vale do Itajaí
+4214151;7201;Região Metropolitana do Extremo Oeste
+4214201;7101;Região Metropolitana de Chapecó
+4214300;6301;Região Metropolitana de Florianópolis
+4214409;7301;Região Metropolitana do Contestado
+4214508;7001;Região Metropolitana do Alto Vale do Itajaí
+4214607;7001;Região Metropolitana do Alto Vale do Itajaí
+4214706;6401;Região Metropolitana do Vale Europeu
+4214805;7001;Região Metropolitana do Alto Vale do Itajaí
+4214904;6901;Região Metropolitana de Tubarão
+4215000;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4215059;6601;Região Metropolitana de Lages
+4215075;7201;Região Metropolitana do Extremo Oeste
+4215109;6401;Região Metropolitana do Vale Europeu
+4215208;7201;Região Metropolitana do Extremo Oeste
+4215307;7001;Região Metropolitana do Alto Vale do Itajaí
+4215356;7201;Região Metropolitana do Extremo Oeste
+4215406;7301;Região Metropolitana do Contestado
+4215455;6901;Região Metropolitana de Tubarão
+4215505;6601;Região Metropolitana de Lages
+4215554;7201;Região Metropolitana do Extremo Oeste
+4215604;6901;Região Metropolitana de Tubarão
+4215653;6801;Região Metropolitana Carbonífera
+4215679;7001;Região Metropolitana do Alto Vale do Itajaí
+4215687;7201;Região Metropolitana do Extremo Oeste
+4215695;7201;Região Metropolitana do Extremo Oeste
+4215703;6301;Região Metropolitana de Florianópolis
+4215752;7201;Região Metropolitana do Extremo Oeste
+4215802;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4215901;6301;Região Metropolitana de Florianópolis
+4216008;7101;Região Metropolitana de Chapecó
+4216057;6601;Região Metropolitana de Lages
+4216107;7201;Região Metropolitana do Extremo Oeste
+4216206;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4216255;7201;Região Metropolitana do Extremo Oeste
+4216305;6301;Região Metropolitana de Florianópolis
+4216354;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4216404;6801;Região Metropolitana Carbonífera
+4216503;6601;Região Metropolitana de Lages
+4216602;6301;Região Metropolitana de Florianópolis
+4216701;7201;Região Metropolitana do Extremo Oeste
+4216800;6601;Região Metropolitana de Lages
+4216909;7201;Região Metropolitana do Extremo Oeste
+4217006;6901;Região Metropolitana de Tubarão
+4217105;6901;Região Metropolitana de Tubarão
+4217154;7201;Região Metropolitana do Extremo Oeste
+4217204;7201;Região Metropolitana do Extremo Oeste
+4217253;6301;Região Metropolitana de Florianópolis
+4217303;7101;Região Metropolitana de Chapecó
+4217402;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4217501;7101;Região Metropolitana de Chapecó
+4217550;7101;Região Metropolitana de Chapecó
+4217600;6801;Região Metropolitana Carbonífera
+4217709;6801;Região Metropolitana Carbonífera
+4217758;7101;Região Metropolitana de Chapecó
+4217808;7001;Região Metropolitana do Alto Vale do Itajaí
+4217907;7301;Região Metropolitana do Contestado
+4217956;7201;Região Metropolitana do Extremo Oeste
+4218004;6301;Região Metropolitana de Florianópolis
+4218103;6801;Região Metropolitana Carbonífera
+4218202;6401;Região Metropolitana do Vale Europeu
+4218251;7301;Região Metropolitana do Contestado
+4218301;6501;Região Metropolitana do Norte/Nordeste Catarinense
+4218350;6801;Região Metropolitana Carbonífera
+4218400;6901;Região Metropolitana de Tubarão
+4218509;7301;Região Metropolitana do Contestado
+4218608;7001;Região Metropolitana do Alto Vale do Itajaí
+4218707;6901;Região Metropolitana de Tubarão
+4218756;7201;Região Metropolitana do Extremo Oeste
+4218806;6801;Região Metropolitana Carbonífera
+4218855;7101;Região Metropolitana de Chapecó
+4218905;6601;Região Metropolitana de Lages
+4218954;6601;Região Metropolitana de Lages
+4219002;6801;Região Metropolitana Carbonífera
+4219101;7101;Região Metropolitana de Chapecó
+4219150;7301;Região Metropolitana do Contestado
+4219176;7301;Região Metropolitana do Contestado
+4219200;7001;Região Metropolitana do Alto Vale do Itajaí
+4219309;7301;Região Metropolitana do Contestado
+4219358;7001;Região Metropolitana do Alto Vale do Itajaí
+4219408;7001;Região Metropolitana do Alto Vale do Itajaí
+4219507;7101;Região Metropolitana de Chapecó
+4219606;7101;Região Metropolitana de Chapecó
+4219705;7101;Região Metropolitana de Chapecó
+4219853;7301;Região Metropolitana do Contestado
+4220000;6801;Região Metropolitana Carbonífera
+4300604;7401;Região Metropolitana de Porto Alegre
+4300802;7501;Região Metropolitana da Serra Gaúcha
+4300877;7401;Região Metropolitana de Porto Alegre
+4301107;7401;Região Metropolitana de Porto Alegre
+4302105;7501;Região Metropolitana da Serra Gaúcha
+4303103;7401;Região Metropolitana de Porto Alegre
+4303905;7401;Região Metropolitana de Porto Alegre
+4304606;7401;Região Metropolitana de Porto Alegre
+4304689;7401;Região Metropolitana de Porto Alegre
+4304804;7501;Região Metropolitana da Serra Gaúcha
+4305108;7501;Região Metropolitana da Serra Gaúcha
+4305355;7401;Região Metropolitana de Porto Alegre
+4306403;7401;Região Metropolitana de Porto Alegre
+4306767;7401;Região Metropolitana de Porto Alegre
+4307609;7401;Região Metropolitana de Porto Alegre
+4307708;7401;Região Metropolitana de Porto Alegre
+4307906;7501;Região Metropolitana da Serra Gaúcha
+4308201;7501;Região Metropolitana da Serra Gaúcha
+4308607;7501;Região Metropolitana da Serra Gaúcha
+4309050;7401;Região Metropolitana de Porto Alegre
+4309209;7401;Região Metropolitana de Porto Alegre
+4309308;7401;Região Metropolitana de Porto Alegre
+4310108;7401;Região Metropolitana de Porto Alegre
+4310439;7501;Região Metropolitana da Serra Gaúcha
+4310801;7401;Região Metropolitana de Porto Alegre
+4312385;7501;Região Metropolitana da Serra Gaúcha
+4312401;7401;Região Metropolitana de Porto Alegre
+4313060;7401;Região Metropolitana de Porto Alegre
+4313086;7501;Região Metropolitana da Serra Gaúcha
+4313359;7501;Região Metropolitana da Serra Gaúcha
+4313375;7401;Região Metropolitana de Porto Alegre
+4313409;7401;Região Metropolitana de Porto Alegre
+4314050;7401;Região Metropolitana de Porto Alegre
+4314548;7501;Região Metropolitana da Serra Gaúcha
+4314803;7401;Região Metropolitana de Porto Alegre
+4314902;7401;Região Metropolitana de Porto Alegre
+4316006;7401;Região Metropolitana de Porto Alegre
+4317251;7501;Região Metropolitana da Serra Gaúcha
+4317608;7401;Região Metropolitana de Porto Alegre
+4318408;7401;Região Metropolitana de Porto Alegre
+4318705;7401;Região Metropolitana de Porto Alegre
+4319000;7501;Região Metropolitana da Serra Gaúcha
+4319505;7401;Região Metropolitana de Porto Alegre
+4319901;7401;Região Metropolitana de Porto Alegre
+4320008;7401;Região Metropolitana de Porto Alegre
+4321204;7401;Região Metropolitana de Porto Alegre
+4322004;7401;Região Metropolitana de Porto Alegre
+4323002;7401;Região Metropolitana de Porto Alegre
+5100102;7601;Região Metropolitana do Vale do Rio Cuiabá
+5101605;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5102678;7601;Região Metropolitana do Vale do Rio Cuiabá
+5103007;7601;Região Metropolitana do Vale do Rio Cuiabá
+5103403;7601;Região Metropolitana do Vale do Rio Cuiabá
+5104906;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5105903;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5106109;7601;Região Metropolitana do Vale do Rio Cuiabá
+5106208;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5106455;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5106505;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5107701;7602;Entorno Metropolitano da RM Vale do Rio Cuiabá
+5107800;7601;Região Metropolitana do Vale do Rio Cuiabá
+5108402;7601;Região Metropolitana do Vale do Rio Cuiabá
+5200050;7701;Região Metropolitana de Goiânia
+5200100;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5200175;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5200258;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5200308;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5200605;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5200803;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5201405;7701;Região Metropolitana de Goiânia
+5201801;7701;Região Metropolitana de Goiânia
+5203203;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5203302;7701;Região Metropolitana de Goiânia
+5203559;7701;Região Metropolitana de Goiânia
+5203609;7701;Região Metropolitana de Goiânia
+5204003;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5204557;7701;Região Metropolitana de Goiânia
+5205208;7701;Região Metropolitana de Goiânia
+5205307;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5205497;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5205513;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5205802;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5206206;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5207907;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5208004;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5208400;7701;Região Metropolitana de Goiânia
+5208608;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5208707;7701;Região Metropolitana de Goiânia
+5208806;7701;Região Metropolitana de Goiânia
+5209200;7701;Região Metropolitana de Goiânia
+5209705;7701;Região Metropolitana de Goiânia
+5210000;7701;Região Metropolitana de Goiânia
+5212501;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5213053;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5214507;7701;Região Metropolitana de Goiânia
+5214606;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5215009;7701;Região Metropolitana de Goiânia
+5215231;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5215603;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5217302;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5217609;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5219100;7701;Região Metropolitana de Goiânia
+5219738;7701;Região Metropolitana de Goiânia
+5219753;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5220009;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5220454;7701;Região Metropolitana de Goiânia
+5220686;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5221197;7701;Região Metropolitana de Goiânia
+5221403;7701;Região Metropolitana de Goiânia
+5221858;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5222203;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5222302;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno
+5300108;7801;Região Integrada de Desenvolvimento do Distrito Federal e Entorno

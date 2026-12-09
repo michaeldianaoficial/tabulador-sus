@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[Unit]
+Description=Tabulador SUS: sincronização diária do RD e do SP (SIH/SUS) e do PA (SIA/SUS)
+
+[Timer]
+OnCalendar=*-*-* @HORARIO@
+# máquina desligada no horário → roda logo após o próximo login
+Persistent=true
+RandomizedDelaySec=2min
+
+[Install]
+WantedBy=timers.target

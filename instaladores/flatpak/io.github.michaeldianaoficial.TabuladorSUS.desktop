@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Tabulador SUS
+Comment=Tabulação dos dados públicos do SUS (DATASUS e Atenção Primária)
+Exec=tabsus-app
+Icon=io.github.michaeldianaoficial.TabuladorSUS
+Terminal=false
+Categories=Office;Science;
+StartupWMClass=tabsus
