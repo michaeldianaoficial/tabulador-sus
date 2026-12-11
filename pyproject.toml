@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tabsus"
-version = "0.2.0"
+version = "0.3.0"
 description = "Tabulador SUS: dados públicos do SUS (SIH, SIA, CNES, Atenção Primária) num armazém Parquet consultado pelo DuckDB, com tabulador no navegador"
 license = "AGPL-3.0-or-later"
 readme = "README.md"
