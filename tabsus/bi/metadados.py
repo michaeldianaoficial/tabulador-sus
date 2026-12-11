@@ -434,6 +434,10 @@ def construir(cfg: dict, manuais: dict[str, str] | None = None) -> Catalogo:
             cob = 1.0 if not com_valor else 1 - faltando / com_valor
             i["cobertura"] = round(cob, 5)
             i["amostra"] = amostra
+            # coluna quase sempre vazia (ex.: diagsec9, truncado na origem): poucos códigos não bastam para
+            # recusar a ligação; os que não tiverem descrição aparecem só com o código
+            if com_valor < g.get("cobertura_codigos_minimos", 30):
+                continue
             if cob < g.get("cobertura_minima", 0.95):
                 i["erro"] = f"cobertura {cob:.1%} na amostra ({faltando} de {com_valor} códigos sem descrição)"
     for i in relacoes.values():
