@@ -126,6 +126,10 @@ jobs:
         run: |
           V="${GITHUB_REF_NAME#v}"; [ "$GITHUB_REF_TYPE" = tag ] || V="dev-${GITHUB_SHA::7}"
           echo "PACOTE=tabulador-sus-$V.flatpak" >> "$GITHUB_ENV"
+      # a imagem traz o SDK do GNOME de quando foi gerada; atualizá-lo dentro do contêiner falha
+      # ("Invalid cross-device link"), então sai antes e o flatpak-builder instala a versão atual do Flathub
+      - name: SDK do GNOME instalado do zero
+        run: flatpak uninstall -y --noninteractive --force-remove org.gnome.Sdk//50 org.gnome.Platform//50 || true
       - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
         with:
           bundle: ${{ env.PACOTE }}
