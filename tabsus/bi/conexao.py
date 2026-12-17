@@ -58,6 +58,7 @@ class Banco:
         # threads e memória: as do perfil de uso da máquina ([duckdb] em bi.toml pode reduzir)
         d = cfg.get("duckdb", {})
         mem = d.get("memoria")
+        (DADOS / "tmp").mkdir(parents=True, exist_ok=True)   # o DuckDB só cria o último nível da pasta temporária
         self.con = duckdb_conectar(int(d["threads"]) if d.get("threads") else None,
                                    float(str(mem).upper().removesuffix("GB")) if mem else None,
                                    temp_directory=str(DADOS / "tmp" / "duckdb"), preserve_insertion_order=False)
@@ -219,22 +220,33 @@ class Execucoes:
     def __init__(self):
         self._lock = threading.Lock()
         self._ativas: dict[str, duckdb.DuckDBPyConnection] = {}
+        self._canceladas: set[int] = set()   # id() dos cursores cancelados e ainda não liberados
 
     def registrar(self, vaga: str, cur) -> None:
         with self._lock:
             antiga = self._ativas.get(vaga)
             self._ativas[vaga] = cur
-        if antiga is not None and antiga is not cur:
+            trocar = antiga is not None and antiga is not cur
+            if trocar:
+                self._canceladas.add(id(antiga))
+        if trocar:
             _cancelar(antiga)
+
+    def cancelada(self, cur) -> bool:
+        """Para trabalhos que continuam depois da consulta (gravação de arquivos), que o interrupt() não alcança."""
+        with self._lock:
+            return id(cur) in self._canceladas
 
     def liberar(self, vaga: str, cur) -> None:
         with self._lock:
+            self._canceladas.discard(id(cur))
             if self._ativas.get(vaga) is cur:
                 del self._ativas[vaga]
 
     def cancelar(self, vaga: str | None = None) -> int:
         with self._lock:
             alvos = [c for v, c in self._ativas.items() if vaga is None or v == vaga]
+            self._canceladas.update(id(c) for c in alvos)
         for c in alvos:
             _cancelar(c)
         return len(alvos)

@@ -889,7 +889,7 @@ function renderResultado() {
   const M = modeloResultado(r);
   const avisos = [];
   if (st.limite && r.truncado?.d) avisos.push(`Mostrando os ${NF0.format(st.limite)} maiores de ${NF0.format(r.truncado.d)} grupos (pedido ao assistente).`);
-  else for (const [t, n] of Object.entries(r.truncado || {})) avisos.push(`Resultado truncado: ${NF0.format(n)} grupos ${t === 'd' ? '' : '(totais) '}— mostrando os primeiros ${NF0.format(Math.min(n, M.porTipo[t].length))}. Refine os filtros ou ordene por valor.`);
+  else for (const [t, n] of Object.entries(r.truncado || {})) avisos.push(`Resultado truncado: ${NF0.format(n)} grupos ${t === 'd' ? '' : '(totais) '}— mostrando os primeiros ${NF0.format(Math.min(n, M.porTipo[t].length))}. A exportação em CSV ou Excel leva todas as linhas.`);
   $('#avisos').textContent = avisos.join(' ');
   if (st.limite) $('#avisos').append(' ', E('button', {type: 'button', onclick: () => { st.limite = null; confirmar(); }}, 'Mostrar todos'));
   const ms = r.ms, est = r.estimativa;
@@ -1633,6 +1633,7 @@ const nomeArquivo = (ext) => (tituloAnalise().normalize('NFD').replace(/[̀-ͯ]/
 async function exportar(formato) {
   if (!ultimo) { toast('Execute uma consulta primeiro'); return; }
   const M = modeloResultado(ultimo);
+  if (formato !== 'pdf' && !cabeNaTela(M)) return exportarCompleto(formato, M);
   let mat;
   if (M.dims.length) mat = matriz(M, 16000);
   else {
@@ -1651,6 +1652,42 @@ async function exportar(formato) {
       baixar(await r.blob(), nomeArquivo('xlsx'));
     } catch (e) { toast(e.message); }
   } else if (formato === 'pdf') imprimir();
+}
+
+// o resultado veio inteiro do servidor (e as colunas cabem no Excel)? O limite pedido ao assistente ("os 10 maiores")
+// vale também na exportação.
+const EXCEL_LINHAS = 1048576;
+const cabeNaTela = (M) => !!st.limite || (!Object.keys(M.r.truncado || {}).length
+  && (!M.nC || M.nL + (M.colOrdem.length + 1) * M.mets.length <= 16000));
+
+// Resultado cortado na tela: o servidor refaz a consulta sem limite e grava o arquivo com todas as linhas.
+async function exportarCompleto(formato, M) {
+  const aviso = (titulo, msg) => dialogo(titulo, E('p', {}, msg), [['Fechar', null, true]]);
+  const n = M.r.truncado?.[M.nC ? 'tl' : 'd'] || 0;
+  if (formato === 'xlsx' && n > EXCEL_LINHAS) {   // já se sabe que não cabe: nem refaz a consulta (o servidor confere de novo)
+    aviso('Não cabe no Excel', `O resultado tem ${NF0.format(n)} linhas, e uma planilha do Excel aceita no máximo ${NF0.format(EXCEL_LINHAS)}. Exporte em CSV ou refine os filtros.`);
+    return;
+  }
+  const vaga = `exp-${VAGA}`, inicio = Date.now();
+  const tempo = E('span', {}, 'Gerando o arquivo com todas as linhas…');
+  const cancelar = () => api('/api/cancelar', {method: 'POST', body: {vaga}}).catch(() => {});
+  const dlg = dialogo(formato === 'csv' ? 'Exportar CSV' : 'Exportar Excel',
+    E('p', {}, E('span', {class: 'giro'}), ' ', tempo), [['Cancelar', cancelar]]);
+  dlg.addEventListener('cancel', cancelar, {once: true});   // tecla Esc
+  const relogio = setInterval(() => { tempo.textContent = `Gerando o arquivo com todas as linhas… ${Math.round((Date.now() - inicio) / 1000)} s`; }, 1000);
+  const terminar = () => { clearInterval(relogio); dlg.removeEventListener('cancel', cancelar); if (tempo.isConnected) dlg.close(); };
+  try {
+    const r = await api('/api/exportar/completo', {method: 'POST', body: {spec: especificacao(), formato, vaga,
+      titulo: tituloAnalise(), notas: notasAnalise(), nome: nomeArquivo('').slice(0, -1),
+      rotulos_dims: M.dims.map(rotuloDim), rotulos_valores: M.mets.map((_m, j) => rotuloMet(M, j))}});
+    terminar();
+    const a = E('a', {href: r.url, download: ''}); document.body.append(a); a.click(); a.remove();
+    toast(`${NF0.format(r.linhas)} linhas exportadas`);
+  } catch (e) {
+    terminar();
+    if (e.status === 409) toast('Exportação cancelada');
+    else aviso(e.dados?.grande_demais ? 'Não cabe no Excel' : 'Não foi possível exportar', e.message);
+  }
 }
 
 let imprimindo = false;

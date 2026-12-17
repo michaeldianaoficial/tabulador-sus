@@ -163,7 +163,9 @@ Outras funções:
   pacientes vão. Traz indicadores, mapa com setas entre residência e atendimento, diagrama dos 30 maiores fluxos e
   rankings de polos de atração e de evasão. Funciona por município, região de saúde, macrorregião ou UF.
 - **Exportar:** Excel (com números de verdade), CSV (separador `;` e vírgula decimal) e PDF (pela impressão do
-  navegador). Todos levam título, fonte, recorte e filtros.
+  navegador). Todos levam título, fonte, recorte e filtros. A tela mostra até 20 mil linhas, mas o Excel e o CSV
+  levam todas. Se o resultado passar do que uma planilha do Excel aceita (1.048.576 linhas ou 16.384 colunas), o
+  programa avisa e não gera o arquivo: use o CSV, que não tem limite.
 - **Também:** salvar análises em pastas, histórico, desfazer e refazer (Ctrl+Z e Ctrl+Y) e ver a consulta SQL
   gerada. A análise em andamento não se perde se a página for recarregada.
 - **Ficha técnica** (menu ⋯): de onde vêm os dados, o que cada registro representa, como cada métrica é
@@ -582,6 +584,7 @@ systemd/instalar-web.sh            # serviço de usuário na porta 8050 (sobe co
 tabsus web                         # ou: servidor em primeiro plano
 tabsus web metadados               # redescobre variáveis e confere as ligações (a carga diária já faz)
 python tests/validar_bi.py         # conferência: motor × SQL escrito à mão (25 casos)
+python tests/validar_exportacao.py # exportação completa × a da tela (precisa do Node)
 python tests/validar_assistente.py # bateria de 30 perguntas do assistente (--modelo: testa um modelo de verdade)
 ```
 
@@ -644,14 +647,15 @@ tabsus/        cli, ingestao (sincronização FTP → Parquet), armazem (layout 
               cnv, dbf, fonte (FTP/diretório), config, comentarios, textenc, referencias, expansoes,
               automacao (timer), avisos (avisos de atualização)
 tabsus/bi/     Tabulador SUS (web): conexao (DuckDB sobre o armazém), sql (composição segura de SQL),
-              metadados (descoberta/validação), motor (spec → SQL), app (API), fichas (fichas técnicas),
+              metadados (descoberta/validação), motor (spec → SQL), app (API), exportacao (CSV e Excel
+              completos), fichas (fichas técnicas),
               assistente + contexto + provedores (perguntas em linguagem natural), armazenamento
               (SQLite), modelo.toml (modelo semântico), static/ (interface; vendor: SortableJS, ECharts)
 rust/         leitura de DBC/DBF (módulo tabsus._dbc, PyO3); tools/compilar_rust.sh compila
 systemd/      serviço + timer de usuário e instaladores (Fedora)
 instaladores/ instalador do Windows (Inno Setup); .github/workflows/instaladores.yml gera os pacotes
 docs/fichas/  fichas técnicas dos conjuntos (geradas por tabsus web fichas)
-tests/        validar_bi.py (motor × SQL à mão), validar_textos.py, validar_assistente.py (bateria de perguntas)
+tests/        validar_bi.py (motor × SQL à mão), validar_exportacao.py, validar_textos.py, validar_assistente.py (bateria de perguntas)
 GUIA_PESQUISAS.md   guia de consulta (lógica de cruzamento, receitas)
 referencias/  referências oficiais (CID-10, SIGTAP, IBGE, Palmares, IPEA) em CSV + fontes.json
 ```

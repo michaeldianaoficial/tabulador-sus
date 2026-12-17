@@ -73,7 +73,7 @@ class Compilada:
     fato: str
     dims_linhas: int
     dims_colunas: int
-    limite: int
+    limite: int | None
     avisos: list[str] = field(default_factory=list)
     leituras: list[tuple[str, list]] = field(default_factory=list)   # [(fato lido, [(coluna, op, valores) que podam])]
     passadas: int = 1     # leituras completas dos dados (valores não aditivos: uma por conjunto de totais)
@@ -157,7 +157,7 @@ def traduzir_grao(cat: Catalogo, spec: dict) -> dict:
 
 
 class Compilador:
-    def __init__(self, cat: Catalogo, spec: dict, limite_padrao: int = 20000):
+    def __init__(self, cat: Catalogo, spec: dict, limite_padrao: int = 20000, completo: bool = False):
         self.cat = cat
         spec = traduzir_grao(cat, spec)
         self.spec = spec
@@ -169,7 +169,8 @@ class Compilador:
         self.joins: list[sql.Composable] = []
         self.aliases: dict[tuple, str] = {(): "t0"}
         self.alias_tabela: dict[str, str] = {"t0": fid}
-        self.limite = max(1, min(int(spec.get("limite") or limite_padrao), 200_000))
+        # completo: todas as linhas, para a exportação (exportacao.py)
+        self.limite = None if completo else max(1, min(int(spec.get("limite") or limite_padrao), 200_000))
         self.avisos: list[str] = []
         self.poda: list[tuple[str, str, list]] = []   # (coluna raiz, op, valores) usados para podar ligações
         self.leituras: list[tuple[str, list]] = []    # fatos lidos por ligações (para a estimativa)
@@ -667,8 +668,9 @@ class Compilador:
         # não pode referenciar um apelido definido no mesmo SELECT
         q = sql.SQL("SELECT * FROM (SELECT f.*, count(*) OVER (PARTITION BY tipo) AS _n, "
                     "row_number() OVER (PARTITION BY tipo ORDER BY {o}) AS _rn FROM (SELECT {d}tipo, {m} FROM ({a}) g) f) z "
-                    "WHERE _rn <= {lim} ORDER BY tipo, _rn").format(
-            d=dims_sel, m=sql.SQL(", ").join(finais), o=ordem, a=agreg, lim=sql.Literal(self.limite))
+                    "{lim}").format(
+            d=dims_sel, m=sql.SQL(", ").join(finais), o=ordem, a=agreg,
+            lim=sql.SQL("") if self.limite is None else sql.SQL("WHERE _rn <= {n} ORDER BY tipo, _rn").format(n=sql.Literal(self.limite)))
         return Compilada(q, self.params, saidas, self.fato.id, len(linhas), len(colunas), self.limite, self.avisos,
                          [(self.fato.id, list(self.poda))] + self.leituras, 1 if aditiva and nomes_dims else len(conjuntos))
 
@@ -739,8 +741,8 @@ NOMES_AGREG = {"soma": "Soma", "media": "Média", "mediana": "Mediana", "minimo"
                "contagem_distinta": "Contagem distinta"}
 
 
-def compilar(cat: Catalogo, spec: dict, limite_padrao: int = 20000) -> Compilada:
-    return Compilador(cat, spec, limite_padrao).compilar()
+def compilar(cat: Catalogo, spec: dict, limite_padrao: int = 20000, completo: bool = False) -> Compilada:
+    return Compilador(cat, spec, limite_padrao, completo).compilar()
 
 
 # ------------------------------------------------------------------ estimativa

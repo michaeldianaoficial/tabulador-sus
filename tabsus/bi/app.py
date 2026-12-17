@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import logging
+import secrets
 import socket
 import threading
 import time
@@ -16,19 +17,21 @@ from decimal import Decimal
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import JSONResponse, Response
+from fastapi.responses import FileResponse, JSONResponse, Response
+from starlette.background import BackgroundTask
 from fastapi.staticfiles import StaticFiles
 
-from . import assistente, contexto, metadados, motor, provedores, sql
+from . import assistente, contexto, exportacao, metadados, motor, provedores, sql
 from .armazenamento import Armazenamento
 from .conexao import (ARQ_CATALOGO, ArmazemIndisponivel, Erro, Execucoes, Interrompida, banco, carregar_config,
                       carregar_modelo)
+from .exportacao import FORMATOS_XLSX
 from ..config import DADOS, RAIZ
 
 log = logging.getLogger("tabsus.bi")
 ESTATICO = Path(__file__).with_name("static")
 ARQ_GEO = DADOS / "geo"
-FORMATOS_XLSX = {"inteiro": "#,##0", "moeda": "#,##0.00", "decimal": "#,##0.00", "pct": "0.0", "data": "dd/mm/yyyy"}
+DIR_EXPORTACAO = DADOS / "tmp" / "exportacao"   # arquivos à espera do download
 
 
 def _json(o):
@@ -662,6 +665,58 @@ def criar_app() -> FastAPI:
                         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                         headers={"Content-Disposition": 'attachment; filename="analise.xlsx"'})
 
+    @app.post("/api/exportar/completo")
+    async def exportar_completo(request: Request):
+        """Refaz a consulta sem o limite da tela e grava o CSV ou o Excel; devolve o endereço para baixar."""
+        c = await request.json()
+        cat = est.catalogo()
+        formato = c.get("formato")
+        if formato not in ("csv", "xlsx"):
+            raise HTTPException(400, "formato desconhecido")
+        return await asyncio.to_thread(_exportar_completo, cat, c, formato, str(c.get("vaga") or "exportacao")[:64])
+
+    def _exportar_completo(cat, c: dict, formato: str, vaga: str) -> Response:
+        _limpar_exportacoes()
+        DIR_EXPORTACAO.mkdir(parents=True, exist_ok=True)
+        nome = re.sub(r"[^\w.-]+", "_", str(c.get("nome") or "analise"))[:60]
+        arq = DIR_EXPORTACAO / f"{secrets.token_hex(16)}.{formato}"
+        titulo, notas = str(c.get("titulo") or "Análise"), [str(n) for n in c.get("notas") or []]
+        cur = est.bd.cursor()
+        est.execucoes.registrar(vaga, cur)
+        pronto = False
+        try:
+            t0 = time.time()
+            tab = exportacao.Tabela(cat, c.get("spec") or {}, c.get("rotulos_dims") or [], c.get("rotulos_valores") or [],
+                                    cur, lambda: est.execucoes.cancelada(cur))
+            gravar = exportacao.gravar_csv if formato == "csv" else exportacao.gravar_xlsx
+            n = gravar(tab, arq, titulo, notas)
+            pronto = True
+            log.info("exportação %s: %d linhas, %.1f MB em %.1fs", formato, n, arq.stat().st_size / 1e6, time.time() - t0)
+            return resposta({"url": f"/api/exportar/arquivo/{arq.name}?nome={nome}", "linhas": n, "bytes": arq.stat().st_size})
+        except (exportacao.GrandeDemais, motor.ErroConsulta) as e:
+            return resposta({"erro": str(e), "grande_demais": isinstance(e, exportacao.GrandeDemais)},
+                            413 if isinstance(e, exportacao.GrandeDemais) else 400)
+        except Interrompida:
+            return resposta({"cancelada": True, "erro": "exportação cancelada"}, 409)
+        except (Erro, OSError) as e:
+            log.exception("erro na exportação")
+            return resposta({"erro": f"não foi possível exportar: {e}"}, 500)
+        finally:
+            est.execucoes.liberar(vaga, cur)
+            cur.close()   # leva junto a tabela temporária
+            if not pronto:
+                arq.unlink(missing_ok=True)
+
+    @app.get("/api/exportar/arquivo/{arquivo}")
+    def baixar_exportacao(arquivo: str, nome: str = "analise"):
+        arq = DIR_EXPORTACAO / arquivo
+        if not re.fullmatch(r"[0-9a-f]{32}\.(csv|xlsx)", arquivo) or not arq.is_file():
+            raise HTTPException(404, "arquivo não encontrado: exporte de novo")
+        tipo = "text/csv; charset=utf-8" if arq.suffix == ".csv" else \
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        return FileResponse(arq, media_type=tipo, filename=re.sub(r"[^\w.-]+", "_", nome)[:60] + arq.suffix,
+                            background=BackgroundTask(arq.unlink, missing_ok=True))
+
     # -------------------------------------------------- análises e histórico
     @app.get("/api/analises")
     def analises():
@@ -891,6 +946,16 @@ def criar_app() -> FastAPI:
     return app
 
 
+def _limpar_exportacoes(horas: float = 1) -> None:
+    """Apaga as exportações que ninguém baixou (o arquivo baixado sai logo depois do download)."""
+    for a in DIR_EXPORTACAO.glob("*.*"):
+        try:
+            if time.time() - a.stat().st_mtime > horas * 3600:
+                a.unlink()
+        except OSError:   # já apagado ou em uso (Windows)
+            pass
+
+
 def _xlsx(c: dict) -> bytes:
     import io
 
@@ -925,7 +990,8 @@ def _xlsx(c: dict) -> bytes:
     ws.freeze_panes = ws.cell(linha, int(c.get("fixas") or 1) + 1)
     for grupo, rows in (("corpo", c.get("linhas") or []), ("rodape", c.get("rodape") or [])):
         for row in rows:
-            for col, cel in enumerate(row, start=1):
+            col = 1
+            for cel in row:
                 if "v" in cel:
                     x = ws.cell(linha, col, cel["v"])
                     fmt = cel.get("f")
@@ -934,8 +1000,11 @@ def _xlsx(c: dict) -> bytes:
                     x.number_format = FORMATOS_XLSX.get(fmt, "General")
                 else:
                     x = ws.cell(linha, col, cel.get("t"))
-                if grupo == "rodape" or cel.get("total"):
-                    x.font, x.fill = negrito, fundo
+                for k in range(int(cel.get("span") or 1)):   # "Total" ocupa todas as colunas de dimensão
+                    if grupo == "rodape" or cel.get("total"):
+                        x = ws.cell(linha, col)
+                        x.font, x.fill = negrito, fundo
+                    col += 1
             linha += 1
     for i in range(1, ws.max_column + 1):
         larg = max((len(str(ws.cell(r, i).value or "")) for r in range(inicio_tab, min(linha, inicio_tab + 500))), default=8)
