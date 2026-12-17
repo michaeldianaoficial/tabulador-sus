@@ -27,6 +27,7 @@ from .conexao import (ARQ_CATALOGO, ArmazemIndisponivel, Erro, Execucoes, Interr
                       carregar_modelo)
 from .exportacao import FORMATOS_XLSX
 from ..config import DADOS, RAIZ
+from .. import __version__
 
 log = logging.getLogger("tabsus.bi")
 ESTATICO = Path(__file__).with_name("static")
@@ -297,7 +298,8 @@ _versao_cache: dict = {}
 
 def versao_codigo(servidor: bool = False) -> dict:
     """Impressão digital do código (.py, painel e modelo): igual nas duas máquinas quando o código é o mesmo,
-    qualquer que seja a pasta. {"codigo": 7 caracteres, "data": última alteração (ISO)}.
+    qualquer que seja a pasta. {"numero": versão publicada, "codigo": 7 caracteres, "data": última alteração (ISO)
+    ou None, quando o instalador não guarda a data dos arquivos (o Flatpak grava todos em 1970)}.
     servidor=True: só o que o processo carrega ao iniciar (.py e modelo), para saber se falta reiniciar."""
     base = RAIZ / "tabsus"
     estaticos = [] if servidor else [*(base / "bi" / "static").glob("*.[jch]*")]
@@ -308,8 +310,9 @@ def versao_codigo(servidor: bool = False) -> dict:
         h = hashlib.sha256()
         for a in arqs:
             h.update(a.relative_to(RAIZ).as_posix().encode() + b"\0" + a.read_bytes() + b"\0")
-        data = dt.datetime.fromtimestamp(max(a.stat().st_mtime for a in arqs)).isoformat(timespec="minutes")
-        _versao_cache[servidor] = {"chave": chave, "valor": {"codigo": h.hexdigest()[:7], "data": data}}
+        alterado = max(a.stat().st_mtime for a in arqs)
+        data = dt.datetime.fromtimestamp(alterado).isoformat(timespec="minutes") if alterado > 86400 else None
+        _versao_cache[servidor] = {"chave": chave, "valor": {"numero": __version__, "codigo": h.hexdigest()[:7], "data": data}}
     return _versao_cache[servidor]["valor"]
 
 
@@ -331,10 +334,11 @@ def criar_app() -> FastAPI:
     # -------------------------------------------------- páginas
     @app.get("/")
     def inicio():
-        # versão (mtime) no endereço do JS/CSS: o navegador nunca usa um módulo desatualizado
+        # impressão digital do código no endereço do JS/CSS: o navegador nunca usa um módulo desatualizado (a data
+        # do arquivo não serve: no Flatpak é sempre a mesma)
         html = (ESTATICO / "index.html").read_text()
         for arq in ("app.js", "app.css"):
-            html = html.replace(f"/static/{arq}", f"/static/{arq}?v={int((ESTATICO / arq).stat().st_mtime)}")
+            html = html.replace(f"/static/{arq}", f"/static/{arq}?v={versao_codigo()['codigo']}")
         return Response(html, media_type="text/html", headers={"Cache-Control": "no-cache"})
 
     app.mount("/static", StaticFiles(directory=ESTATICO), name="static")

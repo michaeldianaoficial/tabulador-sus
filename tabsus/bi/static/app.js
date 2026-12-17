@@ -1781,7 +1781,7 @@ async function atualizarStatus() {
     SISTEMA = s;
     const v = s.versao, m = s.maquina;
     if (v) {
-      $('#versao').textContent = `Versão ${v.codigo} · ${fmtData(v.data)} ${v.data.slice(11, 16)}\nMáquina ${m?.nome || ''}`;
+      $('#versao').textContent = `Versão ${v.numero} · ${v.codigo}${v.data ? ` · ${fmtData(v.data)} ${v.data.slice(11, 16)}` : ''}\nMáquina ${m?.nome || ''}`;
       $('#versao').classList.toggle('pendente', !!v.reiniciar);
       if (v.reiniciar) $('#versao').textContent += '\nCódigo novo no disco: reinicie o painel';
     }
