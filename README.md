@@ -1,5 +1,8 @@
 # Tabulador SUS
 
+> Projeto independente, gratuito e de código aberto. **Não é um produto oficial** do Ministério da Saúde nem do
+> DATASUS e não tem vínculo com eles. A cruz do SUS no ícone só indica a origem dos dados.
+
 Se você, como eu, faz tabulações complexas com os dados que o DATASUS publica para o TabWin, sabe quanto tempo se
 perde baixando arquivos e cruzando tudo em outras ferramentas, como bancos de dados. Parte da solução está aqui.
 Ela nasceu de muita análise de negócio da minha parte e do trabalho de um grande desenvolvedor chamado Claude.

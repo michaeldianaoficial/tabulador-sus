@@ -5,7 +5,7 @@
 # Apple) ou x86_64 (Intel).
 #
 # Uso: bash instaladores/macos/montar.sh [versão] [pasta de saída]
-# Requer: Xcode Command Line Tools (compilador), cargo (Rust) e librsvg (rsvg-convert, para o ícone).
+# Requer: Xcode Command Line Tools (compilador) e cargo (Rust).
 #
 # O Python vem do python-build-standalone (Astral), feito para ser copiado para qualquer pasta. A versão é fixa e
 # o arquivo é conferido pela soma SHA-256 publicada pelo projeto.
@@ -48,12 +48,8 @@ PYTHONPATH="$RAIZ" CARGO_TARGET_DIR="$TRAB/rust" bash "$RAIZ/tools/compilar_rust
 cp "$RAIZ/tabsus/_dbc.abi3.so" "$R/programa/tabsus/"
 
 echo "4. Ícone"
-mkdir -p "$TRAB/icone.iconset"
-for t in 16 32 128 256 512; do
-  rsvg-convert -w $t -h $t "$RAIZ/tabsus/bi/static/icone.svg" -o "$TRAB/icone.iconset/icon_${t}x${t}.png"
-  rsvg-convert -w $((t * 2)) -h $((t * 2)) "$RAIZ/tabsus/bi/static/icone.svg" -o "$TRAB/icone.iconset/icon_${t}x${t}@2x.png"
-done
-iconutil -c icns "$TRAB/icone.iconset" -o "$R/icone.icns"
+# pronto no projeto (tools/gerar_icones.py): o Homebrew não tem mais pacotes prontos para Mac Intel
+cp "$RAIZ/instaladores/macos/icone.icns" "$R/icone.icns"
 
 echo "5. Lançadores"
 # janela (o que o Finder abre) e linha de comando (Contents/MacOS/tabsus sync, status...)

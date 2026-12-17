@@ -101,11 +101,10 @@ jobs:
       matrix:
         maquina: [macos-latest, macos-15-intel]   # chip Apple (arm64) e Intel (x86_64)
     runs-on: ${{ matrix.maquina }}
+    timeout-minutes: 30   # uma etapa travada não segura a publicação por horas
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
-      - name: Ferramenta do ícone
-        run: brew install librsvg
       - name: Montar o aplicativo e o .dmg
         run: |
           V="${GITHUB_REF_NAME#v}"; [ "$GITHUB_REF_TYPE" = tag ] || V="dev-${GITHUB_SHA::7}"

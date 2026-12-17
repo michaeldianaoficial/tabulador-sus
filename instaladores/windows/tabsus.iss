@@ -29,6 +29,8 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 WizardStyle=modern
 UninstallDisplayName=Tabulador SUS
+SetupIconFile=icone.ico
+UninstallDisplayIcon={app}\icone.ico
 
 [Languages]
 Name: "ptbr"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
@@ -38,14 +40,15 @@ Name: "atalho"; Description: "Criar atalho na área de trabalho"; Flags: uncheck
 Name: "carga"; Description: "Atualizar os dados do DATASUS todo dia às 14h (Agendador de Tarefas)"
 
 [Files]
+Source: "icone.ico"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Origem}\python\*"; DestDir: "{app}\python"; Flags: recursesubdirs createallsubdirs ignoreversion
 Source: "{#Origem}\programa\*"; DestDir: "{app}\programa"; Flags: recursesubdirs createallsubdirs ignoreversion
 
 [Icons]
-Name: "{group}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"
-Name: "{group}\Tabulador SUS no navegador"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app --navegador"; WorkingDir: "{app}\programa"
+Name: "{group}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"
+Name: "{group}\Tabulador SUS no navegador"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app --navegador"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"
 Name: "{group}\Desinstalar o Tabulador SUS"; Filename: "{uninstallexe}"
-Name: "{userdesktop}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"; Tasks: atalho
+Name: "{userdesktop}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"; Tasks: atalho
 
 [Run]
 Filename: "schtasks.exe"; Parameters: "/Create /F /SC DAILY /ST 14:00 /TN ""Tabulador SUS - carga diaria"" /TR ""\""{app}\python\pythonw.exe\"" -m tabsus automatico"""; Flags: runhidden; Tasks: carga
