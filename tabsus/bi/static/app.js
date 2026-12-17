@@ -664,7 +664,8 @@ function editarFiltro(f) {
 function especificacao() {
   const recorte = [];
   if (st.recorte.de != null && VARS.has(`${FATO.id}:ano_arquivo`)) recorte.push({var: `${FATO.id}:ano_arquivo`, op: 'entre', valores: [st.recorte.de, st.recorte.ate ?? st.recorte.de]});
-  if (st.recorte.ufs.length && VARS.has(`${FATO.id}:uf_arquivo`)) recorte.push({var: `${FATO.id}:uf_arquivo`, op: 'em', valores: st.recorte.ufs});
+  // uf_arquivo fica oculta no painel (não está em VARS): quem diz se o conjunto tem UF é o recorte do catálogo
+  if (st.recorte.ufs.length && ufsDisponiveis().length) recorte.push({var: `${FATO.id}:uf_arquivo`, op: 'em', valores: st.recorte.ufs});
   const limpo = (f) => ({var: f.var, op: f.op, valores: f.valores});
   return {fato: FATO.id, linhas: st.linhas, colunas: st.colunas, valores: st.valores.length ? st.valores : valoresPadrao(),
           recorte, filtros: {op: st.filtros.op, itens: st.filtros.itens.filter(f => !f._novo).map(limpo)}, ordem: st.ordem,
