@@ -456,6 +456,8 @@ class Construtor:
           sorted(aps.MOTIVOS.items()), "Motivo da visita domiciliar (uma visita pode ter vários motivos)." + fonte)
         T("aps_desfechos_visita", [("codigo", "smallint", None), ("descricao", "text", None)],
           sorted({**aps.DESFECHOS, 9: "Sem informação"}.items()), "Desfecho da visita domiciliar." + fonte)
+        T("aps_tipos_atividade", [("codigo", "smallint", None), ("descricao", "text", None)],
+          sorted({**aps.TIPOS_ATIVIDADE, 98: "Dado inconsistente", 99: "Sem informação"}.items()), "Tipo de atividade coletiva." + fonte)
         # diagnósticos: CID-10 com as descrições oficiais já revisadas (diag_princ_cid10); CIAP2 do catálogo do SIAPS
         cid = {r[0]: r[1:] for r in self.duck.execute(
             "SELECT codigo, descricao, categoria_codigo, categoria_descricao, capitulo_numero, capitulo, grupo_codigo, "

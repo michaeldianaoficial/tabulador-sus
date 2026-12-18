@@ -189,11 +189,9 @@ def escolher_fatos(cat: Catalogo, pergunta: str, fato_atual: str | None = None) 
             s += 3.0 * len(ts & set(radicais(_PRATICA.get(pr, ""))))
             if "diagnostico" in f.id and (ts & set(radicais("diagnostico cid ciap ciap2 doenca problema hipertensao diabetes"))):
                 s += 3
-            if "profissional" in f.id and (ts & set(radicais("profissional categoria equipe medico enfermeiro agente"))):
+            if f.id == "aps.pr_procedimento" and "sigtap" in q:
                 s += 3
-            if f.id == "aps.pr_sigtap" and "sigtap" in q:
-                s += 3
-            if f.id == "aps.vd_motivo" and (ts & set(radicais("motivo desfecho"))):
+            if f.id == "aps.vd_desfecho" and (ts & set(radicais("desfecho"))):
                 s += 3
         # "internações em leitos de psiquiatria" é pergunta de internações (especialidade do leito), não de ocupação:
         # a ocupação só vale com palavra própria dela (ocupação, lotação, pacientes-dia)

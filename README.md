@@ -483,9 +483,10 @@ municípios.
 | Tabela | Colunas (além de competência e quantidade) |
 |---|---|
 | `ai_diagnostico` | `municipio`, `diagnostico` (`CID10:E100`, `CIAP2:K86`), `faixa_etaria` (1 a 12; 99 = sem informação), `sexo` (M, F, I) |
-| `ai_profissional`, `od_…`, `pr_…`, `vd_…`, `ac_…` | `municipio`, `categoria_profissional` (código do SIAPS), `tipo_equipe` (ESF, EAP… ; SEM = sem equipe identificada) |
-| `pr_sigtap` | `municipio`, `procedimento` (código SIGTAP) |
-| `vd_motivo` | `municipio`, `motivo_visita`, `desfecho_visita` (uma visita pode ter vários motivos) |
+| `od_faixa_sexo` | `municipio`, `faixa_etaria`, `sexo` |
+| `pr_procedimento` | `municipio`, `procedimento` (código SIGTAP), `faixa_etaria`, `sexo` (sem faixa ou sem sexo: 99 e I) |
+| `vd_desfecho` | `municipio`, `desfecho_visita`, `faixa_etaria`, `sexo` |
+| `ac_tipo` | `municipio`, `tipo_atividade` (1 a 7, os tipos da ficha de atividade coletiva) |
 
 `municipio` é o código IBGE de 6 dígitos. Prefixos: `ai` atendimentos individuais, `od` odontológicos, `pr`
 procedimentos, `vd` visitas domiciliares, `ac` atividades coletivas. Faixas etárias são as 12 da fonte (não há
@@ -496,7 +497,7 @@ profissionais. Depois de acrescentar arquivos, refaça o catálogo do painel (`t
 
 Domínios em `sih_aux`: `aps_diagnosticos` (CID-10 com as descrições oficiais revisadas; CIAP2 do catálogo do SIAPS,
 por extenso), `aps_faixas_etarias`, `aps_nacionalidades`, `aps_categorias_profissionais`, `aps_tipos_equipe`,
-`aps_motivos_visita`, `aps_desfechos_visita`; compartilhados: municípios, sexo, raça/cor, UF e SIGTAP.
+`aps_motivos_visita`, `aps_desfechos_visita`, `aps_tipos_atividade`; compartilhados: municípios, sexo, raça/cor, UF e SIGTAP.
 
 ### Tabelas auxiliares `sih_aux`
 

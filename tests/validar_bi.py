@@ -183,12 +183,12 @@ CASOS = [
       "recorte": RECORTE_RD},
      f"SELECT count(*), count(*) FILTER (WHERE morte), avg(val_tot) FROM {RD} WHERE {W_RD}"),
     # Atenção Primária (SIAPS): tabela agregada, medida = soma da quantidade; UF calculada do município
-    ("APS: atendimentos individuais por categoria profissional × tipo de equipe (soma, recorte de UF)",
-     {"fato": "aps.ai_profissional", "linhas": [{"var": "aps.ai_profissional:categoria_profissional"}],
-      "colunas": [{"var": "aps.ai_profissional:tipo_equipe"}], "valores": [{"tipo": "metrica", "id": "quantidade"}],
-      "recorte": [{"var": "aps.ai_profissional:ano_arquivo", "op": "entre", "valores": [2026, 2026]},
-                  {"var": "aps.ai_profissional:uf_arquivo", "op": "em", "valores": ["BA", "SE"]}]},
-     "SELECT categoria_profissional, tipo_equipe, sum(quantidade) FROM aps.ai_profissional "
+    ("APS: atendimentos individuais por faixa etária × sexo (soma, recorte de UF)",
+     {"fato": "aps.ai_diagnostico", "linhas": [{"var": "aps.ai_diagnostico:faixa_etaria"}],
+      "colunas": [{"var": "aps.ai_diagnostico:sexo"}], "valores": [{"tipo": "metrica", "id": "quantidade"}],
+      "recorte": [{"var": "aps.ai_diagnostico:ano_arquivo", "op": "entre", "valores": [2026, 2026]},
+                  {"var": "aps.ai_diagnostico:uf_arquivo", "op": "em", "valores": ["BA", "SE"]}]},
+     "SELECT faixa_etaria, sexo, sum(quantidade) FROM aps.ai_diagnostico "
      "WHERE ano_arquivo = 2026 AND municipio // 10000 IN (29, 28) GROUP BY GROUPING SETS ((1, 2), (1), (2), ())"),
 ]
 

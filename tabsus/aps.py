@@ -56,6 +56,10 @@ MOTIVOS = {1: "Cadastramento ou atualização", 2: "Busca ativa: consulta", 3: "
            27: "Convite para atividades coletivas ou campanhas de saúde", 28: "Outros", 29: "Visita periódica",
            30: "Busca ativa: condicionalidades do Bolsa Família", 31: "Orientação e prevenção",
            32: "Acompanhamento: sintomáticos respiratórios", 33: "Acompanhamento: tabagista"}
+# tipos de atividade coletiva (códigos da ficha de atividade coletiva do e-SUS APS; a API abrevia alguns nomes)
+TIPOS_ATIVIDADE = {1: "Reunião de equipe", 2: "Reunião com outras equipes de saúde",
+                   3: "Reunião intersetorial / conselho local de saúde / controle social", 4: "Educação em saúde",
+                   5: "Atendimento em grupo", 6: "Avaliação / procedimento coletivo", 7: "Mobilização social"}
 # categorias profissionais (códigos da API); descrições por extenso
 CATEGORIAS = {1: "Administrador de unidade", 3: "Agente comunitário de saúde", 4: "Agente de ação social",
               5: "Agente de combate às endemias", 6: "Agente de saúde", 7: "Assistente social", 8: "Cirurgião-dentista",
@@ -96,30 +100,31 @@ ORDEM_PRATICAS = ["ai", "od", "pr", "vd", "ac"]
 
 
 def _tabelas() -> list[Tabela]:
-    out = []
-    for p in ORDEM_PRATICAS:
-        nome_p, medida = PRATICAS[p]
-        if p == "ai":
-            out.append(Tabela(
-                "ai_diagnostico", p, f"{nome_p}: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo", medida,
-                {"municipio": "INTEGER", "diagnostico": "VARCHAR", "faixa_etaria": "SMALLINT", "sexo": "VARCHAR"},
-                "Um atendimento com mais de um problema registrado conta em cada código: a soma dos diagnósticos "
-                "passa do número de atendimentos. Cada código conta como foi registrado (CID-10 ou CIAP2); o painel do "
-                "SIAPS, ao filtrar um capítulo inteiro, soma também os códigos equivalentes da outra classificação."))
-        out.append(Tabela(
-            f"{p}_profissional", p, f"{nome_p}: categoria profissional e tipo de equipe", medida,
-            {"municipio": "INTEGER", "categoria_profissional": "SMALLINT", "tipo_equipe": "VARCHAR"},
-            ("Uma atividade com profissionais de mais de uma categoria conta em cada categoria. " if p == "ac" else "")
-            + "Registros sem equipe vinculada aparecem como \"Sem equipe identificada\"."))
-        if p == "pr":
-            out.append(Tabela("pr_sigtap", p, f"{nome_p}: procedimento (SIGTAP)", medida,
-                              {"municipio": "INTEGER", "procedimento": "INTEGER"}))
-        if p == "vd":
-            out.append(Tabela(
-                "vd_motivo", p, f"{nome_p}: motivo e desfecho da visita", medida,
-                {"municipio": "INTEGER", "motivo_visita": "SMALLINT", "desfecho_visita": "SMALLINT"},
-                "Uma visita pode ter mais de um motivo e conta em cada um: a soma dos motivos passa do número de visitas."))
-    return out
+    """Conjuntos carregados (decisão do usuário em 17/12/2026): só município × competência com o perfil de quem foi
+    atendido. Registros sem sexo (e, em procedimentos, sem faixa etária) vêm por diferença entre a consulta sem o
+    filtro e a soma das consultas filtradas."""
+    sem_sexo = "Registros sem sexo informado aparecem como sexo ignorado (I), calculados por diferença do total."
+    return [
+        Tabela("ai_diagnostico", "ai", "Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo",
+               PRATICAS["ai"][1],
+               {"municipio": "INTEGER", "diagnostico": "VARCHAR", "faixa_etaria": "SMALLINT", "sexo": "VARCHAR"},
+               "Um atendimento com mais de um problema registrado conta em cada código: a soma dos diagnósticos "
+               "passa do número de atendimentos. Cada código conta como foi registrado (CID-10 ou CIAP2); o painel do "
+               "SIAPS, ao filtrar um capítulo inteiro, soma também os códigos equivalentes da outra classificação."),
+        Tabela("od_faixa_sexo", "od", "Atendimentos odontológicos: faixa etária e sexo", PRATICAS["od"][1],
+               {"municipio": "INTEGER", "faixa_etaria": "SMALLINT", "sexo": "VARCHAR"}, sem_sexo),
+        Tabela("pr_procedimento", "pr", "Procedimentos: procedimento (SIGTAP), faixa etária e sexo", PRATICAS["pr"][1],
+               {"municipio": "INTEGER", "procedimento": "INTEGER", "faixa_etaria": "SMALLINT", "sexo": "VARCHAR"},
+               "Só procedimentos com código SIGTAP (cerca de 3/4 do total do painel). Registros sem faixa etária ou sem "
+               "sexo informados aparecem juntos como faixa \"Sem informação\" e sexo ignorado (I), calculados por "
+               "diferença do total de cada procedimento."),
+        Tabela("vd_desfecho", "vd", "Visitas domiciliares: desfecho, faixa etária e sexo", PRATICAS["vd"][1],
+               {"municipio": "INTEGER", "desfecho_visita": "SMALLINT", "faixa_etaria": "SMALLINT", "sexo": "VARCHAR"},
+               sem_sexo + " Nos primeiros anos do e-SUS APS boa parte das visitas não tem sexo (28% em 01/2016)."),
+        Tabela("ac_tipo", "ac", "Atividades coletivas: tipo de atividade", PRATICAS["ac"][1],
+               {"municipio": "INTEGER", "tipo_atividade": "SMALLINT"},
+               "Cada atividade tem um tipo; a soma dos tipos é o total de atividades."),
+    ]
 
 
 TABELAS: dict[str, Tabela] = {}
@@ -166,6 +171,7 @@ COMENTARIOS = {
     "procedimento": "Procedimento da tabela SIGTAP. Ver sih_aux.proc_rea_procedimentos",
     "motivo_visita": "Motivo da visita domiciliar. Ver sih_aux.aps_motivos_visita",
     "desfecho_visita": "Desfecho da visita domiciliar. Ver sih_aux.aps_desfechos_visita",
+    "tipo_atividade": "Tipo de atividade coletiva (98 = dado inconsistente, como a fonte o chama em 2016). Ver sih_aux.aps_tipos_atividade",
     "quantidade": "Quantidade (soma).",
 }
 
@@ -233,17 +239,18 @@ ROTULOS = {"ano_arquivo": "Ano da competência/processamento", "municipio": "Mun
            "diagnostico": "Diagnóstico ou problema (CID-10 ou CIAP2)",
            "categoria_profissional": "Categoria profissional (SIAPS)", "tipo_equipe": "Tipo de equipe",
            "procedimento": "Procedimento realizado", "motivo_visita": "Motivo da visita", "desfecho_visita": "Desfecho da visita",
-           "quantidade": "Quantidade"}
+           "tipo_atividade": "Tipo de atividade coletiva", "quantidade": "Quantidade"}
 # mesmas pastas (nomes) dos outros conjuntos
 PASTAS = {"Período": ["ano_arquivo", "competencia_mes"], "Local": ["municipio"],
           "Paciente": ["sexo", "faixa_etaria", "raca_cor", "nacionalidade"],
           "Profissional e equipe": ["categoria_profissional", "tipo_equipe"], "Diagnósticos": ["diagnostico"],
-          "Procedimentos": ["procedimento"], "Visita": ["motivo_visita", "desfecho_visita"]}
+          "Procedimentos": ["procedimento"], "Visita": ["motivo_visita", "desfecho_visita"],
+          "Atividade": ["tipo_atividade"]}
 
 
 # nome curto no seletor de tabelas do painel (sufixo do nome da tabela → complemento)
-CURTOS = {"diagnostico": " por diagnóstico", "profissional": " por profissional e equipe",
-          "sigtap": " por procedimento (SIGTAP)", "motivo": " por motivo e desfecho"}
+CURTOS = {"diagnostico": " por diagnóstico", "faixa_sexo": " por faixa etária e sexo",
+          "procedimento": " por procedimento (SIGTAP)", "desfecho": " por desfecho", "tipo": " por tipo de atividade"}
 
 
 def modelo_bi(arm: Armazem) -> dict:

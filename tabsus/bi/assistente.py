@@ -183,7 +183,7 @@ def _regras(fatos: list[str]) -> str:
         k = "aps" if f.startswith("aps.") else f
         if k in REGRAS and k not in chaves:
             chaves.append(k)
-    if any(f in ("sih.rd", "sia.pa", "aps.ai_diagnostico", "aps.pr_sigtap") for f in fatos):
+    if any(f in ("sih.rd", "sia.pa", "aps.ai_diagnostico", "aps.pr_procedimento") for f in fatos):
         chaves.append("codigos")
     return "\n".join(REGRAS[k] for k in chaves)
 
