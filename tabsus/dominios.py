@@ -434,7 +434,7 @@ class Construtor:
         arq = aps.arquivo_catalogo()
         if not arq.exists():
             return
-        cat = json.loads(arq.read_text())
+        cat = json.loads(arq.read_text(encoding="utf-8"))
         fonte = " Fonte: SIAPS, painel público Práticas assistenciais (Ministério da Saúde)."
         T = self.tabela
         T("aps_faixas_etarias", [("codigo", "smallint", "Código (ordem da faixa; 99 = sem informação)."),

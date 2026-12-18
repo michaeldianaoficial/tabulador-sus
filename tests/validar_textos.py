@@ -37,7 +37,7 @@ EXCECOES |= {"POLO DA ACADEMIA DE SAUDE MOD A ACADEMIA B A VILODRES", "C DE S FL
 
 def main() -> int:
     arm = Armazem(config.carregar())
-    dic = json.loads(arm.arquivo_dicionario.read_text())["relacoes"]
+    dic = json.loads(arm.arquivo_dicionario.read_text(encoding="utf-8"))["relacoes"]
     duck = duckdb.connect()
     sobras = 0
     for q, r in sorted(dic.items()):

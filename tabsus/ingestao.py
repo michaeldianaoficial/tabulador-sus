@@ -492,7 +492,7 @@ def limpar_cid(arm: Armazem, c, cfg: Config, eid) -> dict:
     marca = arm.dir_fato(tabela) / ".cid_limpo"
     nomes = {r["nome"] for r in arm.campos(c, tabela)}
     cids = [k for k in (x.lower() for x in cfg["tabela"].get("campos_cid", [])) if k in nomes]
-    if not cids or not arm.dir_fato(tabela).is_dir() or (marca.exists() and marca.read_text().strip() == _CID_VERSAO):
+    if not cids or not arm.dir_fato(tabela).is_dir() or (marca.exists() and marca.read_text(encoding="utf-8").strip() == _CID_VERSAO):
         return {"arquivos": 0, "linhas": 0}
     con = duckdb_conectar(int(cfg['armazem']['threads_por_worker']) * max(1, cfg.workers), _limite_memoria())
     feitos = linhas = 0
@@ -521,7 +521,7 @@ def limpar_cid(arm: Armazem, c, cfg: Config, eid) -> dict:
                        mensagem=f"{linhas} registros de {tabela} com diagnóstico fora da CID-10 gravados como nulo "
                                 f"({feitos} arquivos)")
         log.info("CID-10: %s registros de %s em %s arquivos com código inválido gravado como nulo", linhas, tabela, feitos)
-    marca.write_text(_CID_VERSAO)
+    marca.write_text(_CID_VERSAO, encoding="utf-8")
     return {"arquivos": feitos, "linhas": linhas}
 
 

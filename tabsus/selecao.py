@@ -158,7 +158,7 @@ def _listagem(cfg: Config, cid: str) -> list[dict]:
     """Arquivos do conjunto na origem (FTP), guardados por algumas horas em dados/cache."""
     arq = DADOS / "cache" / f"listagem_{cid}.json"
     try:
-        d = json.loads(arq.read_text())
+        d = json.loads(arq.read_text(encoding="utf-8"))
         if time.time() - d["em"] < VALIDADE_LISTAGEM_H * 3600:
             return d["arquivos"]
     except (OSError, ValueError, KeyError):
@@ -167,7 +167,7 @@ def _listagem(cfg: Config, cid: str) -> list[dict]:
     lista = [{"nome": a.nome, "uf": a.uf, "ano": a.ano, "tamanho": a.tamanho}
              for a in criar_origem(cfg.conjunto(cid)).listar()]
     arq.parent.mkdir(parents=True, exist_ok=True)
-    arq.write_text(json.dumps({"em": time.time(), "arquivos": lista}))
+    arq.write_text(json.dumps({"em": time.time(), "arquivos": lista}), encoding="utf-8")
     return lista
 
 

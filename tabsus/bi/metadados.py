@@ -141,13 +141,13 @@ class Catalogo:
         d = asdict(self)
         ARQ_CATALOGO.parent.mkdir(parents=True, exist_ok=True)
         tmp = ARQ_CATALOGO.with_suffix(".tmp")
-        tmp.write_text(json.dumps(d, ensure_ascii=False, default=str))
+        tmp.write_text(json.dumps(d, ensure_ascii=False, default=str), encoding="utf-8")
         tmp.replace(ARQ_CATALOGO)
 
     @classmethod
     def carregar(cls) -> "Catalogo | None":
         try:
-            d = json.loads(ARQ_CATALOGO.read_text())
+            d = json.loads(ARQ_CATALOGO.read_text(encoding="utf-8"))
         except (FileNotFoundError, ValueError):
             return None
         d["fatos"] = {k: Fato(**v) for k, v in d["fatos"].items()}

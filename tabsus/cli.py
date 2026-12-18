@@ -19,11 +19,13 @@ def _log(cfg, verboso: bool):
     fmt = logging.Formatter("%(asctime)s %(levelname)s %(message)s", "%Y-%m-%d %H:%M:%S")
     raiz = logging.getLogger("tabsus")
     raiz.setLevel(logging.DEBUG if verboso else logging.INFO)
-    h1 = logging.StreamHandler(sys.stdout)
-    h1.setFormatter(fmt)
     h2 = RotatingFileHandler(d / "tabsus.log", maxBytes=20 << 20, backupCount=5, encoding="utf-8")
     h2.setFormatter(fmt)
-    raiz.handlers[:] = [h1, h2]
+    raiz.handlers[:] = [h2]
+    if sys.stdout is not None:   # pythonw (atalho do Windows) não tem console
+        h1 = logging.StreamHandler(sys.stdout)
+        h1.setFormatter(fmt)
+        raiz.handlers.insert(0, h1)
 
 
 def _lista(v):
@@ -153,7 +155,7 @@ def cmd_web(cfg, a):
         from .armazem import Armazem
         import json as _json
         arm = Armazem(cfg)
-        dic = _json.loads(arm.arquivo_dicionario.read_text()) if arm.arquivo_dicionario.exists() else {}
+        dic = _json.loads(arm.arquivo_dicionario.read_text(encoding="utf-8")) if arm.arquivo_dicionario.exists() else {}
         destino = Path(a.pasta) if getattr(a, "pasta", None) else Path(__file__).resolve().parent.parent / "docs" / "fichas"
         feitos = fichas.gravar_todas(metadados.Catalogo.carregar(), destino, dic, {}, cfg, conexao.carregar_modelo())
         print(f"{len(feitos)} fichas técnicas → {destino}")
@@ -318,6 +320,21 @@ def main(argv=None):
     except EmExecucao as e:
         logging.getLogger("tabsus").warning(str(e))
         return 75
+    except Exception as e:
+        logging.getLogger("tabsus").exception("falha em %s", a.cmd)
+        if sys.stderr is None and a.cmd == "app":   # sem console o erro sumiria: avisa numa caixa de diálogo
+            _avisar_falha(e, cfg.trabalho / "log" / "tabsus.log")
+            return 1
+        raise
+
+
+def _avisar_falha(e: Exception, arq_log) -> None:
+    if sys.platform != "win32":
+        return
+    import ctypes
+    texto = (f"O Tabulador SUS não conseguiu abrir.\n\n{type(e).__name__}: {e}\n\n"
+             f"Os detalhes estão em:\n{arq_log}")
+    ctypes.windll.user32.MessageBoxW(None, texto, "Tabulador SUS", 0x10)
 
 
 if __name__ == "__main__":

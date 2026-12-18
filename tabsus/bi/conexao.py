@@ -37,7 +37,7 @@ class ArmazemIndisponivel(RuntimeError):
 
 def carregar_config() -> dict:
     try:
-        cfg = tomllib.loads(ARQ_CONFIG.read_text())
+        cfg = tomllib.loads(ARQ_CONFIG.read_text(encoding="utf-8"))
     except FileNotFoundError:
         cfg = {}
     cfg.setdefault("web", {})
@@ -46,7 +46,7 @@ def carregar_config() -> dict:
 
 
 def carregar_modelo() -> dict:
-    return tomllib.loads(ARQ_MODELO.read_text())
+    return tomllib.loads(ARQ_MODELO.read_text(encoding="utf-8"))
 
 
 class Banco:
@@ -132,7 +132,7 @@ class Banco:
             raise ArmazemIndisponivel(f"auxiliares ausentes: {arq} (tabsus web auxiliares)") from None
         if versao == self._versao_aux:
             return
-        dic = json.loads(arq.read_text())
+        dic = json.loads(arq.read_text(encoding="utf-8"))
         for q in dic["relacoes"]:
             nome = q.split(".", 1)[1]
             pq = self.arm.dir_auxiliares / f"{nome}.parquet"

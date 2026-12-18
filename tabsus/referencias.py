@@ -52,7 +52,7 @@ def fontes() -> dict:
     for pasta in (EMBUTIDAS, ATUALIZADAS):
         p = pasta / "fontes.json"
         if p.exists():
-            out.update(json.loads(p.read_text()))
+            out.update(json.loads(p.read_text(encoding="utf-8")))
     return out
 UA = {"User-Agent": "Mozilla/5.0 (tabsus)"}
 
@@ -87,9 +87,9 @@ def _gravar(nome: str, campos: list[str], linhas: list, fonte: str) -> None:
 
 def _registrar_fonte(nome: str, fonte: str, n: int, **extra) -> None:
     p = PASTA / "fontes.json"
-    d = json.loads(p.read_text()) if p.exists() else {}
+    d = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
     d[nome] = {"fonte": fonte, "linhas": n, "obtido_em": dt.date.today().isoformat(), **extra}
-    p.write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def _baixar(url: str, timeout: int = 300) -> bytes:

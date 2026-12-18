@@ -45,16 +45,16 @@ Source: "{#Origem}\python\*"; DestDir: "{app}\python"; Flags: recursesubdirs cre
 Source: "{#Origem}\programa\*"; DestDir: "{app}\programa"; Flags: recursesubdirs createallsubdirs ignoreversion
 
 [Icons]
-Name: "{group}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"
-Name: "{group}\Tabulador SUS no navegador"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app --navegador"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"
+Name: "{group}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-X utf8 -m tabsus app"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"
+Name: "{group}\Tabulador SUS no navegador"; Filename: "{app}\python\pythonw.exe"; Parameters: "-X utf8 -m tabsus app --navegador"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"
 Name: "{group}\Desinstalar o Tabulador SUS"; Filename: "{uninstallexe}"
-Name: "{userdesktop}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"; Tasks: atalho
+Name: "{userdesktop}\Tabulador SUS"; Filename: "{app}\python\pythonw.exe"; Parameters: "-X utf8 -m tabsus app"; WorkingDir: "{app}\programa"; IconFilename: "{app}\icone.ico"; Tasks: atalho
 
 [Run]
-Filename: "schtasks.exe"; Parameters: "/Create /F /SC DAILY /ST 14:00 /TN ""Tabulador SUS - carga diaria"" /TR ""\""{app}\python\pythonw.exe\"" -m tabsus automatico"""; Flags: runhidden; Tasks: carga
+Filename: "schtasks.exe"; Parameters: "/Create /F /SC DAILY /ST 14:00 /TN ""Tabulador SUS - carga diaria"" /TR ""\""{app}\python\pythonw.exe\"" -X utf8 -m tabsus automatico"""; Flags: runhidden; Tasks: carga
 ; versões antigas buscavam a Atenção Primária (SIAPS) ao entrar no Windows: a tarefa sai
 Filename: "schtasks.exe"; Parameters: "/Delete /F /TN ""Tabulador SUS - Atencao Primaria"""; Flags: runhidden
-Filename: "{app}\python\pythonw.exe"; Parameters: "-m tabsus app"; WorkingDir: "{app}\programa"; Description: "Abrir o Tabulador SUS"; Flags: postinstall nowait skipifsilent
+Filename: "{app}\python\pythonw.exe"; Parameters: "-X utf8 -m tabsus app"; WorkingDir: "{app}\programa"; Description: "Abrir o Tabulador SUS"; Flags: postinstall nowait skipifsilent
 
 [UninstallRun]
 Filename: "schtasks.exe"; Parameters: "/Delete /F /TN ""Tabulador SUS - carga diaria"""; Flags: runhidden; RunOnceId: "carga"

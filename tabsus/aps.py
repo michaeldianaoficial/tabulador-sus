@@ -146,7 +146,7 @@ def arquivo_catalogo(arm: Armazem | None = None) -> Path:
 
 def catalogo(arm: Armazem | None = None) -> dict:
     arq = arquivo_catalogo(arm)
-    return json.loads(arq.read_text()) if arq.exists() else {}
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
 
 
 # ------------------------------------------------------------------ leitura (BI)

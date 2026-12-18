@@ -187,7 +187,7 @@ def construir(arm: Armazem, c, cfg: Config, raiz: Path, fonte: str, consultar_ap
         duck.execute(f"""COPY "{nome}" TO '{novo / (nome + ".parquet")}' (FORMAT parquet, COMPRESSION zstd)""")
     dic = {"gerado_em": agora(), "origem": "armazem", "esquema": esquema, "fonte": fonte, "versao": dominios.VERSAO,
            "arquivos": sorted(aux.usados), "relacoes": b.rels}
-    (novo / "dicionario.json").write_text(json.dumps(dic, ensure_ascii=False, indent=1))
+    (novo / "dicionario.json").write_text(json.dumps(dic, ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.rmtree(velho, ignore_errors=True)
     if destino.exists():
         os.replace(destino, velho)
@@ -242,7 +242,7 @@ def sincronizar(arm: Armazem, c, cfg: Config, eid: int | None, houve_carga: bool
     assinatura = f"{sha}|{dominios.VERSAO}|cnes:{comp_cnes}" + ("|sem_rede" if sem_rede else "")
     ult = c.execute("SELECT sha256 FROM pacote_auxiliar ORDER BY id DESC LIMIT 1").fetchone()
     try:
-        existe = json.loads(arm.arquivo_dicionario.read_text()).get("origem") == "armazem"
+        existe = json.loads(arm.arquivo_dicionario.read_text(encoding="utf-8")).get("origem") == "armazem"
     except (OSError, ValueError):
         existe = False
     if not (forcar or houve_carga or not existe or not ult or ult[0] != assinatura):

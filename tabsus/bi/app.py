@@ -336,7 +336,7 @@ def criar_app() -> FastAPI:
     def inicio():
         # impressão digital do código no endereço do JS/CSS: o navegador nunca usa um módulo desatualizado (a data
         # do arquivo não serve: no Flatpak é sempre a mesma)
-        html = (ESTATICO / "index.html").read_text()
+        html = (ESTATICO / "index.html").read_text(encoding="utf-8")
         for arq in ("app.js", "app.css"):
             html = html.replace(f"/static/{arq}", f"/static/{arq}?v={versao_codigo()['codigo']}")
         return Response(html, media_type="text/html", headers={"Cache-Control": "no-cache"})

@@ -33,7 +33,7 @@ INTERVALO_DIAS = 30
 
 def _ler() -> list[dict]:
     try:
-        return json.loads(ARQ.read_text())
+        return json.loads(ARQ.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
 
@@ -41,7 +41,7 @@ def _ler() -> list[dict]:
 def _gravar(lista: list[dict]) -> None:
     ARQ.parent.mkdir(parents=True, exist_ok=True)
     tmp = ARQ.with_suffix(".tmp")
-    tmp.write_text(json.dumps(lista[:MAXIMO], ensure_ascii=False, indent=1))
+    tmp.write_text(json.dumps(lista[:MAXIMO], ensure_ascii=False, indent=1), encoding="utf-8")
     tmp.replace(ARQ)
 
 
@@ -128,7 +128,7 @@ def atualizar_referencias_periodico() -> dict | None:
     from . import referencias
     marca = DADOS / "referencias" / ".ultima_verificacao"
     try:
-        ult = dt.date.fromisoformat(marca.read_text().strip())
+        ult = dt.date.fromisoformat(marca.read_text(encoding="utf-8").strip())
         if (dt.date.today() - ult).days < INTERVALO_DIAS:
             verificar_manuais(referencias.fontes())
             return None
@@ -147,6 +147,6 @@ def atualizar_referencias_periodico() -> dict | None:
     if res.get("erros"):
         registrar("erro", "Referências oficiais: falha ao baixar", "; ".join(f"{k}: {v}" for k, v in res["erros"].items()))
     marca.parent.mkdir(parents=True, exist_ok=True)
-    marca.write_text(dt.date.today().isoformat())
+    marca.write_text(dt.date.today().isoformat(), encoding="utf-8")
     verificar_manuais(referencias.fontes())
     return {"mudaram": mudaram + novas, **res}

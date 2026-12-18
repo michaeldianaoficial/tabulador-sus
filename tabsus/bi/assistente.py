@@ -310,7 +310,7 @@ def _chave(cat: Catalogo, pergunta: str, fato_atual: str | None) -> str:
 
 def _cache_ler(chave: str) -> dict | None:
     try:
-        return json.loads(_arq_cache().read_text()).get(chave, {}).get("estado")
+        return json.loads(_arq_cache().read_text(encoding="utf-8")).get(chave, {}).get("estado")
     except (OSError, ValueError, AttributeError):
         return None
 
@@ -319,7 +319,7 @@ def _cache_gravar(chave: str, estado: dict, maximo: int = 300) -> None:
     with _trava_cache:
         arq = _arq_cache()
         try:
-            d = json.loads(arq.read_text())
+            d = json.loads(arq.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             d = {}
         d[chave] = {"estado": estado, "em": time.time()}
@@ -327,7 +327,7 @@ def _cache_gravar(chave: str, estado: dict, maximo: int = 300) -> None:
             for k in sorted(d, key=lambda k: d[k].get("em", 0))[:len(d) - maximo]:
                 d.pop(k)
         tmp = arq.with_suffix(f".tmp-{os.getpid()}")
-        tmp.write_text(json.dumps(d, ensure_ascii=False))
+        tmp.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
         os.replace(tmp, arq)
 
 
