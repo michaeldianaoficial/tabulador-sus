@@ -43,7 +43,8 @@ def _comp(c: str) -> str:
     return f"{m}/{a}"
 
 
-ROTULOS = {"rd": ("RD (internações)", "AIH"), "sp": ("SP (itens das AIH)", "itens")}
+ROTULOS = {"rd": ("RD (internações)", "AIH"), "sp": ("SP (itens das AIH)", "itens"),
+           "aps": ("Atenção Primária (SIAPS)", "arquivos")}
 
 
 def _intervalo(f: dict, unidade: str) -> str:
@@ -57,6 +58,10 @@ def _intervalo(f: dict, unidade: str) -> str:
 def _texto_tabela(res: dict, unidade: str) -> list[str]:
     comp = res.get("competencias") or {}
     linhas = []
+    if res.get("baixados"):   # Atenção Primária (repositório de dados)
+        linhas.append(f"  Baixados: {res['baixados']} arquivo(s), {res.get('bytes', 0) / 2**20:.0f} MB".replace(".", ","))
+    if res.get("removidos"):
+        linhas.append(f"  Eliminados: {res['removidos']} arquivo(s)")
     for chave, rotulo in (("incluidas", "Incluídas"), ("atualizadas", "Atualizadas"), ("removidas", "Eliminadas")):
         if comp.get(chave):
             linhas.append(f"  {rotulo}: {_intervalo(comp[chave], unidade)}")

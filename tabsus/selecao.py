@@ -41,11 +41,14 @@ CONJUNTOS = [
      "fato": "sih.ocupacao", "acompanha": "rd", "depende": ["rd", "sp"],
      "descricao": "Pacientes-dia × leitos-dia por estabelecimento, mês e modalidade de leito. Segue o período e as "
                   "UFs das internações."},
-    {"id": "aps", "rotulo": "Atenção Primária (SIAPS)", "sistema": "SIAPS", "tipo": "pacote", "inicio": 2016,
-     "fonte": "Ministério da Saúde, SIAPS (API pública de relatórios da Atenção Primária)", "fato": "aps",
-     "disponivel": False,
-     "descricao": "Atendimentos individuais e outras práticas, agregados por município e competência. Virá como "
-                  "pacote pronto, com a procedência do SIAPS; em preparação."},
+    {"id": "aps", "rotulo": "Atenção Primária (SIAPS)", "sistema": "SIAPS", "tipo": "pacote", "inicio": 2013,
+     "sem_ufs": True,
+     "fonte": "Ministério da Saúde, SIAPS: baixados do acesso público (painel público Práticas assistenciais), sem "
+              "login, e publicados prontos no repositório de dados do Tabulador SUS no GitHub "
+              "(github.com/michaeldianaoficial/tabulador-sus-dados)", "fato": "aps",
+     "descricao": "Atendimentos individuais (diagnóstico), atendimentos odontológicos, procedimentos, visitas "
+                  "domiciliares e atividades coletivas, agregados por município e competência, com faixa etária e "
+                  "sexo. Todo o Brasil, desde abril de 2013; competências fechadas (6 meses depois do mês)."},
 ]
 POR_ID = {c["id"]: c for c in CONJUNTOS}
 PREFIXO = {"rd": "RD", "sp": "SP", "pa": "PA"}
@@ -72,7 +75,7 @@ def normalizar(sel: dict) -> dict:
             fim = min(max(fim, ini), ano_atual)
         ufs = sorted({u.upper() for u in s.get("ufs") or [] if u.upper() in UFS})
         out[c["id"]] = {"ativo": bool(s.get("ativo")) and c.get("disponivel", True), "ano_inicial": ini,
-                        "ano_final": fim, "ufs": [] if len(ufs) == len(UFS) else ufs}
+                        "ano_final": fim, "ufs": [] if c.get("sem_ufs") or len(ufs) == len(UFS) else ufs}
     for c in CONJUNTOS:
         s = out[c["id"]]
         if c.get("acompanha") and s["ativo"]:
@@ -174,6 +177,7 @@ def _listagem(cfg: Config, cid: str) -> list[dict]:
 def estimar(cfg: Config, sel: dict) -> dict:
     """Para cada conjunto marcado: quanto falta baixar, o espaço final estimado e o que seria removido."""
     import sqlite3
+    from . import aps_pacote
     from .armazem import Armazem
     sel = normalizar(sel)
     arm = Armazem(cfg)
@@ -215,6 +219,12 @@ def estimar(cfg: Config, sel: dict) -> dict:
                 r["remover_arquivos"] += 1
                 r["remover_bytes"] += int(tam * prop)
         out[cid] = r
+        total_novo += r["novo_bytes"]
+        total_remover += r["remover_bytes"]
+    # Atenção Primária: pelo índice do repositório de dados (GitHub)
+    if sel["aps"]["ativo"] or aps_pacote.registro(arm)["arquivos"]:
+        r = aps_pacote.estimar(arm, cfg, sel["aps"])
+        out["aps"] = r
         total_novo += r["novo_bytes"]
         total_remover += r["remover_bytes"]
     livre = shutil.disk_usage(DADOS if DADOS.exists() else DADOS.parent).free

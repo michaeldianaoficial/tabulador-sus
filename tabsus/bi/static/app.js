@@ -1898,10 +1898,10 @@ async function gerenciarDados() {
       E('label', {class: 'dados-nome'}, marca, E('b', {}, c.rotulo), E('span', {class: 'nota'}, ` ${c.sistema}`)),
       E('p', {class: 'nota'}, c.descricao),
       segue ? E('p', {class: 'nota'}, `Período e UFs: os mesmos de “${segue.rotulo}”.`)
-            : (indisponivel ? null : E('div', {class: 'dados-periodo'}, 'De', selAno('ano_inicial'), 'a', selAno('ano_final', true), ufs)),
+            : (indisponivel ? null : E('div', {class: 'dados-periodo'}, 'De', selAno('ano_inicial'), 'a', selAno('ano_final', true), c.sem_ufs ? E('span', {class: 'nota'}, 'Todo o Brasil.') : ufs)),
       E('p', {class: 'nota'}, E('b', {}, 'No computador: '), textoSituacao(sit)),
       E('p', {class: 'nota'}, E('b', {}, 'Fonte: '), c.fonte), est);
-    el._ufs = ufs;
+    el._ufs = c.sem_ufs ? null : ufs;
     return el;
   };
 
@@ -1921,14 +1921,15 @@ async function gerenciarDados() {
   };
 
   const estimar = async () => {
-    resumo.textContent = 'Calculando o que falta baixar (listagem do FTP do DATASUS)…';
+    resumo.textContent = 'Calculando o que falta baixar (listagem do FTP do DATASUS e índice do repositório de dados)…';
     try {
       const r = await api('/api/dados/estimar', {method: 'POST', body: {selecao: sel}});
       for (const [id, e] of Object.entries(r.conjuntos)) {
         const el = estimativas.get(id); if (!el) continue;
         const partes = [];
         if (e.erro) partes.push(e.erro);
-        if (e.arquivos_novos) partes.push(`a baixar: ${quantas(e.arquivos_novos, 'arquivos')} (${GB(e.baixar_bytes)} no FTP, cerca de ${GB(e.novo_bytes)} depois de convertidos)`);
+        if (e.arquivos_novos) partes.push(id === 'aps' ? `a baixar: ${quantas(e.arquivos_novos, 'arquivos')} (${GB(e.baixar_bytes)}, prontos para uso)`
+                                                     : `a baixar: ${quantas(e.arquivos_novos, 'arquivos')} (${GB(e.baixar_bytes)} no FTP, cerca de ${GB(e.novo_bytes)} depois de convertidos)`);
         if (e.remover_arquivos) partes.push(`a remover: ${quantas(e.remover_arquivos, 'arquivos')} (cerca de ${GB(e.remover_bytes)})`);
         el.textContent = partes.length ? partes.join('; ') + '.' : (sel[id].ativo ? 'Em dia com a escolha.' : '');
         el.classList.toggle('remover', !!e.remover_arquivos);
@@ -1941,7 +1942,7 @@ async function gerenciarDados() {
   };
 
   corpo.append(
-    E('p', {class: 'nota'}, 'Escolha o que manter neste computador. A carga baixa o que falta do FTP do DATASUS e remove o que ficar fora do período ou das UFs; depois, a atualização diária segue esta escolha. Dados disponíveis a partir de 2008.'),
+    E('p', {class: 'nota'}, 'Escolha o que manter neste computador. A carga baixa o que falta (do FTP do DATASUS; a Atenção Primária, do repositório de dados do Tabulador SUS no GitHub) e remove o que ficar fora do período ou das UFs; depois, a atualização diária segue esta escolha. Dados disponíveis a partir de 2008 (Atenção Primária, a partir de abril de 2013).'),
     E('div', {}, d.conjuntos.map(linha)), resumo, andamento);
   ajustar();
   if (d.tarefa?.inicio) mostrarTarefa(andamento, d.tarefa);

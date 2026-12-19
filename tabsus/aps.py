@@ -2,9 +2,10 @@
 """Atenção Primária (SIAPS): conjuntos aps.* lidos dos arquivos Parquet que estiverem no armazém.
 
 O SIAPS não publica microdados, só o painel público "Práticas assistenciais" do Ministério da Saúde
-(siaps.saude.gov.br/publico/praticas-assistenciais), com tabelas agregadas por município e competência. O Tabulador
-SUS não baixa essas tabelas: quando os arquivos estão na pasta de dados, em
-<armazem>/fatos/aps_<tabela>/ano_arquivo=AAAA/AAAAMM.parquet, cada tabela vira um conjunto do painel.
+(siaps.saude.gov.br/publico/praticas-assistenciais), com tabelas agregadas por município e competência. O coletor
+(sync-tabsus) as baixa desse acesso público e as publica prontas no repositório de dados do Tabulador SUS no GitHub;
+a sincronização baixa de lá o período escolhido (tabsus/aps_pacote.py). Os arquivos ficam em
+<armazem>/fatos/aps_<tabela>/ano_arquivo=AAAA/AAAAMM.parquet e cada tabela vira um conjunto do painel.
 Aqui ficam o formato de cada tabela (colunas e tipos), os rótulos dos códigos e o modelo do BI.
 
 Colunas de cada arquivo: competencia (DATE, 1º dia do mês), as colunas da tabela (abaixo) e quantidade (BIGINT).

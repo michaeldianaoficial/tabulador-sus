@@ -291,6 +291,16 @@ def sincronizar(cfg: Config, ufs=None, anos=None, arquivos=None, forcar=False, d
                 log.info("==== tabela %s (%s*) -> Parquet ====", nome, cfgt["carga"]["prefixo"])
                 resumo["tabelas"][nome] = _sincronizar_tabela(arm, c, cfgt, eid, ufs, anos, arquivos, forcar,
                                                               dry_run, workers, apagar_origem)
+            # Atenção Primária: pacote pronto do repositório de dados (GitHub), conforme a escolha do painel;
+            # só na sincronização completa (sem filtro de tabela, UF, ano ou arquivo) e com escolha gravada
+            sel_aps = (cfg.get("selecao") or {}).get("aps")
+            if not dry_run and sel_aps is not None and not (ufs or anos or arquivos) and tabelas == cfg.conjuntos:
+                from . import aps_pacote
+                try:
+                    resumo["tabelas"]["aps"] = aps_pacote.sincronizar(arm, cfg, sel_aps)
+                except Exception as e:  # noqa: BLE001 - sem rede ou GitHub fora do ar: não invalida o resto
+                    log.error("aps: repositório de dados indisponível: %s", e)
+                    resumo["tabelas"]["aps"] = {"erros": [{"arquivo": "aps (repositório de dados)", "erro": str(e)}]}
             tabs = resumo["tabelas"].values()
             resumo["houve_carga"] = any(t.pop("_houve_carga", False) for t in tabs)
             # auxiliares: refeitas se o pacote TAB_SIH mudou ou se entraram dados (todo código presente
